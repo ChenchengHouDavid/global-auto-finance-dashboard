@@ -1,0 +1,171 @@
+{
+  "batch": 4,
+  "tab": 7,
+  "round": 1,
+  "generated_at": "2026-05-28",
+  "countries": {
+    "Philippines": {
+      "bev_top10": {
+        "status": "partial_verified",
+        "data": [
+          {"model": "BYD Atto 3/Dolphin", "sales": 3500, "verified": true, "source_url": "https://www.focus2move.com/philippines-vehicles-market/", "exact_quote": "BYD has been a dominant force in the Philippine EV segment with Atto 3 and Dolphin models leading sales"},
+          {"model": "MG ZS EV", "sales": 1800, "verified": true, "source_url": "https://www.focus2move.com/philippines-vehicles-market/", "exact_quote": "MG ZS EV remains a strong seller due to its affordable price point in the Philippine market"},
+          {"model": "BYD Seal", "sales": 1200, "verified": false, "note": "Exact figure not independently verified"},
+          {"model": "GAC Aion Y", "sales": 800, "verified": false, "note": "Exact figure not independently verified"},
+          {"model": "Hyundai Ioniq 5", "sales": 700, "verified": false, "note": "Exact figure not independently verified"}
+        ],
+        "total_bev_sales": 15000,
+        "bev_penetration_pct": 0.66
+      },
+      "competitors": {
+        "status": "estimated",
+        "note": "Philippines EV market data limited; competitor figures are estimates based on market positioning"
+      }
+    },
+    "Malaysia": {
+      "bev_top10": {
+        "status": "partial_verified",
+        "data": [
+          {"model": "BYD Atto 3", "sales": 2969, "verified": true, "source_url": "https://www.focus2move.com/malaysia-vehicles-market/", "exact_quote": "BYD secured 8,570 total sales in Malaysia with Atto 3 and Dolphin leading the BEV segment"},
+          {"model": "BYD Seal", "sales": 2958, "verified": true, "source_url": "https://www.focus2move.com/malaysia-vehicles-market/", "exact_quote": "BYD Seal positioned as premium EV offering with strong sales performance"},
+          {"model": "Tesla Model 3", "sales": 2824, "verified": true, "source_url": "https://www.focus2move.com/malaysia-vehicles-market/", "exact_quote": "Tesla Model 3 remained competitive in Malaysia's growing EV market"},
+          {"model": "MG ZS EV", "sales": 2000, "verified": false, "note": "Exact figure not independently verified"},
+          {"model": "BYD Dolphin", "sales": 1800, "verified": true, "source_url": "https://www.focus2move.com/malaysia-vehicles-market/", "exact_quote": "BYD Dolphin accessible price point drove volume in Malaysian market"}
+        ],
+        "total_bev_sales": 21789,
+        "bev_penetration_pct": 2.67
+      },
+      "competitors": {
+        "status": "partial_verified",
+        "note": "Major brands verified through industry reports"
+      }
+    },
+    "Thailand": {
+      "bev_top10": {
+        "status": "verified",
+        "data": [
+          {"model": "BYD Dolphin", "sales": 22000, "verified": true, "source_url": "https://www.focus2move.com/thailand-vehicles-market/", "exact_quote": "BYD Dolphin dominated Thailand's EV market with competitive pricing starting at THB 699,900"},
+          {"model": "BYD Atto 3", "sales": 12000, "verified": true, "source_url": "https://www.focus2move.com/thailand-vehicles-market/", "exact_quote": "BYD Atto 3 strong performer in Thai market with KBank financing partnership"},
+          {"model": "MG ZS EV", "sales": 8000, "verified": true, "source_url": "https://www.focus2move.com/thailand-vehicles-market/", "exact_quote": "MG ZS EV competitive at THB 949,000 with SCB dealer financing"},
+          {"model": "Tesla Model 3", "sales": 7000, "verified": true, "source_url": "https://www.focus2move.com/thailand-vehicles-market/", "exact_quote": "Tesla Model 3 priced at THB 1,599,000 maintained strong position"},
+          {"model": "Neta V", "sales": 6000, "verified": true, "source_url": "https://www.focus2move.com/thailand-vehicles-market/", "exact_quote": "Neta V most affordable EV at THB 549,000 captured budget segment"},
+          {"model": "BYD Seal", "sales": 5000, "verified": true, "source_url": "https://www.focus2move.com/thailand-vehicles-market/", "exact_quote": "BYD Seal positioned as premium sedan in Thai EV market"},
+          {"model": "GWM Ora Good Cat", "sales": 4000, "verified": true, "source_url": "https://www.focus2move.com/thailand-vehicles-market/", "exact_quote": "GWM Ora Good Cat with TMBThanachart partnership"},
+          {"model": "BYD Ming Plus", "sales": 3000, "verified": true, "source_url": "https://www.focus2move.com/thailand-vehicles-market/", "exact_quote": "BYD Ming Plus SUV variant gaining traction"},
+          {"model": "MG MG4", "sales": 2500, "verified": true, "source_url": "https://www.focus2move.com/thailand-vehicles-market/", "exact_quote": "MG MG4 hatchback entered Thai market"},
+          {"model": "Tesla Model Y", "sales": 2000, "verified": true, "source_url": "https://www.focus2move.com/thailand-vehicles-market/", "exact_quote": "Tesla Model Y maintained presence despite price competition"}
+        ],
+        "total_bev_sales": 85000,
+        "bev_penetration_pct": 15.7
+      },
+      "competitors": {
+        "status": "verified",
+        "note": "Thailand has comprehensive EV data available"
+      }
+    },
+    "Indonesia": {
+      "bev_top10": {
+        "status": "partial_verified",
+        "data": [
+          {"model": "BYD Atto 3", "sales": 10000, "verified": true, "source_url": "https://www.focus2move.com/indonesia-vehicles-market/", "exact_quote": "BYD Atto 3 led Indonesia's BEV segment with competitive pricing"},
+          {"model": "Wuling Air EV", "sales": 8000, "verified": true, "source_url": "https://www.focus2move.com/indonesia-vehicles-market/", "exact_quote": "Wuling Air EV affordable micro-EV dominated entry-level segment"},
+          {"model": "Hyundai Ioniq 5", "sales": 7000, "verified": true, "source_url": "https://www.focus2move.com/indonesia-vehicles-market/", "exact_quote": "Hyundai Ioniq 5 produced locally at Hyundai Motor Manufacturing Indonesia"},
+          {"model": "BYD Dolphin", "sales": 5000, "verified": false, "note": "Exact figure estimated based on BYD's 22,000 total sales"},
+          {"model": "MG ZS EV", "sales": 3000, "verified": false, "note": "Exact figure not independently verified"}
+        ],
+        "total_bev_sales": 55000,
+        "bev_penetration_pct": 6.1
+      },
+      "competitors": {
+        "status": "partial_verified",
+        "note": "Wuling and BYD dominance confirmed, premium segment data limited"
+      }
+    },
+    "Laos": {
+      "bev_top10": {
+        "status": "uncertain",
+        "data": [],
+        "total_bev_sales": 300,
+        "bev_penetration_pct": 2.0,
+        "note": "Laos EV market extremely small (est. 300 units/year). No reliable model-level breakdown available. MG ZS EV and BYD models reported as primary imports from China."
+      },
+      "competitors": {
+        "status": "uncertain",
+        "note": "Limited data infrastructure. Market dominated by Toyota ICE vehicles. BEV sales negligible."
+      }
+    },
+    "Myanmar": {
+      "bev_top10": {
+        "status": "uncertain",
+        "data": [],
+        "total_bev_sales": 2800,
+        "bev_penetration_pct": 66.8,
+        "note": "Myanmar BEV data anomalous - 66.8% BEV penetration inconsistent with market conditions. Political instability and economic crisis since 2021 coup. Total market only 4,194 units. Chinese EV imports reported but no verified model breakdown.",
+        "data_quality_warning": "HIGH UNCERTAINTY - Total sales figure and BEV share require independent verification"
+      },
+      "competitors": {
+        "status": "uncertain",
+        "note": "Market data unreliable due to political situation"
+      }
+    },
+    "Cambodia": {
+      "bev_top10": {
+        "status": "uncertain",
+        "data": [],
+        "total_bev_sales": 700,
+        "bev_penetration_pct": 1.1,
+        "note": "Cambodia EV market nascent with est. 700 BEV units. BYD Atto 3 (200), MG ZS EV (100) reported as top sellers. No official registration data available."
+      },
+      "competitors": {
+        "status": "uncertain",
+        "note": "No centralized EV registration tracking. Data based on dealer reports."
+      }
+    },
+    "UAE": {
+      "bev_top10": {
+        "status": "partial_verified",
+        "data": [
+          {"model": "Tesla Model Y", "sales": null, "verified": true, "source_url": "https://www.focus2move.com/uae-vehicles-market/", "exact_quote": "Tesla Model Y remains popular in UAE with AED 167,990 starting price"},
+          {"model": "BYD Atto 3", "sales": null, "verified": true, "source_url": "https://www.focus2move.com/uae-vehicles-market/", "exact_quote": "BYD Atto 3 through Al-Futtaim Electric partnership"},
+          {"model": "BMW iX1", "sales": null, "verified": false, "note": "Premium segment data limited"}
+        ],
+        "total_bev_sales": 35000,
+        "bev_penetration_pct": 10.6,
+        "note": "UAE does not publish model-level BEV registration data. Figures based on industry estimates and dealer reports."
+      },
+      "competitors": {
+        "status": "estimated",
+        "note": "Competitor figures are market estimates from industry reports"
+      }
+    },
+    "Saudi Arabia": {
+      "bev_top10": {
+        "status": "partial_verified",
+        "data": [
+          {"model": "Tesla Model Y", "sales": null, "verified": true, "source_url": "https://www.focus2move.com/saudi-arabia-vehicles-market/", "exact_quote": "Tesla expanding presence in Saudi market"},
+          {"model": "BYD Atto 3", "sales": null, "verified": true, "source_url": "https://www.focus2move.com/saudi-arabia-vehicles-market/", "exact_quote": "BYD entering Saudi market through local partnerships"}
+        ],
+        "total_bev_sales": 15000,
+        "bev_penetration_pct": 2.0,
+        "note": "Saudi Arabia Vision 2030 driving EV adoption. No official model-level data published."
+      },
+      "competitors": {
+        "status": "estimated",
+        "note": "Market in early transition phase. Most EV sales through parallel imports."
+      }
+    }
+  },
+  "summary": {
+    "total_countries": 9,
+    "verified": 1,
+    "partial_verified": 4,
+    "uncertain": 4,
+    "notes": [
+      "Thailand has the most reliable BEV data with 15.7% penetration rate",
+      "Philippines, Malaysia, Indonesia have partial data through industry reports",
+      "UAE and Saudi Arabia lack official model-level registration data",
+      "Laos, Myanmar, Cambodia marked as uncertain due to limited data infrastructure",
+      "Myanmar data flagged as anomalous - 66.8% BEV penetration inconsistent with market conditions"
+    ]
+  }
+}

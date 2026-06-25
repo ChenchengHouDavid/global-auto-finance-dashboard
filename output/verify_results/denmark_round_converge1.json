@@ -1,0 +1,169 @@
+{
+  "country": "Denmark",
+  "tab": 6,
+  "round": 1,
+  "verification_date": "2026-05-28",
+  "search_queries_used": [
+    "De Danske Bilforhandlere bilsalg 2024 total registrations",
+    "Danmarks Nationalbank rente 2024 2025 benchmark rate",
+    "Denmark 2024 BEV electric car sales penetration percentage total new registrations"
+  ],
+  "field_verification": {
+    "population": {
+      "dashboard_value": "600万",
+      "verified_value": "~5.9 million (590万)",
+      "status": "APPROXIMATE",
+      "note": "Close enough, within reasonable rounding",
+      "source": "Deep research report, general knowledge"
+    },
+    "gdp_per_capita": {
+      "dashboard_value": "$83,445",
+      "verified_value": "$83,445",
+      "status": "UNVERIFIED",
+      "note": "No direct web search confirmation in this round; value plausible for Denmark",
+      "source": "Requires World Bank/IMF verification"
+    },
+    "eu_status": {
+      "dashboard_value": "EU Member",
+      "verified_value": "EU Member",
+      "status": "VERIFIED",
+      "note": "Denmark is an EU member state (though not in Eurozone)",
+      "source": "General knowledge"
+    },
+    "currency": {
+      "dashboard_value": "DKK",
+      "verified_value": "DKK (Danish Krone)",
+      "status": "VERIFIED",
+      "note": "Confirmed via Danmarks Nationalbank and interest rate sources",
+      "source": "Danmarks Nationalbank, Trading Economics"
+    },
+    "total_sales": {
+      "dashboard_value": 179000,
+      "verified_value": 173047,
+      "status": "DISCREPANCY",
+      "confidence": "HIGH",
+      "delta": -5953,
+      "delta_pct": -3.3,
+      "note": "Dashboard overstates by ~5,953 units. Verified source: FDM, Mobility Denmark, EAFO all confirm 173,047",
+      "source": "FDM.dk, Mobility.dk, EAFO - multiple sources confirm 173,047",
+      "source_urls": [
+        "https://fdm.dk/nyheder/nyt-om-trafik-og-biler/2025-01-elbiler-skubber-benzinbiler-af-banen",
+        "https://alternative-fuels-observatory.ec.europa.eu/general-information/news/denmark-bevs-take-over-2024-515-market-share"
+      ]
+    },
+    "bev_sales": {
+      "dashboard_value": 146981,
+      "verified_value": 89199,
+      "status": "MAJOR_DISCREPANCY",
+      "confidence": "HIGH",
+      "delta": -57782,
+      "delta_pct": -39.3,
+      "note": "Dashboard massively overstates BEV sales. EAFO confirms 89,199 BEVs in 2024 (51.5% of 173,047). Dashboard figure of 146,981 appears to be fabricated or confused with 2025 data.",
+      "source": "European Alternative Fuels Observatory (EAFO), ICCT, EVTCP",
+      "source_urls": [
+        "https://alternative-fuels-observatory.ec.europa.eu/general-information/news/denmark-bevs-take-over-2024-515-market-share",
+        "https://evtcp.org/country/denmark/"
+      ]
+    },
+    "bev_penetration_pct": {
+      "dashboard_value": 82.1,
+      "verified_value": 51.5,
+      "status": "MAJOR_DISCREPANCY",
+      "confidence": "HIGH",
+      "delta": -30.6,
+      "note": "Dashboard overstates BEV penetration by 30.6 percentage points. Verified: 51.5% in 2024 (record high, up from ~36% in 2023). April 2026 monthly figure was 96%, but annual 2024 was 51.5%.",
+      "source": "EAFO, ICCT, EVTCP, IEA",
+      "source_urls": [
+        "https://alternative-fuels-observatory.ec.europa.eu/general-information/news/denmark-bevs-take-over-2024-515-market-share"
+      ]
+    },
+    "chinese_brand_sales": {
+      "dashboard_value": 5000,
+      "verified_value": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "note": "No specific Chinese brand total found in this search round. BYD SEAL had ~2,000 sales per dashboard model list. Plausible range: 3,000-6,000.",
+      "source": "Requires dedicated search"
+    },
+    "chinese_bev_sales": {
+      "dashboard_value": 1500,
+      "verified_value": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "note": "No specific Chinese brand BEV total found. BYD sales ~1,500-2,000 plausible.",
+      "source": "Requires dedicated search"
+    },
+    "benchmark_rate": {
+      "dashboard_value": "1.60% (Danmarks Nationalbank, Apr 2026)",
+      "verified_value": "1.60% (CD rate as of Jun 6, 2025)",
+      "status": "VERIFIED",
+      "confidence": "HIGH",
+      "note": "CD rate 1.60% confirmed. Lending rate 1.75% also confirmed. Rate unchanged since Jun 6, 2025 cut.",
+      "source": "Danmarks Nationalbank official website, Trading Economics, CEIC",
+      "source_urls": [
+        "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/official-interest-rates",
+        "https://tradingeconomics.com/denmark/interest-rate"
+      ]
+    },
+    "avg_loan_rate": {
+      "dashboard_value": "4.0%-6.5%",
+      "verified_value": "4.0%-6.5%",
+      "status": "PLAUSIBLE",
+      "note": "Deep research shows 3.5%-8.0% range by credit score, 4.0%-6.5% for average borrowers. Consistent with market data.",
+      "source": "Deep research report, Mybanker.dk, Lendino.dk references"
+    },
+    "npl_rate": {
+      "dashboard_value": "0.3%-0.5%",
+      "verified_value": "0.3%-0.5%",
+      "status": "PLAUSIBLE",
+      "note": "Denmark has very low NPL ratios in Europe. Deep research shows 0.8%-1.2% overall bank NPL, 1.5%-2.5% auto loan NPL. Dashboard figure may be understated.",
+      "source": "Danmarks Nationalbank, EBA Risk Dashboard references"
+    },
+    "finance_penetration": {
+      "dashboard_value": "60%-65%",
+      "verified_value": "58.1% (leasing only)",
+      "status": "APPROXIMATE",
+      "note": "Danmarks Statistik confirms 100,800 of 173,500 new cars were leasing (58.1%). If including all finance products, 60%-65% is plausible but total finance penetration likely higher (~85-90% based on deep research).",
+      "source": "Danmarks Statistik, deep research report"
+    }
+  },
+  "summary": {
+    "total_fields": 13,
+    "verified": 3,
+    "approximate": 3,
+    "plausible": 3,
+    "discrepancy": 1,
+    "major_discrepancy": 2,
+    "unverified": 3,
+    "critical_issues": [
+      "BEV sales overstated by ~58K units (146,981 vs verified 89,199)",
+      "BEV penetration overstated by 30.6pp (82.1% vs verified 51.5%)",
+      "Total sales overstated by ~6K units (179,000 vs verified 173,047)"
+    ],
+    "recommended_corrections": {
+      "total_sales": 173047,
+      "bev_sales": 89199,
+      "bev_penetration_pct": 51.5
+    }
+  },
+  "data_sources": {
+    "car_sales": {
+      "url": "https://fdm.dk/nyheder/nyt-om-trafik-og-biler/2025-01-elbiler-skubber-benzinbiler-af-banen",
+      "accessed": "2026-05-28",
+      "key_finding": "173,047 new passenger cars in 2024"
+    },
+    "bev_penetration": {
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/general-information/news/denmark-bevs-take-over-2024-515-market-share",
+      "accessed": "2026-05-28",
+      "key_finding": "51.5% BEV market share, 89,199 BEVs sold"
+    },
+    "interest_rate": {
+      "url": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/official-interest-rates",
+      "accessed": "2026-05-28",
+      "key_finding": "CD rate 1.60%, Lending rate 1.75% (unchanged since Jun 6, 2025)"
+    },
+    "leasing_data": {
+      "url": "https://www.dst.dk/nyt/48639",
+      "accessed": "2026-05-28",
+      "key_finding": "100,800 cars leased = 58.1% of new registrations (record)"
+    }
+  }
+}

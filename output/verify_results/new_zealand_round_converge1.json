@@ -1,0 +1,178 @@
+{
+  "country": "New Zealand",
+  "tab": 4,
+  "round": 1,
+  "verification_date": "2026-05-28",
+  "search_queries_used": [
+    "MIA New Zealand vehicle registrations 2024 total annual new car sales",
+    "RBNZ official cash rate 2025 2026 current",
+    "New Zealand BEV electric vehicle sales 2024 market share percentage total"
+  ],
+  "field_verification": {
+    "population": {
+      "dashboard_value": "520万",
+      "verified_value": "~5.35 million (535万, May 2026 estimate)",
+      "status": "APPROXIMATE",
+      "confidence": "HIGH",
+      "note": "Wikipedia reports 2023 census at 4,993,923 and May 2026 estimate at 5,348,990. 2025 figure ~5.2-5.3M. Dashboard 520万 (5.2M) is plausible for 2025 but slightly low.",
+      "source": "Wikipedia (New Zealand) citing Stats NZ",
+      "source_urls": ["https://en.wikipedia.org/wiki/New_Zealand"]
+    },
+    "gdp_per_capita": {
+      "dashboard_value": "$48,781",
+      "verified_value": "$52,023 (2026 nominal)",
+      "status": "APPROXIMATE",
+      "confidence": "MEDIUM",
+      "note": "Wikipedia shows $52,023 nominal GDP per capita for 2026 and $58,308 PPP. Dashboard $48,781 is plausible for 2024-2025 timeframe but likely slightly understated. IMF/World Bank may have slightly different figures.",
+      "source": "Wikipedia (New Zealand)",
+      "source_urls": ["https://en.wikipedia.org/wiki/New_Zealand"]
+    },
+    "eu_status": {
+      "dashboard_value": "Non-EU",
+      "verified_value": "Non-EU",
+      "status": "VERIFIED",
+      "confidence": "HIGH",
+      "note": "New Zealand is not and has never been an EU member state.",
+      "source": "General knowledge, confirmed"
+    },
+    "currency": {
+      "dashboard_value": "NZD",
+      "verified_value": "NZD (New Zealand Dollar)",
+      "status": "VERIFIED",
+      "confidence": "HIGH",
+      "note": "Confirmed across all sources.",
+      "source": "General knowledge, confirmed"
+    },
+    "total_sales": {
+      "dashboard_value": 110000,
+      "verified_value": "87,571 (2024 passenger cars, MIA data); ~101,000 (2024 total vehicles incl. commercial)",
+      "status": "DISCREPANCY",
+      "confidence": "HIGH",
+      "note": "Dashboard claims 'Sales: 2025 Full Year' = 110,000. MIA YTD Apr 2025 = 41,365 total vehicles, extrapolated full-year ~120,000-125,000. The 110,000 figure appears to be an underestimate for 2025 or may reflect 2024 total vehicles (with commercials). Multiple sources confirm 2024 passenger car sales at 87,571 (interest.co.nz, GoAuto, Focus2Move at 87,435). Dashboard 110,000 is 25% above 2024 passenger-only figure but ~10% below 2025 extrapolation.",
+      "source": "interest.co.nz, GoAuto, MIA, Focus2Move",
+      "source_urls": [
+        "https://www.interest.co.nz/economy/131389/without-taxpayer-subsidies-new-car-market-twisted-while-it-shrank-buyers-gratuitated",
+        "https://www.goauto.com.au/news/nz-sales/nz-sales-2024-registrations-down-13-5pc/2025-01-08/95411.html"
+      ]
+    },
+    "bev_sales": {
+      "dashboard_value": 8500,
+      "verified_value": "~6,748 (2024 BEV-only, eninrac.com citing IEA data)",
+      "status": "DISCREPANCY",
+      "confidence": "HIGH",
+      "note": "Dashboard shows 8,500 BEV sales. Verified 2024 BEV sales ~6,748 (74% drop from 21,611 in 2023). If dashboard targets 2025, BEV recovery may bring it higher but 8,500 is unverified for 2025. The 6,748 figure is BEV-only; PEV (BEV+PHEV) market share was 11% per statbase.org. Dashboard overstates by ~26% if comparing to 2024.",
+      "source": "eninrac.com (IEA data), statbase.org",
+      "source_urls": [
+        "https://statbase.org/data/nzl-ev-sales-share"
+      ]
+    },
+    "bev_penetration_pct": {
+      "dashboard_value": 7.7,
+      "verified_value": "~7.7% (BEV-only for 2024: 6,748 / 87,571)",
+      "status": "VERIFIED",
+      "confidence": "HIGH",
+      "note": "Math checks out: 6,748 BEV / 87,571 passenger cars = 7.7%. statbase.org shows 11% for PEV (BEV+PHEV). Dashboard correctly shows BEV-only penetration. Market collapsed from 14.2% PEV in 2023 after feebate scheme ended.",
+      "source": "statbase.org (IEA), eninrac.com, interest.co.nz",
+      "source_urls": [
+        "https://statbase.org/data/nzl-ev-sales-share"
+      ]
+    },
+    "chinese_brand_sales": {
+      "dashboard_value": 8000,
+      "verified_value": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "note": "No specific Chinese brand total found in this search round. MG (SAIC) is a top brand in NZ per dashboard. GoAuto mentions BYD Seal as top EV model in Jan 2024 (31 units). Plausible range: 5,000-10,000 for all Chinese brands combined.",
+      "source": "Requires dedicated search for MG, BYD, GWM, Chery NZ sales data"
+    },
+    "chinese_bev_sales": {
+      "dashboard_value": 3200,
+      "verified_value": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "note": "No specific Chinese brand BEV total found. BYD Seal was #1 EV in Jan 2024 with 31 units. MG ZS EV also popular. Given total BEV market ~6,748, Chinese brands likely hold 30-50% = 2,000-3,400. Dashboard 3,200 is plausible.",
+      "source": "Requires dedicated search"
+    },
+    "benchmark_rate": {
+      "dashboard_value": "2.25% (RBNZ OCR, Nov 2025)",
+      "verified_value": "2.25% (RBNZ OCR)",
+      "status": "VERIFIED",
+      "confidence": "HIGH",
+      "note": "Trading Economics confirms RBNZ OCR at 2.25% as of May 2026, unchanged since Nov 2025. Third consecutive hold at May 2026 meeting. Rate cut from higher levels during 2024-2025.",
+      "source": "Trading Economics, RBNZ",
+      "source_urls": [
+        "https://tradingeconomics.com/new-zealand/interest-rate"
+      ]
+    },
+    "avg_loan_rate": {
+      "dashboard_value": "7.9%-15%",
+      "verified_value": "UNVERIFIED (plausible range)",
+      "status": "PLAUSIBLE",
+      "note": "NZ auto loan rates are typically higher than headline OCR due to risk premiums. With OCR at 2.25%, bank lending rates for consumers typically 7-15% range. Dashboard range plausible but unverified.",
+      "source": "Requires verification from NZ bank websites"
+    },
+    "npl_rate": {
+      "dashboard_value": "0.5%-0.8%",
+      "verified_value": "UNVERIFIED (plausible range)",
+      "status": "PLAUSIBLE",
+      "note": "NZ banking sector generally has low NPL ratios. 0.5%-0.8% for auto loans is plausible for NZ market. RBNZ Financial Stability Reports would have exact data.",
+      "source": "Requires RBNZ FSR verification"
+    },
+    "finance_penetration": {
+      "dashboard_value": "65%-70%",
+      "verified_value": "UNVERIFIED (plausible range)",
+      "status": "PLAUSIBLE",
+      "note": "NZ has a mature auto finance market with dealer financing, bank loans, and leasing. 65%-70% penetration is plausible for a developed market. No direct source found in this round.",
+      "source": "Requires industry report verification"
+    }
+  },
+  "summary": {
+    "total_fields": 13,
+    "verified": 4,
+    "approximate": 2,
+    "plausible": 3,
+    "discrepancy": 2,
+    "major_discrepancy": 0,
+    "unverified": 2,
+    "critical_issues": [
+      "Total sales: Dashboard 110,000 likely understates 2025 full year (MIA YTD extrapolation ~120-125K) but may be reasonable if 2024 total vehicles (incl. commercial) ~101K",
+      "BEV sales: Dashboard 8,500 exceeds verified 2024 figure of 6,748 by 26%. 2025 recovery could narrow gap but 8,500 is unverified",
+      "BEV penetration 7.7% is mathematically consistent with 6,748 BEV / 87,571 cars for 2024"
+    ],
+    "recommended_corrections": {
+      "total_sales": "Update to ~120000 if targeting 2025 full year, or ~101000 if targeting 2024 total vehicles incl. commercial",
+      "bev_sales": "Update to ~6748 if targeting 2024; 2025 figure TBD pending MIA annual release",
+      "note": "Dashboard subtitle says 'Sales: 2025 Full Year' but BEV penetration math matches 2024 data. Clarify target year."
+    }
+  },
+  "data_sources": {
+    "car_sales": {
+      "url": "https://www.interest.co.nz/economy/131389/without-taxpayer-subsidies-new-car-market-twisted-while-it-shrank-buyers-gratuitated",
+      "accessed": "2026-05-28",
+      "key_finding": "87,571 new passenger cars sold in NZ in 2024, lowest since 2014, down 13.5% from 2023"
+    },
+    "ev_sales": {
+      "url": "https://statbase.org/data/nzl-ev-sales-share",
+      "accessed": "2026-05-28",
+      "key_finding": "EV sales share in NZ 2024: 11% (PEV); BEV-only ~6,748 units (eninrac.com), down 74% from 2023"
+    },
+    "interest_rate": {
+      "url": "https://tradingeconomics.com/new-zealand/interest-rate",
+      "accessed": "2026-05-28",
+      "key_finding": "RBNZ OCR at 2.25%, unchanged since Nov 2025, third consecutive hold at May 2026 meeting"
+    },
+    "population_gdp": {
+      "url": "https://en.wikipedia.org/wiki/New_Zealand",
+      "accessed": "2026-05-28",
+      "key_finding": "Population ~5.35M (May 2026 est), GDP per capita $52,023 nominal (2026)"
+    },
+    "goauto_registrations": {
+      "url": "https://www.goauto.com.au/news/nz-sales/nz-sales-2024-registrations-down-13-5pc/2025-01-08/95411.html",
+      "accessed": "2026-05-28",
+      "key_finding": "NZ 2024 registrations down 13.5%, Toyota led with 30,203 units"
+    },
+    "mia_ytd": {
+      "url": "https://www.mia.org.nz",
+      "accessed": "2026-05-28",
+      "key_finding": "MIA YTD Apr 2025: 41,365 total vehicles; YTD Apr 2026: 46,688 (+11.7% YoY)"
+    }
+  }
+}

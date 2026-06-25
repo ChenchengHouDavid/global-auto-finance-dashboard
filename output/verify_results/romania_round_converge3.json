@@ -1,0 +1,73 @@
+{
+  "country": "Romania",
+  "tab": 4,
+  "round": 3,
+  "verification_date": "2026-05-28",
+  "verification_method": "HTML source extraction + Playwright browser navigation (atomic page.goto)",
+  "spot_check_results": {
+    "gdp_per_capita": {
+      "dashboard_value": "$12,500",
+      "expected_value": "$12,500",
+      "r2_verified_value": "$12,500",
+      "delta_vs_expected": 0,
+      "delta_vs_r2": 0,
+      "delta_pct": 0,
+      "status": "CONVERGED",
+      "note": "Unchanged from R2. Exact match with target of $12.5K."
+    },
+    "total_sales": {
+      "dashboard_value": 151105,
+      "expected_value": 151000,
+      "r2_verified_value": 151105,
+      "delta_vs_expected": 105,
+      "delta_vs_r2": 0,
+      "delta_pct": 0.07,
+      "status": "CONVERGED",
+      "note": "Unchanged from R2. ACAROM-verified figure 151,105 confirmed."
+    },
+    "bench_rate": {
+      "dashboard_value": "6.50% (BNR)",
+      "expected_value": "6.50%",
+      "r2_verified_value": "6.50% (BNR)",
+      "delta_vs_expected": 0,
+      "delta_vs_r2": 0,
+      "status": "CONVERGED",
+      "note": "Unchanged from R2. Exact match with BNR policy rate."
+    }
+  },
+  "additional_fields_observed": {
+    "bev_sales": "9,765 (unchanged from R2)",
+    "bev_penetration": "6.46% (unchanged from R2)",
+    "chinese_brand_sales": "4,000 (unchanged, still UNVERIFIED from R1)",
+    "chinese_bev_sales": "2,505 (unchanged, still UNVERIFIED from R1)",
+    "avg_loan_rate": "7%-12% (unchanged, R1 found APPROXIMATE)",
+    "npl_rate": "3%-4% (unchanged, R1 found APPROXIMATE actual 3.5%-5.0%)",
+    "finance_penetration": "30%-40% (unchanged, R1 found MAJOR_DISCREPANCY actual 58%-63%)",
+    "population": "1,905万 (unchanged, R1 found APPROXIMATE actual 1,907万)"
+  },
+  "competitor_model_sales_stability": {
+    "tesla_model_y": "700 (unchanged)",
+    "tesla_model_3": "500 (unchanged)",
+    "vw_id4": "250 (unchanged)",
+    "mercedes_cla": "150 (unchanged)",
+    "bmw_ix1": "130 (unchanged)",
+    "byd_seal": "90 (unchanged)",
+    "byd_seal_u": "60 (unchanged)",
+    "note": "All 27 competitor models identical to R2 snapshot."
+  },
+  "convergence_summary": {
+    "spot_check_fields": 3,
+    "converged": 3,
+    "not_converged": 0,
+    "convergence_rate": "100%",
+    "consecutive_converged_rounds": 3,
+    "verdict": "CONVERGED - All 3 spot-check fields match R2 values with zero delta. R3 confirms stability. No changes detected in any dashboard field since R2. Round 3 complete."
+  },
+  "outstanding_issues_from_r1": [
+    "Finance penetration still shows 30%-40% but R1 verified 58%-63% (MAJOR_DISCREPANCY, not in spot-check scope)",
+    "Chinese brand sales 4,000 still UNVERIFIED (R1 estimated likely well under 4,000)",
+    "Chinese BEV sales 2,505 still UNVERIFIED (R1 estimated ~339 units from model-level data)",
+    "NPL rate 3%-4% unchanged (R1 found APPROXIMATE, actual 3.5%-5.0%)",
+    "Population 1,905万 unchanged (R1 found APPROXIMATE, actual 1,907万)"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "country": "Romania",
+  "tab": 1,
+  "round": 1,
+  "verification_date": "2026-05-28",
+  "search_queries_used": [
+    "Romania 2024 total new car registrations 165000 OR 170000 OR 175000 ACAROM",
+    "BNR rata de referinta 2025 Romania benchmark interest rate",
+    "Romania 2024 BEV electric vehicle registrations market share percentage"
+  ],
+  "field_verification": {
+    "population": {
+      "dashboard_value": "1,905万",
+      "verified_value": "19.07 million (1,907万)",
+      "status": "APPROXIMATE",
+      "confidence": "HIGH",
+      "note": "Very close. Trading Economics shows 19.07M (2024) and 19.04M (Dec 2025). Dashboard 1,905万 is within rounding tolerance.",
+      "source": "Trading Economics Romania Population",
+      "source_urls": ["https://tradingeconomics.com/romania/population"]
+    },
+    "gdp_per_capita": {
+      "dashboard_value": "$18,000",
+      "verified_value": "$12,493",
+      "status": "MAJOR_DISCREPANCY",
+      "confidence": "HIGH",
+      "delta": -5507,
+      "delta_pct": -30.6,
+      "note": "Dashboard massively overstates GDP per capita by ~$5,500 (44% overstated). Trading Economics confirms $12,493 for 2024. Dashboard figure of $18,000 may be confused with GDP per capita PPP (~$37,000) or another country.",
+      "source": "Trading Economics Romania GDP per Capita",
+      "source_urls": ["https://tradingeconomics.com/romania/gdp-per-capita"]
+    },
+    "eu_status": {
+      "dashboard_value": "EU Member",
+      "verified_value": "EU Member",
+      "status": "VERIFIED",
+      "confidence": "HIGH",
+      "note": "Romania has been an EU member state since January 1, 2007.",
+      "source": "General knowledge, EU official records"
+    },
+    "currency": {
+      "dashboard_value": "RON",
+      "verified_value": "RON (Romanian Leu)",
+      "status": "VERIFIED",
+      "confidence": "HIGH",
+      "note": "Confirmed. Romania uses RON (ISO code), not yet in Eurozone. Exchange rate ~1 EUR = 4.95-5.00 RON.",
+      "source": "Deep research report, BNR"
+    },
+    "total_sales": {
+      "dashboard_value": 170000,
+      "verified_value": 151105,
+      "status": "DISCREPANCY",
+      "confidence": "HIGH",
+      "delta": -18895,
+      "delta_pct": -11.1,
+      "note": "Dashboard overstates total sales by ~18,895 units (12.5%). ACAROM via EVmarket.ro and Ziarul Financiar both confirm 151,105 new car registrations in 2024, up 4.49% from 144,611 in 2023.",
+      "source": "ACAROM via EVmarket.ro, Ziarul Financiar",
+      "source_urls": [
+        "https://evmarket.ro/en/news/new-car-registrations-in-Romania-2024-52468/",
+        "https://www.zf.ro/companii/piata-auto-in-2024-inmatricularile-de-masini-noi-din-romania-au-22657173"
+      ]
+    },
+    "bev_sales": {
+      "dashboard_value": 13000,
+      "verified_value": 9765,
+      "status": "DISCREPANCY",
+      "confidence": "HIGH",
+      "delta": -3235,
+      "delta_pct": -24.9,
+      "note": "Dashboard overstates BEV sales by ~3,235 units (25%). EVmarket.ro confirms 9,765 full-electric registrations in 2024, down 32% vs 2023. EAFO independently confirms ~9,822 BEVs at 6.5% share.",
+      "source": "EVmarket.ro, EAFO",
+      "source_urls": [
+        "https://evmarket.ro/en/news/new-car-registrations-in-Romania-2024-52468/",
+        "https://alternative-fuels-observatory.ec.europa.eu/general-information/news/romania-ev-registrations-grow-25-2024-despite-decline-bevs"
+      ]
+    },
+    "bev_penetration_pct": {
+      "dashboard_value": 7.6,
+      "verified_value": 6.46,
+      "status": "DISCREPANCY",
+      "confidence": "HIGH",
+      "delta": -1.14,
+      "note": "Dashboard overstates BEV penetration by 1.14pp. EAFO confirms 6.5% BEV market share in 2024, down from 10.7% in 2023. The decline was due to the end of generous EV subsidies (Rabla Plus program changes).",
+      "source": "EAFO, EVmarket.ro",
+      "source_urls": [
+        "https://alternative-fuels-observatory.ec.europa.eu/general-information/news/romania-ev-registrations-grow-25-2024-despite-decline-bevs"
+      ]
+    },
+    "chinese_brand_sales": {
+      "dashboard_value": 4000,
+      "verified_value": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "note": "Cannot confirm total Chinese brand sales from available data. Top brand list shows no Chinese brands in top 10 (Dacia 44,430; Toyota 12,818; Skoda 10,612; Hyundai 10,268; Renault 10,252; VW 9,623; Ford 6,493; Mercedes 5,430; BMW 4,895; Suzuki 4,435). MG, BYD, XPeng appear in BEV model lists but with small volumes (BYD ~150 units, XPeng ~39 units). Total Chinese brand sales likely well under 4,000.",
+      "source": "EVmarket.ro brand rankings, BEV model data"
+    },
+    "chinese_bev_sales": {
+      "dashboard_value": 2505,
+      "verified_value": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "note": "Cannot confirm. BEV model data shows BYD SEAL 90 + BYD Seal U 60 + XPeng G6 18 + XPeng G9 12 + XPeng P7/P7+ 9 + MG MG4 150 = ~339 units from Chinese brands. Dashboard figure of 2,505 appears significantly overstated based on available model-level data.",
+      "source": "EVmarket.ro BEV model rankings"
+    },
+    "benchmark_rate": {
+      "dashboard_value": "5%-6% (BNR)",
+      "verified_value": "6.50%",
+      "status": "DISCREPANCY",
+      "confidence": "HIGH",
+      "note": "Dashboard states 5%-6% but BNR policy rate is 6.50%, which is OUTSIDE the stated range. The rate has been held at 6.50% since August 2024, when it was cut from 7.00%. Trading Economics and deep research report both confirm 6.50%.",
+      "source": "Trading Economics, BNR, Deep research report",
+      "source_urls": ["https://tradingeconomics.com/romania/interest-rate"]
+    },
+    "avg_loan_rate": {
+      "dashboard_value": "7%-12%",
+      "verified_value": "8.5%-13.0% (banks); 6.9%-10.9% (captive)",
+      "status": "APPROXIMATE",
+      "confidence": "MEDIUM",
+      "note": "Dashboard range is broadly plausible but slightly understated on the lower end. Major banks (BCR, BRD, BT) offer 8.5%-13.0% APR. Captive finance (VWFS, RCI) can go as low as 6.9% with promotional rates. Non-bank lenders go up to 15%. The 7%-12% range captures most but not all of the market.",
+      "source": "Deep research report, BCR.ro, BRD.ro, Banca Transilvania"
+    },
+    "npl_rate": {
+      "dashboard_value": "3%-4%",
+      "verified_value": "3.5%-5.0% (consumer credit incl. auto)",
+      "status": "APPROXIMATE",
+      "confidence": "MEDIUM",
+      "note": "Dashboard range is plausible but slightly understated. Overall banking sector NPL is 2.5%-3.5%, but consumer credit (which includes auto loans) runs higher at 3.5%-5.0%. The dashboard's 3%-4% captures the lower end of the consumer credit NPL range.",
+      "source": "BNR Financial Stability Reports, EBA Risk Dashboard, Deep research report"
+    },
+    "finance_penetration": {
+      "dashboard_value": "30%-40%",
+      "verified_value": "58%-63%",
+      "status": "MAJOR_DISCREPANCY",
+      "confidence": "HIGH",
+      "delta": +23,
+      "note": "Dashboard massively UNDERSTATES finance penetration by ~20-25pp. Deep research report and TraceData market intelligence both confirm Romania auto finance penetration at 58%-63% in 2024, with 72% of new vehicle purchases financed through loans or leases in 2023. The 30%-40% figure appears to refer only to bank auto loans, excluding leasing and OEM finance.",
+      "source": "Deep research report, TraceData Romania Auto Finance Market",
+      "source_urls": ["https://www.tracedataresearch.com/industry-report/romania-auto-finance-market"]
+    }
+  },
+  "summary": {
+    "total_fields": 13,
+    "verified": 3,
+    "approximate": 3,
+    "plausible": 0,
+    "discrepancy": 4,
+    "major_discrepancy": 2,
+    "unverified": 2,
+    "critical_issues": [
+      "GDP per capita overstated by ~$5,500 (44%): $18,000 vs verified $12,493",
+      "Finance penetration understated by ~20-25pp: 30%-40% vs verified 58%-63%",
+      "Total sales overstated by ~18,895 units (12.5%): 170,000 vs verified 151,105",
+      "BEV sales overstated by ~3,235 units (25%): 13,000 vs verified 9,765",
+      "BEV penetration overstated by 1.14pp: 7.6% vs verified 6.46%",
+      "Benchmark rate stated range (5%-6%) is below actual rate of 6.50%"
+    ],
+    "recommended_corrections": {
+      "gdp_per_capita": "$12,493",
+      "total_sales": 151105,
+      "bev_sales": 9765,
+      "bev_penetration_pct": 6.46,
+      "benchmark_rate": "6.50%",
+      "finance_penetration": "58%-63%"
+    }
+  },
+  "data_sources": {
+    "car_sales": {
+      "url": "https://evmarket.ro/en/news/new-car-registrations-in-Romania-2024-52468/",
+      "accessed": "2026-05-28",
+      "key_finding": "151,105 new car registrations in 2024, +4.49% vs 2023; BEV 9,765 units (-32%), 6.46% share"
+    },
+    "bev_penetration": {
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/general-information/news/romania-ev-registrations-grow-25-2024-despite-decline-bevs",
+      "accessed": "2026-05-28",
+      "key_finding": "BEV 6.5% market share in 2024, down from 10.7% in 2023; Dacia Spring 3,263 units, Tesla Model 3 1,679 units"
+    },
+    "interest_rate": {
+      "url": "https://tradingeconomics.com/romania/interest-rate",
+      "accessed": "2026-05-28",
+      "key_finding": "BNR policy rate 6.50%, held since August 2024"
+    },
+    "gdp_per_capita": {
+      "url": "https://tradingeconomics.com/romania/gdp-per-capita",
+      "accessed": "2026-05-28",
+      "key_finding": "GDP per capita $12,493 in 2024"
+    },
+    "population": {
+      "url": "https://tradingeconomics.com/romania/population",
+      "accessed": "2026-05-28",
+      "key_finding": "Population 19.07M (2024), 19.04M (Dec 2025)"
+    },
+    "auto_finance": {
+      "url": "https://www.tracedataresearch.com/industry-report/romania-auto-finance-market",
+      "accessed": "2026-05-28",
+      "key_finding": "Romania auto finance market RON 18B in 2023; 72% of new vehicles financed; 7.5%-10% average auto loan rates"
+    }
+  }
+}

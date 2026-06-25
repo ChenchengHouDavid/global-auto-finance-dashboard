@@ -1,0 +1,12 @@
+{
+  "country": "Saudi Arabia",
+  "bev_top10": [],
+  "total_bev_sales": 15000,
+  "bev_penetration_pct": 2.0,
+  "competitors": [
+    {"model": "Tesla Model Y", "sales": null},
+    {"model": "Tesla Model 3", "sales": null},
+    {"model": "BYD Atto 3", "sales": null}
+  ],
+  "note": "No official model-level data"
+}

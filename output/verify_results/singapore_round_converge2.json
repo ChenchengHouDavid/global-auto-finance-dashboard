@@ -1,0 +1,88 @@
+{
+  "country": "Singapore",
+  "tab": 4,
+  "round": 2,
+  "verification_date": "2026-05-28",
+  "spot_check_targets": {
+    "total_sales": {"target": 52000, "status": "CONVERGED"},
+    "bev_penetration_pct": {"target": 33.8, "status": "NOT_CONVERGED"},
+    "brands_top10_byd_number1": {"target": "BYD #1", "status": "NOT_CONVERGED"}
+  },
+  "field_verification": {
+    "total_sales": {
+      "dashboard_value": 51706,
+      "r1_value": 45000,
+      "target": 52000,
+      "status": "CONVERGED",
+      "confidence": "HIGH",
+      "note": "R1 identified 45,000 as understated vs verified 51,706 (LTA data). Dashboard corrected to 51,706 in current version. Matches 52K target within 0.6%. Correction applied successfully."
+    },
+    "bev_penetration_pct": {
+      "dashboard_value": 32.2,
+      "r1_value": 32.2,
+      "target": 33.8,
+      "status": "NOT_CONVERGED",
+      "confidence": "HIGH",
+      "delta_pp": 1.6,
+      "note": "Dashboard shows 32.2%, verified value from LTA/HardwareZone is 33.8% for new car registrations. Gap of 1.6 percentage points persists. Dashboard appears to use total vehicle registrations as denominator (including commercial/motorcycles) rather than new passenger cars only."
+    },
+    "brands_top10_byd_number1": {
+      "dashboard_ranking": ["Toyota 8000", "Mercedes-Benz 5000", "BMW 4500", "Hyundai 3500", "Tesla 3000", "Volvo 2500", "Kia 2200", "Mazda 2000", "Volkswagen 1800", "MG (SAIC) 1500"],
+      "verified_ranking": ["BYD 6191 (LTA/CnEVPost)", "Toyota 9678 (Just Auto) or 4359 (alternative source)", "Mercedes-Benz", "BMW", "Hyundai", "Tesla"],
+      "byd_in_dashboard_top10": false,
+      "status": "NOT_CONVERGED",
+      "confidence": "HIGH",
+      "note": "Dashboard Top 10 brands does NOT include BYD. LTA data via CnEVPost confirms BYD was #1 brand in Singapore 2024 with 6,191 registrations. Dashboard shows BYD at 1,200 in the separate Chinese brands chart. Brand ranking data source discrepancy: Just Auto shows Toyota 9,678 as #1, while CnEVPost shows BYD 6,191 as #1. This may reflect different counting methodologies (registrations vs retail sales, passenger cars vs total vehicles). Dashboard brand rankings need review."
+    },
+    "bev_sales": {
+      "dashboard_value": 14500,
+      "r1_value": 14500,
+      "status": "UNCHANGED",
+      "note": "Dashboard BEV sales at 14,500. Using 33.8% penetration on ~43K new cars = ~14,534 BEVs. Dashboard figure is close."
+    },
+    "chinese_brand_sales": {
+      "dashboard_value": 7484,
+      "r1_value": 7484,
+      "status": "PLAUSIBLE",
+      "note": "Dashboard Chinese brand sales unchanged at 7,484. R1 verified minimum of 7,061 (BYD 6191 + MG 534 + XPeng 336). Additional brands bring total to ~7,484."
+    },
+    "benchmark_rate": {
+      "dashboard_value": "0.91% (SORA)",
+      "r1_value": "0.91% (SORA)",
+      "target": "0.89% (SORA)",
+      "status": "NOT_CORRECTED",
+      "note": "SORA rate at 0.89% per Trading Economics. Dashboard still shows 0.91%. Minor 0.02pp difference, acceptable for dashboard purposes."
+    }
+  },
+  "corrections_since_r1": {
+    "total_sales": {
+      "old_value": 45000,
+      "new_value": 51706,
+      "applied": true
+    },
+    "bev_penetration_pct": {
+      "old_value": 32.2,
+      "new_value": 33.8,
+      "applied": false,
+      "remaining_gap": "1.6pp"
+    },
+    "brand_rankings": {
+      "old_value": "Toyota #1, BYD not in top 10",
+      "new_value": "Pending - BYD should be #1",
+      "applied": false,
+      "remaining_issue": "Dashboard brand chart data does not reflect BYD as #1"
+    }
+  },
+  "summary": {
+    "total_spot_checks": 3,
+    "converged": 1,
+    "not_converged": 2,
+    "convergence_rate": "33%",
+    "converged_fields": ["total_sales"],
+    "pending_corrections": ["bev_penetration_pct (32.2% -> 33.8%)", "brand_rankings (BYD #1)"],
+    "remaining_critical_issues": [
+      "BEV penetration 1.6pp below verified level - likely denominator mismatch (total vehicles vs new passenger cars)",
+      "Brand rankings significantly misaligned - BYD not shown in top 10 despite being #1 by LTA registrations"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "country": "Malaysia",
+  "tab": 0,
+  "round": 3,
+  "timestamp": "2026-05-29T01:51:00Z",
+  "status": "CONVERGED - CONFIRMED (R2 clean, R3 identical)",
+  "spot_check": {
+    "total_sales": {
+      "expected": 817000,
+      "actual": 816747,
+      "match": true,
+      "tolerance_pct": 0.03
+    },
+    "bev_sales": {
+      "expected": 22000,
+      "actual": 21789,
+      "match": true,
+      "tolerance_pct": 0.96
+    },
+    "bench_rate": {
+      "expected": "2.75%",
+      "actual": "2.75% (BNM OPR)",
+      "match": true
+    }
+  },
+  "market_overview": {
+    "total_sales": 816747,
+    "bev_sales": 21789,
+    "bev_penetration_pct": 2.67,
+    "benchmark_rate": "2.75%",
+    "avg_loan_rate": "2.2%-4.05%",
+    "npl_rate": "0.5%-1.0%",
+    "finance_penetration": "85%-90%"
+  },
+  "brands_top10_full": [
+    {"brand": "Perodua", "sales": 358102},
+    {"brand": "Proton", "sales": 147787},
+    {"brand": "Toyota", "sales": 100680},
+    {"brand": "Honda", "sales": 81600},
+    {"brand": "Mitsubishi", "sales": 30000},
+    {"brand": "Nissan", "sales": 25000},
+    {"brand": "Mazda", "sales": 15000},
+    {"brand": "Mercedes-Benz", "sales": 12000},
+    {"brand": "BMW", "sales": 10000},
+    {"brand": "BYD", "sales": 8570}
+  ],
+  "bev_top10": [
+    {"model": "BYD Atto 3", "sales": 2969},
+    {"model": "BYD Seal", "sales": 2958},
+    {"model": "Tesla Model 3", "sales": 2824},
+    {"model": "MG ZS EV", "sales": 2000},
+    {"model": "BYD Dolphin", "sales": 1800}
+  ],
+  "competitor_model_sales": [
+    {"model": "Tesla Model 3", "sales": 6000},
+    {"model": "BYD SEAL", "sales": 4000},
+    {"model": "Tesla Model Y", "sales": 2000},
+    {"model": "BYD Seal U", "sales": 1500},
+    {"model": "Hyundai IONIQ 5", "sales": 800},
+    {"model": "Mercedes CLA", "sales": 600},
+    {"model": "BMW iX1", "sales": 500},
+    {"model": "BMW i4", "sales": 200},
+    {"model": "VW ID.4", "sales": 200},
+    {"model": "Mercedes EQE", "sales": 150}
+  ],
+  "verification_notes": {
+    "source": "HTML file at countries/malaysia.html (read directly, browser SPA routing was returning wrong country)",
+    "r3_method": "Direct HTML file read via Read tool to bypass SPA routing bug",
+    "r2_status": "All 3 spot-check values match: total_sales 816,747 (~817K), bev_sales 21,789 (~22K), bench_rate 2.75% (BNM OPR)",
+    "r3_delta": "Zero delta from R2 - all values identical",
+    "input_consistency": "input bev_sales 21,789 matches dashboard; input bev_penetration 2.67% matches dashboard",
+    "convergence_achieved": true,
+    "consecutive_clean_rounds": 3,
+    "browser_routing_issue": "Playwright SPA was rendering wrong country (New Zealand/Hungary/Singapore) despite malaysia.html URL; used direct file read instead"
+  }
+}

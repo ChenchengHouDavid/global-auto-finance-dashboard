@@ -1,0 +1,81 @@
+{
+  "country": "西班牙",
+  "country_en": "Spain",
+  "tab": 2,
+  "source": "countries/spain.html",
+  "fields": {
+    "population": "4,932万",
+    "gdp_per_capita": "$33,493",
+    "eu_status": "EU Member",
+    "currency": "EUR",
+    "total_sales": 1010000,
+    "bev_sales": 111775,
+    "bev_penetration": "11.1%",
+    "chinese_brand_sales": 66100,
+    "chinese_brand_bev_sales": 2500,
+    "energy_mix": {
+      "燃油": 45,
+      "混动": 43,
+      "纯电": 11.1,
+      "其他": 0.9
+    },
+    "channel_mix": {
+      "private": 52,
+      "sme": 20,
+      "rac": 10,
+      "fleet": 18
+    },
+    "brand_top10": [
+      {"brand": "Toyota", "sales": 94000},
+      {"brand": "Volkswagen", "sales": 78000},
+      {"brand": "SEAT", "sales": 65000},
+      {"brand": "Renault", "sales": 55000},
+      {"brand": "Peugeot", "sales": 48000},
+      {"brand": "Hyundai", "sales": 45000},
+      {"brand": "BMW", "sales": 42000},
+      {"brand": "Mercedes-Benz", "sales": 38000},
+      {"brand": "Kia", "sales": 35000},
+      {"brand": "Dacia", "sales": 32000}
+    ],
+    "cn_top5": [
+      {"brand": "MG (SAIC)", "sales": 8000},
+      {"brand": "BYD", "sales": 3500},
+      {"brand": "Chery", "sales": 1500},
+      {"brand": "GWM", "sales": 1000},
+      {"brand": "Changan", "sales": 500}
+    ],
+    "finance": {
+      "benchmark_rate": "2.75% (ECB)",
+      "avg_loan_rate": "4.0%-6.0%",
+      "npl_rate": "0.4%-0.7%",
+      "finance_penetration": "50%-55%"
+    },
+    "finance_channels": {
+      "bank_direct": 40,
+      "dealer": 30,
+      "fintech": 10,
+      "independent_finance": 12
+    },
+    "top_banks": [
+      {"name": "Santander", "share": "22%"},
+      {"name": "BBVA", "share": "18%"},
+      {"name": "CaixaBank", "share": "15%"},
+      {"name": "Bankinter", "share": "8%"},
+      {"name": "Sabadell", "share": "6%"}
+    ],
+    "insurance": {
+      "top_insurers": "MAPFRE, Mutua Madrileña, Allianz, AXA, Liberty, Generali",
+      "channels": {
+        "broker": 35,
+        "dealer": 25,
+        "direct": 25,
+        "bank_insurance": 15
+      },
+      "products": {
+        "rc_obligatorio": 40,
+        "todo_riesgo": 35,
+        "todo_riesgo_con_franquicia": 25
+      }
+    }
+  }
+}

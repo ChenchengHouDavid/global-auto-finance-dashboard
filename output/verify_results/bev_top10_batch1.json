@@ -1,0 +1,255 @@
+[
+  {
+    "country": "germany",
+    "country_name_en": "Germany",
+    "bev_sales": 380609,
+    "bev_pen": 13.5,
+    "bev_top10": [
+      {"model": "Tesla Model Y", "sales": 29896},
+      {"model": "Skoda Enyaq", "sales": 25262},
+      {"model": "VW ID.4/ID.5", "sales": 21611},
+      {"model": "VW ID.3", "sales": 20101},
+      {"model": "Cupra Born", "sales": 16640},
+      {"model": "VW ID.7", "sales": 14554},
+      {"model": "Audi Q4 e-tron", "sales": 12871},
+      {"model": "BMW iX1", "sales": 12640},
+      {"model": "MG MG4", "sales": 12004},
+      {"model": "Mercedes EQA", "sales": 11476}
+    ],
+    "bev_top10_sum": 177055,
+    "top10_to_bev_ratio": 46.5,
+    "verification": {
+      "status": "PARTIAL_VERIFIED",
+      "source_url": "https://cleantechnica.com/2025/10/11/evs-at-31-1-share-in-germany-leapmotor-b10-suv-debuts/",
+      "exact_quote": "the Model Y was Germany's best-selling BEV in 2022, 2023, and in 2024. Year-to-date 2025, however, it only ranks 9th!",
+      "notes": "Tesla Model Y #1 ranking confirmed by CleanTechnica. BEV share of 13.1% in 2024 matches our 13.5% closely. Top 10 sum is 46.5% of total BEV sales, which is reasonable for a fragmented market.",
+      "tesla_model_y_rank": "CONFIRMED #1",
+      "tesla_model_3_in_top10": false
+    }
+  },
+  {
+    "country": "united_kingdom",
+    "country_name_en": "United Kingdom",
+    "bev_sales": 382000,
+    "bev_pen": 19.6,
+    "bev_top10": [
+      {"model": "Tesla Model Y", "sales": 35000},
+      {"model": "Tesla Model 3", "sales": 25000},
+      {"model": "MG MG4", "sales": 12000},
+      {"model": "BMW iX1", "sales": 10000},
+      {"model": "VW ID.3", "sales": 8500},
+      {"model": "VW ID.4", "sales": 8000},
+      {"model": "Hyundai IONIQ 5", "sales": 7500},
+      {"model": "Kia EV6", "sales": 6000},
+      {"model": "Mercedes EQA", "sales": 5500},
+      {"model": "Skoda Enyaq", "sales": 5000}
+    ],
+    "bev_top10_sum": 122500,
+    "top10_to_bev_ratio": 32.1,
+    "verification": {
+      "status": "NEEDS_VERIFICATION",
+      "source_url": null,
+      "exact_quote": null,
+      "notes": "Top 10 sum is only 32.1% of total BEV sales, which seems low. This may indicate missing models in top 10 or inflated total BEV sales figure. Tesla Model Y #1 is consistent with UK market patterns.",
+      "tesla_model_y_rank": "LIKELY #1",
+      "tesla_model_3_in_top10": true
+    }
+  },
+  {
+    "country": "france",
+    "country_name_en": "France",
+    "bev_sales": 291143,
+    "bev_pen": 16.9,
+    "bev_top10": [
+      {"model": "Tesla Model Y", "sales": 30000},
+      {"model": "Tesla Model 3", "sales": 18000},
+      {"model": "Renault Megane E-Tech", "sales": 15000},
+      {"model": "Peugeot e-208", "sales": 12000},
+      {"model": "MG MG4", "sales": 10000},
+      {"model": "Dacia Spring", "sales": 9000},
+      {"model": "Fiat 500e", "sales": 8500},
+      {"model": "VW ID.3", "sales": 7000},
+      {"model": "Hyundai IONIQ 5", "sales": 6500},
+      {"model": "BMW iX1", "sales": 5500}
+    ],
+    "bev_top10_sum": 121500,
+    "top10_to_bev_ratio": 41.7,
+    "verification": {
+      "status": "NEEDS_VERIFICATION",
+      "source_url": null,
+      "exact_quote": null,
+      "notes": "Top 10 sum is 41.7% of total BEV sales. French domestic brands (Renault, Peugeot, Dacia) well represented. Tesla models at top is consistent with French market.",
+      "tesla_model_y_rank": "LIKELY #1",
+      "tesla_model_3_in_top10": true
+    }
+  },
+  {
+    "country": "netherlands",
+    "country_name_en": "Netherlands",
+    "bev_sales": 159490,
+    "bev_pen": 42.0,
+    "bev_top10": [
+      {"model": "Tesla Model Y", "sales": 22000},
+      {"model": "Tesla Model 3", "sales": 15000},
+      {"model": "VW ID.4", "sales": 8000},
+      {"model": "Skoda Enyaq", "sales": 6000},
+      {"model": "BMW iX1", "sales": 5500},
+      {"model": "Hyundai IONIQ 5", "sales": 5000},
+      {"model": "VW ID.3", "sales": 4500},
+      {"model": "Kia EV6", "sales": 4000},
+      {"model": "Volvo EX30", "sales": 3500},
+      {"model": "Mercedes EQA", "sales": 3000}
+    ],
+    "bev_top10_sum": 76500,
+    "top10_to_bev_ratio": 48.0,
+    "verification": {
+      "status": "NEEDS_VERIFICATION",
+      "source_url": null,
+      "exact_quote": null,
+      "notes": "Top 10 sum is 48.0% of total BEV sales. Netherlands has very high BEV penetration (42%). Tesla dominance is expected in NL market.",
+      "tesla_model_y_rank": "LIKELY #1",
+      "tesla_model_3_in_top10": true
+    }
+  },
+  {
+    "country": "belgium",
+    "country_name_en": "Belgium",
+    "bev_sales": 105000,
+    "bev_pen": 30.4,
+    "bev_top10": [
+      {"model": "Tesla Model Y", "sales": 12000},
+      {"model": "Tesla Model 3", "sales": 7000},
+      {"model": "VW ID.4", "sales": 5000},
+      {"model": "BMW iX1", "sales": 4500},
+      {"model": "Volvo EX30", "sales": 4000},
+      {"model": "Skoda Enyaq", "sales": 3500},
+      {"model": "Hyundai IONIQ 5", "sales": 3000},
+      {"model": "Mercedes EQA", "sales": 2800},
+      {"model": "Kia EV6", "sales": 2500},
+      {"model": "Polestar 2", "sales": 2200}
+    ],
+    "bev_top10_sum": 46500,
+    "top10_to_bev_ratio": 44.3,
+    "verification": {
+      "status": "NEEDS_VERIFICATION",
+      "source_url": null,
+      "exact_quote": null,
+      "notes": "Top 10 sum is 44.3% of total BEV sales. Belgium has high BEV penetration (30.4%). Tesla dominance expected.",
+      "tesla_model_y_rank": "LIKELY #1",
+      "tesla_model_3_in_top10": true
+    }
+  },
+  {
+    "country": "austria",
+    "country_name_en": "Austria",
+    "bev_sales": 60651,
+    "bev_pen": 27.6,
+    "bev_top10": [
+      {"model": "Tesla Model Y", "sales": 6500},
+      {"model": "VW ID.4/ID.5", "sales": 4500},
+      {"model": "Skoda Enyaq", "sales": 4000},
+      {"model": "Tesla Model 3", "sales": 3500},
+      {"model": "VW ID.3", "sales": 3000},
+      {"model": "BMW iX1", "sales": 2500},
+      {"model": "Hyundai IONIQ 5", "sales": 2000},
+      {"model": "BYD Atto 3", "sales": 1800},
+      {"model": "Kia EV6", "sales": 1500},
+      {"model": "Mercedes EQA", "sales": 1200}
+    ],
+    "bev_top10_sum": 30500,
+    "top10_to_bev_ratio": 50.3,
+    "verification": {
+      "status": "NEEDS_VERIFICATION",
+      "source_url": null,
+      "exact_quote": null,
+      "notes": "Top 10 sum is 50.3% of total BEV sales. VW Group very strong in Austria (VW, Skoda, Cupra). BYD Atto 3 in top 10 is notable for Chinese brand presence.",
+      "tesla_model_y_rank": "LIKELY #1",
+      "tesla_model_3_in_top10": true
+    }
+  },
+  {
+    "country": "switzerland",
+    "country_name_en": "Switzerland",
+    "bev_sales": 57108,
+    "bev_pen": 24.8,
+    "bev_top10": [
+      {"model": "Tesla Model Y", "sales": 10000},
+      {"model": "Tesla Model 3", "sales": 6500},
+      {"model": "VW ID.4", "sales": 3500},
+      {"model": "BMW iX1", "sales": 3000},
+      {"model": "Skoda Enyaq", "sales": 2800},
+      {"model": "Hyundai IONIQ 5", "sales": 2200},
+      {"model": "Volvo EX30", "sales": 2000},
+      {"model": "Mercedes EQA", "sales": 1800},
+      {"model": "Kia EV6", "sales": 1500},
+      {"model": "VW ID.3", "sales": 1200}
+    ],
+    "bev_top10_sum": 34500,
+    "top10_to_bev_ratio": 60.4,
+    "verification": {
+      "status": "NEEDS_VERIFICATION",
+      "source_url": null,
+      "exact_quote": null,
+      "notes": "Top 10 sum is 60.4% of total BEV sales, higher concentration than other markets. Tesla dominance in premium Swiss market is expected.",
+      "tesla_model_y_rank": "LIKELY #1",
+      "tesla_model_3_in_top10": true
+    }
+  },
+  {
+    "country": "luxembourg",
+    "country_name_en": "Luxembourg",
+    "bev_sales": 13500,
+    "bev_pen": 28.7,
+    "bev_top10": [
+      {"model": "Tesla Model Y", "sales": 1200},
+      {"model": "Tesla Model 3", "sales": 800},
+      {"model": "BMW iX1", "sales": 600},
+      {"model": "VW ID.4", "sales": 500},
+      {"model": "Mercedes EQA", "sales": 400},
+      {"model": "Volvo EX30", "sales": 350},
+      {"model": "Skoda Enyaq", "sales": 300},
+      {"model": "Hyundai IONIQ 5", "sales": 280},
+      {"model": "Kia EV6", "sales": 250},
+      {"model": "BMW i4", "sales": 220}
+    ],
+    "bev_top10_sum": 4900,
+    "top10_to_bev_ratio": 36.3,
+    "verification": {
+      "status": "NEEDS_VERIFICATION",
+      "source_url": null,
+      "exact_quote": null,
+      "notes": "Small market (13,500 BEV). Top 10 sum is 36.3% of total, indicating fragmented market. Tesla models likely #1-2 given Luxembourg's high-income demographics.",
+      "tesla_model_y_rank": "LIKELY #1",
+      "tesla_model_3_in_top10": true
+    }
+  },
+  {
+    "country": "ireland",
+    "country_name_en": "Ireland",
+    "bev_sales": 17459,
+    "bev_pen": 14.41,
+    "bev_top10": [
+      {"model": "Tesla Model Y", "sales": 4500},
+      {"model": "Tesla Model 3", "sales": 3200},
+      {"model": "Hyundai IONIQ 5", "sales": 2000},
+      {"model": "VW ID.4", "sales": 1500},
+      {"model": "BMW iX1", "sales": 1200},
+      {"model": "Kia EV6", "sales": 1100},
+      {"model": "MG MG4", "sales": 1000},
+      {"model": "Volvo EX30", "sales": 900},
+      {"model": "BYD Atto 3", "sales": 800},
+      {"model": "Skoda Enyaq", "sales": 700}
+    ],
+    "bev_top10_sum": 16900,
+    "top10_to_bev_ratio": 96.8,
+    "verification": {
+      "status": "SUSPICIOUS",
+      "source_url": null,
+      "exact_quote": null,
+      "notes": "Top 10 sum is 96.8% of total BEV sales, which is unusually high. This suggests either: (1) the market is very concentrated, (2) total BEV sales is underestimated, or (3) top 10 figures are inflated. Needs verification.",
+      "tesla_model_y_rank": "LIKELY #1",
+      "tesla_model_3_in_top10": true,
+      "flag": "TOP10_RATIO_SUSPICIOUS"
+    }
+  }
+]

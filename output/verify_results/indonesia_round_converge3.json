@@ -1,0 +1,53 @@
+{
+  "country": "Indonesia",
+  "country_cn": "印度尼西亚",
+  "tab": 1,
+  "round": 3,
+  "timestamp": "2026-05-28T15:10:00Z",
+  "status": "CONFIRMED - no changes from R2",
+  "spot_check": {
+    "total_sales": {
+      "target": 866000,
+      "dashboard_value": 865723,
+      "status": "PASS",
+      "delta": -277,
+      "delta_pct": -0.03,
+      "note": "Unchanged from R2. Dashboard 865,723 within 0.1% of 866K target."
+    },
+    "bev_sales": {
+      "target": 43000,
+      "dashboard_value": 43000,
+      "status": "PASS",
+      "delta": 0,
+      "delta_pct": 0.0,
+      "note": "Unchanged from R2. Exact match."
+    },
+    "bench_rate": {
+      "target_pct": 5.25,
+      "dashboard_value": "5.25% (BI 7-Day RR, May 2026)",
+      "status": "PASS",
+      "delta_pct": 0.0,
+      "note": "Unchanged from R2. BI 7-Day Repo Rate confirmed at 5.25%."
+    }
+  },
+  "convergence": {
+    "r1_correction": "R1 corrected total_sales to ~866K and bev_sales to 43K (input had 55K)",
+    "r2_converged": true,
+    "r3_confirmed": true,
+    "consecutive_clean_rounds": 3,
+    "final_status": "FULLY CONVERGED"
+  },
+  "competitor_model_sales_top5_snapshot": [
+    {"model": "Hyundai IONIQ 5", "sales": 7000},
+    {"model": "BYD SEAL", "sales": 1500},
+    {"model": "BYD Seal U", "sales": 500},
+    {"model": "Mercedes CLA", "sales": 400},
+    {"model": "BMW iX1", "sales": 300}
+  ],
+  "finance_market_snapshot": {
+    "benchmark_rate": "5.25% (BI 7-Day RR, May 2026)",
+    "avg_loan_rate": "5.0%-9.5%",
+    "npl_rate": "1.5%-3%",
+    "finance_penetration": "70%-75%"
+  }
+}

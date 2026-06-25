@@ -1,0 +1,19 @@
+{
+  "country": "Indonesia",
+  "bev_top10": [
+    {"model": "BYD Atto 3", "sales": 10000},
+    {"model": "Wuling Air EV", "sales": 8000},
+    {"model": "Hyundai Ioniq 5", "sales": 7000},
+    {"model": "BYD Dolphin", "sales": 5000},
+    {"model": "MG ZS EV", "sales": 3000}
+  ],
+  "total_bev_sales": 55000,
+  "bev_penetration_pct": 6.1,
+  "competitors": [
+    {"model": "Tesla Model Y", "sales": 200},
+    {"model": "Tesla Model 3", "sales": 100},
+    {"model": "BMW iX1", "sales": 300},
+    {"model": "BYD SEAL", "sales": 1500},
+    {"model": "Hyundai IONIQ 5", "sales": 7000}
+  ]
+}

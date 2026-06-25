@@ -1,0 +1,99 @@
+{
+  "country": "Romania",
+  "tab": 4,
+  "round": 2,
+  "verification_date": "2026-05-28",
+  "verification_method": "HTML source extraction from dashboard page",
+  "spot_check_results": {
+    "gdp_per_capita": {
+      "dashboard_value": "$12,500",
+      "expected_value": "$12,500",
+      "r1_verified_value": "$12,493",
+      "delta_vs_expected": 0,
+      "delta_vs_r1": 7,
+      "delta_pct": 0.06,
+      "status": "CONVERGED",
+      "note": "R1 corrected from $18,000 to $12,500. Matches target of $12.5K within rounding tolerance (Trading Economics confirms $12,493)."
+    },
+    "total_sales": {
+      "dashboard_value": 151105,
+      "expected_value": 151000,
+      "r1_verified_value": 151105,
+      "delta_vs_expected": 105,
+      "delta_vs_r1": 0,
+      "delta_pct": 0.07,
+      "status": "CONVERGED",
+      "note": "R1 corrected from 170,000 to 151,105. Exact match with ACAROM verified figure."
+    },
+    "bench_rate": {
+      "dashboard_value": "6.50% (BNR)",
+      "expected_value": "6.50%",
+      "r1_verified_value": "6.50%",
+      "delta_vs_expected": 0,
+      "delta_vs_r1": 0,
+      "status": "CONVERGED",
+      "note": "R1 corrected from '5%-6% (BNR)' to '6.50% (BNR)'. Exact match with BNR policy rate."
+    }
+  },
+  "r1_corrections_verified": {
+    "gdp_per_capita": {
+      "pre_r1": "$18,000",
+      "post_r1": "$12,500",
+      "correction_applied": true,
+      "correct_direction": true,
+      "converged": true
+    },
+    "total_sales": {
+      "pre_r1": 170000,
+      "post_r1": 151105,
+      "correction_applied": true,
+      "correct_direction": true,
+      "converged": true
+    },
+    "bev_sales": {
+      "pre_r1": 13000,
+      "post_r1": 9765,
+      "correction_applied": true,
+      "correct_direction": true,
+      "converged": true,
+      "note": "BEV not in spot-check scope but confirmed corrected from HTML source."
+    },
+    "bev_penetration": {
+      "pre_r1": 7.6,
+      "post_r1": 6.46,
+      "correction_applied": true,
+      "correct_direction": true,
+      "converged": true,
+      "note": "BEV penetration not in spot-check scope but confirmed corrected."
+    },
+    "benchmark_rate": {
+      "pre_r1": "5%-6% (BNR)",
+      "post_r1": "6.50% (BNR)",
+      "correction_applied": true,
+      "correct_direction": true,
+      "converged": true
+    }
+  },
+  "fields_not_in_spot_check_but_observed": {
+    "bev_sales": "9,765 (corrected from 13,000)",
+    "bev_penetration": "6.46% (corrected from 7.6%)",
+    "chinese_brand_sales": "4,000 (unchanged, still UNVERIFIED from R1)",
+    "chinese_bev_sales": "2,505 (unchanged, still UNVERIFIED from R1)",
+    "finance_penetration": "30%-40% (unchanged, R1 found MAJOR_DISCREPANCY at 58%-63%)",
+    "avg_loan_rate": "7%-12% (unchanged, R1 found APPROXIMATE)"
+  },
+  "outstanding_issues_from_r1": [
+    "Finance penetration still shows 30%-40% but R1 verified 58%-63% (MAJOR_DISCREPANCY, not in R2 spot-check scope)",
+    "Chinese brand sales 4,000 still UNVERIFIED (R1 estimated likely well under 4,000)",
+    "Chinese BEV sales 2,505 still UNVERIFIED (R1 estimated ~339 units from model-level data)",
+    "NPL rate 3%-4% unchanged (R1 found APPROXIMATE, actual 3.5%-5.0%)",
+    "Population 1,905万 unchanged (R1 found APPROXIMATE, actual 1,907万)"
+  ],
+  "convergence_summary": {
+    "spot_check_fields": 3,
+    "converged": 3,
+    "not_converged": 0,
+    "convergence_rate": "100%",
+    "verdict": "CONVERGED - All 3 spot-check fields (GDP per capita, total sales, benchmark rate) match R1 verified values within tolerance. R1 corrections successfully applied."
+  }
+}

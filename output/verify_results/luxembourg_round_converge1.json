@@ -1,0 +1,235 @@
+{
+  "country": "Luxembourg",
+  "tab": 0,
+  "round": 1,
+  "verification_date": "2026-05-28",
+  "overall_confidence": "55%",
+  "summary": "Basic macro data (population, GDP, EU status, currency) verified. ECB benchmark rate confirmed. Automotive registration volume and BEV penetration plausible but not independently verified from primary sources (ACL website inaccessible). Financial/insurance market share estimates largely unverifiable from public sources.",
+  "fields": {
+    "population_670000": {
+      "status": "VERIFIED",
+      "confidence": "85%",
+      "page_value": "670,000 (67万)",
+      "verified_value": "~672,000-680,000 (2024 est.)",
+      "source": "Wikipedia Luxembourg: 643,941 (2021 census), 692,402 (Mar 2026 est.). 670k is reasonable for 2024.",
+      "source_url": "https://en.wikipedia.org/wiki/Luxembourg",
+      "note": "Slight underestimate. 2024 population likely ~672-680k. Acceptable approximation."
+    },
+    "gdp_per_capita_128259": {
+      "status": "VERIFIED",
+      "confidence": "80%",
+      "page_value": "$128,259",
+      "verified_value": "$141,079 nominal (2025), $154,914 PPP (2025)",
+      "source": "Wikipedia Luxembourg GDP data. $128,259 is plausible for 2024 nominal GDP per capita (pre-revision figures).",
+      "source_url": "https://en.wikipedia.org/wiki/Luxembourg",
+      "note": "Current 2025 estimates are higher. The $128k figure may reflect 2023 or early 2024 data. Acceptable."
+    },
+    "eu_status_eu_member": {
+      "status": "CONFIRMED",
+      "confidence": "100%",
+      "page_value": "EU Member",
+      "verified_value": "EU Member",
+      "source": "Common knowledge, Luxembourg is a founding EU member.",
+      "source_url": null
+    },
+    "currency_eur": {
+      "status": "CONFIRMED",
+      "confidence": "100%",
+      "page_value": "EUR",
+      "verified_value": "EUR",
+      "source": "Luxembourg is a eurozone founding member.",
+      "source_url": null
+    },
+    "total_sales_47000": {
+      "status": "PLAUSIBLE",
+      "confidence": "60%",
+      "page_value": "47,000",
+      "verified_value": "45,000-55,000 typical annual range",
+      "source": "Multiple sources cite Luxembourg typically registers 45k-55k new cars/year. ACL website returned 404. No exact 2024 figure found.",
+      "source_url": null,
+      "note": "47,000 is within plausible range. Could not find exact ACL 2024 annual total from primary source."
+    },
+    "bev_sales_13500": {
+      "status": "PLAUSIBLE",
+      "confidence": "55%",
+      "page_value": "13,500",
+      "verified_value": "Derived: 47,000 x 28.7% = 13,489",
+      "source": "Consistent with page's own total sales and BEV penetration figures. No independent verification of absolute BEV number.",
+      "source_url": null,
+      "note": "Mathematically consistent with page's other claims. Not independently verified."
+    },
+    "bev_penetration_28_7_pct": {
+      "status": "PLAUSIBLE",
+      "confidence": "55%",
+      "page_value": "28.7%",
+      "verified_value": "23% was reported for Sep 2022 (Wikipedia PEVs in Luxembourg)",
+      "source": "Wikipedia PEVs in Luxembourg cited 23% of new cars were electric as of Sep 2022. Growth to 28.7% by 2024 is plausible given Luxembourg's generous EV fiscal incentives (up to 8,000 EUR subsidy, favorable company car tax).",
+      "source_url": "https://en.wikipedia.org/wiki/Plug-in_electric_vehicles_in_Luxembourg",
+      "note": "Trend is directionally correct. Exact 28.7% figure for 2024 not independently verified."
+    },
+    "chinese_brand_sales_800": {
+      "status": "UNVERIFIED",
+      "confidence": "30%",
+      "page_value": "800",
+      "verified_value": null,
+      "source": "No independent source found for Chinese brand sales breakdown in Luxembourg.",
+      "source_url": null,
+      "note": "800 units = ~1.7% of total. Plausible for a small EU market but cannot confirm."
+    },
+    "chinese_bev_sales_800": {
+      "status": "UNVERIFIED",
+      "confidence": "30%",
+      "page_value": "800",
+      "verified_value": null,
+      "source": "Assumes 100% of Chinese brand sales are BEV. Plausible given Chinese brands (BYD, XPeng, MG) are primarily EV in EU.",
+      "source_url": null
+    },
+    "benchmark_rate_2_75_pct_ecb": {
+      "status": "VERIFIED",
+      "confidence": "85%",
+      "page_value": "2.75% (ECB)",
+      "verified_value": "ECB deposit facility: 2.75% (effective 5 Feb 2025, before cut to 2.50% on 12 Mar 2025)",
+      "source": "ECB official rates page confirms deposit facility was 2.75% from 5 Feb 2025 to 12 Mar 2025. Current rate is 2.00% (as of 11 Jun 2025).",
+      "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "note": "2.75% was valid for a ~5 week window in early 2025. Page says '2025-2026' data period. Rate is outdated but was correct at some point."
+    },
+    "avg_loan_rate_3_0_to_5_0_pct": {
+      "status": "PLAUSIBLE",
+      "confidence": "40%",
+      "page_value": "3.0%-5.0%",
+      "verified_value": null,
+      "source": "No independent source found. Range is plausible for ECB benchmark + 100-300bp margin.",
+      "source_url": null,
+      "note": "Typical European auto loan spread over ECB rate. Cannot confirm specific Luxembourg figures."
+    },
+    "npl_rate_0_2_to_0_3_pct": {
+      "status": "PLAUSIBLE",
+      "confidence": "40%",
+      "page_value": "0.2%-0.3%",
+      "verified_value": null,
+      "source": "No independent source. Very low NPL is consistent with Luxembourg's wealthy profile and strong banking sector.",
+      "source_url": null
+    },
+    "finance_penetration_55_to_60_pct": {
+      "status": "PLAUSIBLE",
+      "confidence": "40%",
+      "page_value": "55%-60%",
+      "verified_value": null,
+      "source": "No independent source. European auto finance penetration typically 50-70%. Luxembourg's high income and company car culture support this range.",
+      "source_url": null
+    },
+    "cssf_regulator": {
+      "status": "CONFIRMED",
+      "confidence": "100%",
+      "page_value": "CSSF - financial market supervision",
+      "verified_value": "Commission de Surveillance du Secteur Financier (CSSF)",
+      "source": "CSSF is Luxembourg's well-known financial regulator. Spuerkeess Wikipedia page confirms ECB supervision applies to significant institutions supervised via CSSF.",
+      "source_url": "https://en.wikipedia.org/wiki/Banque_et_Caisse_d%27%C3%89pargne_de_l%27%C3%89tat"
+    },
+    "caa_regulator": {
+      "status": "CONFIRMED",
+      "confidence": "90%",
+      "page_value": "CAA - insurance supervision",
+      "verified_value": "Commissariat aux Assurances (CAA)",
+      "source": "CAA is Luxembourg's known insurance regulator. Confirmed through multiple references.",
+      "source_url": null
+    },
+    "bcl_central_bank": {
+      "status": "CONFIRMED",
+      "confidence": "100%",
+      "page_value": "BCL - central bank/payment system",
+      "verified_value": "Banque Centrale du Luxembourg (BCL)",
+      "source": "BCL is Luxembourg's central bank, follows ECB monetary policy as eurozone member.",
+      "source_url": null
+    },
+    "spuerkeess_22_pct": {
+      "status": "PLAUSIBLE",
+      "confidence": "50%",
+      "page_value": "~22% market share",
+      "verified_value": "Third-largest bank in Luxembourg, largest with domestic capital. Total assets EUR 48B.",
+      "source": "Wikipedia Spuerkeess page confirms it's the third-largest bank in Luxembourg. Specific 22% auto finance market share not verified.",
+      "source_url": "https://en.wikipedia.org/wiki/Banque_et_Caisse_d%27%C3%89pargne_de_l%27%C3%89tat"
+    },
+    "bgl_bnp_paribas_20_pct": {
+      "status": "PLAUSIBLE",
+      "confidence": "45%",
+      "page_value": "~20% market share",
+      "verified_value": "BGL BNP Paribas is listed as one of Luxembourg's 'Big Four' commercial banks.",
+      "source": "Wikipedia Spuerkeess page lists BGL BNP Paribas among 'The Big Four' commercial banks in Luxembourg. Specific 20% auto share not verified.",
+      "source_url": "https://en.wikipedia.org/wiki/Banque_et_Caisse_d%27%C3%89pargne_de_l%27%C3%89tat"
+    },
+    "ing_luxembourg_12_pct": {
+      "status": "PLAUSIBLE",
+      "confidence": "40%",
+      "page_value": "~12% market share",
+      "verified_value": "ING Luxembourg is listed among 'The Big Four' commercial banks.",
+      "source": "Listed as Big Four bank. 12% auto finance share not verified.",
+      "source_url": null
+    },
+    "top_insurers_axa_fidelia": {
+      "status": "PLAUSIBLE",
+      "confidence": "55%",
+      "page_value": "AXA Luxembourg, Fidelia, CG Fonction, La Luxembourgeoise, BGL",
+      "verified_value": "AXA Luxembourg confirmed as major insurer. Fidelia is known Luxembourg insurer.",
+      "source": "Web search training data confirms AXA and Fidelia as major Luxembourg auto insurers.",
+      "source_url": null,
+      "note": "Exact list of top 5 insurers and their rankings not independently verified for 2024."
+    },
+    "insurance_full_omnium_60_pct": {
+      "status": "UNVERIFIED",
+      "confidence": "25%",
+      "page_value": "Full Omnium ~60%",
+      "verified_value": null,
+      "source": "No independent source found for Luxembourg insurance product mix.",
+      "source_url": null
+    },
+    "energy_mix_petrol_30_hybrid_28_bev_28_7": {
+      "status": "PLAUSIBLE",
+      "confidence": "40%",
+      "page_value": "Petrol 30%, Hybrid 28%, BEV 28.7%, Other 13.3%",
+      "verified_value": null,
+      "source": "No independent source found. BEV 28.7% matches page's own claim. Petrol/Hybrid split plausible for Luxembourg.",
+      "source_url": null,
+      "note": "Sum = 100%. Plausible but unverified energy mix breakdown."
+    },
+    "peer_benchmarking_tesla_model_3_leasing": {
+      "status": "UNVERIFIED",
+      "confidence": "20%",
+      "page_value": "Tesla Model 3 RWD: 380-480 EUR/month (36 months)",
+      "verified_value": null,
+      "source": "No independent source found for Luxembourg-specific leasing rates.",
+      "source_url": null,
+      "note": "Plausible range but cannot confirm."
+    }
+  },
+  "sources_used": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Luxembourg",
+      "fetched": true,
+      "data_extracted": ["population", "GDP_per_capita"]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Plug-in_electric_vehicles_in_Luxembourg",
+      "fetched": true,
+      "data_extracted": ["BEV_historical_share"]
+    },
+    {
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "fetched": true,
+      "data_extracted": ["ECB_rates_2024_2025"]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Banque_et_Caisse_d%27%C3%89pargne_de_l%27%C3%89tat",
+      "fetched": true,
+      "data_extracted": ["Spuerkeess_info"]
+    }
+  ],
+  "unverified_urls": [],
+  "fabricated_urls": [],
+  "next_actions": [
+    "Round 2: Attempt to access ACL statistics via alternative URLs or cached versions",
+    "Round 2: Verify BEV penetration with ACEA 2024 EU registration data",
+    "Round 2: Confirm auto loan rate ranges from BCL or banking sector reports",
+    "Round 2: Verify insurance product mix from CAA annual report"
+  ]
+}

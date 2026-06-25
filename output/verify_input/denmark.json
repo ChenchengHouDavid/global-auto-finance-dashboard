@@ -1,0 +1,26 @@
+{
+  "country": "Denmark",
+  "tab": 6,
+  "fields_to_verify": {
+    "population": "600万",
+    "gdp_per_capita": "$83,445",
+    "eu_status": "EU Member",
+    "currency": "DKK",
+    "total_sales": 179000,
+    "bev_sales": 146981,
+    "bev_penetration_pct": 82.1,
+    "chinese_brand_sales": 5000,
+    "chinese_bev_sales": 1500,
+    "benchmark_rate": "1.60%",
+    "avg_loan_rate": "4.0%-6.5%",
+    "npl_rate": "0.3%-0.5%",
+    "finance_penetration": "60%-65%"
+  },
+  "competitor_models": [
+    {"model": "Tesla Model Y", "sales": 12000},
+    {"model": "VW ID.4", "sales": 5500},
+    {"model": "Tesla Model 3", "sales": 5000},
+    {"model": "BMW iX1", "sales": 3000},
+    {"model": "BYD SEAL", "sales": 2000}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "country": "New Zealand",
+  "country_cn": "新西兰",
+  "tab_index": 47,
+  "html_file": "countries/new_zealand.html",
+  "source_file": "country_data.py",
+  "country_data_key": "new_zealand",
+  "expected_values": {
+    "total_sales": 137903,
+    "bev_sales": 6748,
+    "bev_pen": 7.7,
+    "cn_sales": 8000,
+    "cn_bev_sales": 3200,
+    "bench_rate": "2.25% (RBNZ OCR, Nov 2025)",
+    "loan_rate": "7.9%-15%",
+    "npd": "0.5%-0.8%",
+    "fin_pen": "65%-70%"
+  }
+}

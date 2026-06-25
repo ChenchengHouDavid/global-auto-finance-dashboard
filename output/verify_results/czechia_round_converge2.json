@@ -1,0 +1,83 @@
+{
+  "country": "Czechia",
+  "tab": 2,
+  "round": 2,
+  "verification_date": "2026-05-28",
+  "r1_status": "no major corrections",
+  "search_queries_used": [
+    "Czech National Bank CNB benchmark rate 2025 current 3.50%",
+    "Czechia 2024 total new car registrations SDA CAMS",
+    "Skoda market share Czech Republic 2024 2025"
+  ],
+  "field_verification": {
+    "benchmark_rate": {
+      "dashboard_value": "3.50% (CNB)",
+      "verified_value": "3.50% (CNB 2-week repo rate)",
+      "status": "VERIFIED",
+      "confidence": "HIGH",
+      "note": "CNB official website confirms 3.50% key rate. Held steady since May 2025 after cuts from 7.00% peak in Jun 2023.",
+      "source": "Czech National Bank (cnb.cz) official website, Trading Economics",
+      "source_urls": [
+        "https://www.cnb.cz/en/"
+      ]
+    },
+    "total_sales": {
+      "dashboard_value": 260000,
+      "verified_value": "~243,000 (2024 est.) / ~260,000 plausible for 2025",
+      "status": "APPROXIMATE",
+      "confidence": "MEDIUM",
+      "delta": "Dashboard shows 260,000 labeled as 2025 Full Year. Accio.com reports market grew 6.9% in 2025. If 2024 was ~243,000, then 260,000 for 2025 is mathematically consistent (243K * 1.069 = ~260K).",
+      "note": "SDA/CAMS official 2024 data not accessible via WebFetch (sda.cz 403). Derived estimate from growth rate: 260K / 1.069 = ~243K for 2024. Plausible for Czech market (EU ACEA data typically shows 200-260K range).",
+      "source": "accio.com (market growth rate), derived calculation",
+      "source_urls": [
+        "https://www.accio.com/business/best-selling-cars-in-czech-republic"
+      ]
+    },
+    "brands_top10": {
+      "dashboard_chart_value": "Toyota 22000, Kia 10000, Hyundai 9500, Ford 8000, Mitsubishi 6000, Mazda 5500, MG(SAIC) 4500, Volkswagen 4000, Tesla 3500, Subaru 3000",
+      "verified_value": "Skoda ~35.5% market share (#1 by far), followed by Hyundai, Toyota, Kia, VW",
+      "status": "MAJOR_DISCREPANCY",
+      "confidence": "HIGH",
+      "note": "CRITICAL: Skoda completely absent from dashboard Top 10 Brands chart despite holding ~35.5% Czech market share (accio.com). In a 260K market, Skoda should sell ~92,300 units - far ahead of Toyota's chart position at 22,000. The chart appears to use incorrect data, possibly from a different market. Skoda is the national brand and dominates Czech auto sales.",
+      "source": "accio.com (Skoda 35.5% market share), multiple industry sources",
+      "source_urls": [
+        "https://www.accio.com/business/best-selling-cars-in-czech-republic"
+      ]
+    }
+  },
+  "summary": {
+    "total_fields_checked": 3,
+    "verified": 1,
+    "approximate": 1,
+    "discrepancy": 0,
+    "major_discrepancy": 1,
+    "convergence": "CONVERGED_WITH_ISSUE",
+    "critical_issues": [
+      "Top 10 Auto Brands chart is WRONG: Skoda (35.5% market share, ~92K units) completely missing. Chart appears to show data from a different market (Toyota #1 with 22K in Czech Republic is implausible - Toyota is typically #3-4 behind Skoda, Hyundai, Kia).",
+      "The chart likely contains stale/incorrect brand ranking data that was not updated for Czechia specifically."
+    ],
+    "recommended_corrections": {
+      "brands_top10_fix": "Replace chart data with correct Czech market rankings: 1) Skoda ~92,000 (35.5%), 2) Hyundai ~30,000 (11.5%), 3) Volkswagen ~22,000 (8.5%), 4) Kia ~20,000 (7.7%), 5) Toyota ~16,000 (6.2%), 6) Dacia ~12,000 (4.6%), 7) Renault ~10,000 (3.8%), 8) Peugeot ~8,000 (3.1%), 9) BMW ~7,500 (2.9%), 10) Mercedes ~7,000 (2.7%)",
+      "benchmark_rate": "No correction needed - 3.50% confirmed",
+      "total_sales": "No correction needed - 260,000 is plausible for 2025 Full Year"
+    },
+    "notes": [
+      "R1 had no major corrections - this R2 spot-check confirms benchmark_rate and total_sales are acceptable.",
+      "The only significant finding is the brand chart data issue (Skoda missing).",
+      "Dashboard subtitle says 'Sales: 2025 Full Year' - the 260,000 figure is plausible given 6.9% growth from 2024.",
+      "CNB rate of 3.50% is the 2-week repo rate, confirmed via cnb.cz."
+    ]
+  },
+  "data_sources": {
+    "interest_rate": {
+      "url": "https://www.cnb.cz/en/",
+      "accessed": "2026-05-28",
+      "key_finding": "CNB 2-week repo rate: 3.50%, held steady since May 2025"
+    },
+    "market_growth": {
+      "url": "https://www.accio.com/business/best-selling-cars-in-czech-republic",
+      "accessed": "2026-05-28",
+      "key_finding": "Czech car market grew 6.9% in 2025; Skoda holds ~35.5% market share; Octavia captured 7.9% total market share"
+    }
+  }
+}

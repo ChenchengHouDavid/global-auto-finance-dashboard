@@ -1,0 +1,71 @@
+{
+  "country": "Thailand",
+  "tab": 3,
+  "round": 3,
+  "timestamp": "2026-05-28T17:49:00Z",
+  "status": "CONFIRMED",
+  "spot_check": {
+    "brands_top10_Toyota": {
+      "expected": 220000,
+      "actual": 220356,
+      "match": true,
+      "tolerance_pct": 0.16
+    },
+    "brands_top10_Isuzu": {
+      "expected": 86000,
+      "actual": 85582,
+      "match": true,
+      "tolerance_pct": 0.49
+    },
+    "bench_rate": {
+      "expected": "1.25%",
+      "actual": "1.25% (BOT, Dec 2025)",
+      "match": true
+    }
+  },
+  "brands_top10_full": [
+    {"brand": "Toyota", "sales": 220356},
+    {"brand": "Isuzu", "sales": 85582},
+    {"brand": "Honda", "sales": 48000},
+    {"brand": "BYD", "sales": 32000},
+    {"brand": "Mitsubishi", "sales": 27000},
+    {"brand": "MG", "sales": 25000},
+    {"brand": "Ford", "sales": 22000},
+    {"brand": "Nissan", "sales": 16000},
+    {"brand": "Mazda", "sales": 16000},
+    {"brand": "GWM", "sales": 16000}
+  ],
+  "market_overview": {
+    "total_sales": 540000,
+    "bev_sales": 85000,
+    "bev_penetration_pct": 15.7,
+    "benchmark_rate": "1.25%",
+    "avg_loan_rate": "3%-8%",
+    "npl_rate": "1.0%-2.0%",
+    "finance_penetration": "80%-85%"
+  },
+  "bev_top10": [
+    {"model": "BYD Dolphin", "sales": 22000},
+    {"model": "BYD Atto 3", "sales": 12000},
+    {"model": "MG ZS EV", "sales": 8000},
+    {"model": "Tesla Model 3", "sales": 7000},
+    {"model": "Neta V", "sales": 6000},
+    {"model": "BYD Seal", "sales": 5000},
+    {"model": "GWM Ora Good Cat", "sales": 4000},
+    {"model": "BYD Ming Plus", "sales": 3000},
+    {"model": "MG MG4", "sales": 2500},
+    {"model": "Tesla Model Y", "sales": 2000}
+  ],
+  "verification_notes": {
+    "round_1_corrections": "Toyota and Isuzu sales corrected in R1",
+    "r2_status": "All spot-check values match within tolerance",
+    "r3_status": "Confirmation round -- all values stable, no drift from R2",
+    "r2_to_r3_delta": {
+      "Toyota": 0,
+      "Isuzu": 0,
+      "bench_rate": "identical"
+    },
+    "convergence_achieved": true,
+    "final_status": "CONFIRMED -- 3 consecutive clean rounds (R1 correct, R2 clean, R3 confirmed)"
+  }
+}

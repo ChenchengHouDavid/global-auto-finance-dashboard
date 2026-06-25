@@ -1,0 +1,58 @@
+{
+  "country": "Ireland",
+  "country_cn": "爱尔兰",
+  "fields": {
+    "population": "538万",
+    "gdp_per_capita": "$103,500",
+    "eu_status": "EU Member",
+    "currency": "EUR",
+    "total_sales": 121195,
+    "bev_sales": 17459,
+    "bev_penetration": "14.41%",
+    "chinese_brand_sales": 1000,
+    "chinese_brand_bev_sales": 500,
+    "energy_mix": {
+      "petrol": 52.2,
+      "diesel": 6.3,
+      "hev": 13.4,
+      "phev": 8.6,
+      "bev": 19.6
+    },
+    "channel_mix": {
+      "private": 50,
+      "sme": 18,
+      "rac": 12,
+      "fleet": 20
+    },
+    "benchmark_rate": "2.50% (ECB deposit facility rate)",
+    "avg_loan_rate": "4.0%-6.5%",
+    "npl_rate": "0.3%-0.5%",
+    "finance_penetration": "60%-65%",
+    "top_banks": {
+      "AIB": "~28%",
+      "Bank of Ireland": "~22%",
+      "PTSB": "~10%",
+      "Ulster Bank": "~8%",
+      "Finance Ireland": "~5%"
+    },
+    "finance_channels": {
+      "bank_direct": 50,
+      "dealer": 25,
+      "fintech": 8,
+      "independent": 12
+    },
+    "products": {
+      "hire_purchase": "45%",
+      "pcp": "25%",
+      "leasing": "15%",
+      "personal_loan": "10%",
+      "business_lease": "5%"
+    },
+    "insurance_top": "Allianz, AXA, FBD, Zurich, AIG, Liberty",
+    "insurance_products": {
+      "comprehensive": "60%",
+      "tpft": "25%",
+      "tpo": "15%"
+    }
+  }
+}

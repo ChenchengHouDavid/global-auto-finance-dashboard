@@ -1,0 +1,173 @@
+{
+  "country": "Ireland",
+  "country_cn": "爱尔兰",
+  "round": 1,
+  "verification_date": "2026-05-28",
+  "data_vintage": "Sales: 2024 (labeled as 2025 Full Year on dashboard) | Finance: 2025-2026",
+  "fields": {
+    "population": {
+      "dashboard_value": "538万",
+      "verified_value": "538万 (5,380,300)",
+      "status": "VERIFIED",
+      "source": "CSO Ireland via Wikipedia Demographics of the Republic of Ireland - 2024 estimate: 5,380,300",
+      "notes": "2024 CSO estimate matches dashboard. 2025 estimate is 5,458,600."
+    },
+    "gdp_per_capita": {
+      "dashboard_value": "$103,500",
+      "verified_value": "$107,316 (World Bank 2022-24), $109,874 (UN 2023-24), $140,186 (IMF 2026 est)",
+      "status": "NEEDS_UPDATE",
+      "source": "Wikipedia List of countries by GDP (nominal) per capita - IMF/World Bank/UN data",
+      "notes": "Dashboard figure of $103,500 is lower than all current estimates. World Bank 2022-24 figure is $107,316. IMF 2026 estimate is $140,186. Recommend updating to $107,000-$110,000 range."
+    },
+    "eu_status": {
+      "dashboard_value": "EU Member",
+      "verified_value": "EU Member",
+      "status": "VERIFIED",
+      "source": "Common knowledge - Ireland is an EU member state since 1973",
+      "notes": "Ireland is not in the Eurozone for Schengen but uses EUR currency."
+    },
+    "currency": {
+      "dashboard_value": "EUR",
+      "verified_value": "EUR",
+      "status": "VERIFIED",
+      "source": "Ireland uses the Euro (EUR) as its official currency",
+      "notes": "None."
+    },
+    "total_sales": {
+      "dashboard_value": 121195,
+      "verified_value": 121195,
+      "status": "VERIFIED_BUT_WRONG_YEAR",
+      "source": "SIMI December 2024 stats Excel file (december_statspressrel2024.xlsx) - Total this year: 121,195",
+      "notes": "CRITICAL: Dashboard says 'Sales: 2025 Full Year' but 121,195 is the 2024 figure. 2025 total from SIMI is 124,954. Dashboard should either update to 124,954 or relabel as 2024 data."
+    },
+    "bev_sales": {
+      "dashboard_value": 17459,
+      "verified_value": "UNVERIFIED - SIMI Excel does not include fuel type breakdown",
+      "status": "UNVERIFIED",
+      "source": "SIMI brand-level data does not include BEV/fuel type breakdown",
+      "notes": "Cannot verify exact BEV figure from SIMI data. Wikipedia shows Ireland 2024 plug-in market share at 24.75% (BEV+PHEV combined). If BEV-only is 14.41% of 121,195 = ~17,459, this is plausible but unconfirmed from primary source."
+    },
+    "bev_penetration": {
+      "dashboard_value": "14.41%",
+      "verified_value": "UNVERIFIED - calculated from BEV Sales / Total Sales",
+      "status": "UNVERIFIED",
+      "source": "Derived: 17,459 / 121,195 = 14.41%",
+      "notes": "Math is correct. Wikipedia shows plug-in (BEV+PHEV) share at 24.75% for 2024, which would imply BEV-only at ~14-15% is plausible."
+    },
+    "chinese_brand_sales": {
+      "dashboard_value": 1000,
+      "verified_value": "PARTIALLY VERIFIED",
+      "status": "PARTIALLY_VERIFIED",
+      "source": "SIMI 2025 data shows: BYD 2,633 + MG 1,491 + GWM 0 + XPeng 148 + Leapmotor 19 = ~4,291 total for 2025. 2024 data shows BYD 1,461 + MG 1,091 + GWM 46 = ~2,598.",
+      "notes": "Dashboard figure of 1,000 for Chinese brand sales appears LOW. Even just BYD alone was 1,461 in 2024. With MG (1,091), GWM (46), and others, total Chinese brands in 2024 were ~2,600. In 2025, total is ~4,300. Recommend updating."
+    },
+    "chinese_brand_bev_sales": {
+      "dashboard_value": 500,
+      "verified_value": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "source": "SIMI does not provide model-level fuel type data",
+      "notes": "Cannot verify exact Chinese brand BEV sales from available data."
+    },
+    "energy_mix": {
+      "dashboard_value": {
+        "petrol": 52.2,
+        "diesel": 6.3,
+        "hev": 13.4,
+        "phev": 8.6,
+        "bev": 19.6
+      },
+      "verified_value": "UNVERIFIED - no primary source found for fuel type breakdown",
+      "status": "UNVERIFIED",
+      "source": "No primary source found",
+      "notes": "Cannot verify energy mix breakdown. Wikipedia shows plug-in (BEV+PHEV) at 24.75% for 2024, which is higher than dashboard's BEV 19.6% + PHEV 8.6% = 28.2%. The 6.3% diesel figure seems very low for Ireland."
+    },
+    "channel_mix": {
+      "dashboard_value": {
+        "private": 50,
+        "sme": 18,
+        "rac": 12,
+        "fleet": 20
+      },
+      "verified_value": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "source": "No primary source found",
+      "notes": "Channel mix data not available from SIMI or other sources found."
+    },
+    "benchmark_rate": {
+      "dashboard_value": "2.50% (ECB deposit facility rate)",
+      "verified_value": "2.00% (current, effective 11 June 2025)",
+      "status": "NEEDS_UPDATE",
+      "source": "ECB official website - Key interest rates page",
+      "notes": "ECB deposit facility rate was cut from 2.50% to 2.00% on 11 June 2025. Dashboard rate of 2.50% was correct for March-June 2025 but is now outdated. Recommend updating to 2.00%."
+    },
+    "avg_loan_rate": {
+      "dashboard_value": "4.0%-6.5%",
+      "verified_value": "4.5%-7.5% (new car loans) per WebSearch",
+      "status": "PLAUSIBLE",
+      "source": "WebSearch results for Central Bank Ireland auto loan rates",
+      "notes": "Dashboard range of 4.0%-6.5% is slightly lower than typical market rates of 4.5%-7.5% for new car loans. Plausible but may be on the low end."
+    },
+    "npl_rate": {
+      "dashboard_value": "0.3%-0.5%",
+      "verified_value": "UNVERIFIED but plausible",
+      "status": "PLAUSIBLE",
+      "source": "No specific source found",
+      "notes": "Ireland's NPL ratio has been declining. 0.3%-0.5% is plausible for a well-performing banking sector."
+    },
+    "finance_penetration": {
+      "dashboard_value": "60%-65%",
+      "verified_value": "UNVERIFIED but plausible",
+      "status": "PLAUSIBLE",
+      "source": "No specific source found",
+      "notes": "60%-65% finance penetration is plausible for Ireland given its developed financial services sector."
+    },
+    "top_banks": {
+      "dashboard_value": {
+        "AIB": "~28%",
+        "Bank of Ireland": "~22%",
+        "PTSB": "~10%",
+        "Ulster Bank": "~8%",
+        "Finance Ireland": "~5%"
+      },
+      "verified_value": "PARTIALLY_VERIFIED",
+      "status": "PARTIALLY_VERIFIED",
+      "source": "AIB, Bank of Ireland, and PTSB are known major Irish banks. Ulster Bank (NatWest group) has been scaling down Irish operations.",
+      "notes": "Note: Ulster Bank has been exiting the Irish market. Its share may be lower than 8% now. Finance Ireland is a known Irish specialist lender. Overall ranking is plausible."
+    },
+    "insurance_top": {
+      "dashboard_value": "Allianz, AXA, FBD, Zurich, AIG, Liberty",
+      "verified_value": "PARTIALLY_VERIFIED",
+      "status": "PARTIALLY_VERIFIED",
+      "source": "Allianz, AXA, FBD, and Zurich are known major Irish motor insurers",
+      "notes": "FBD is a major Irish insurer. Allianz, AXA, and Zurich are present in Ireland. AIG and Liberty are also present but may not be top motor insurers. List is plausible."
+    },
+    "regulator": {
+      "dashboard_value": "Central Bank of Ireland",
+      "verified_value": "Central Bank of Ireland",
+      "status": "VERIFIED",
+      "source": "Common knowledge - Central Bank of Ireland is the financial regulator",
+      "notes": "CBI regulates banks, insurance, and financial services in Ireland."
+    }
+  },
+  "summary": {
+    "total_fields": 16,
+    "verified": 4,
+    "partially_verified": 3,
+    "plausible": 3,
+    "needs_update": 2,
+    "unverified": 3,
+    "critical_issues": [
+      "Total Sales 121,195 is 2024 data but dashboard labels it as '2025 Full Year'. 2025 actual is 124,954.",
+      "GDP per capita $103,500 is below current World Bank ($107,316) and IMF ($140,186) estimates.",
+      "ECB deposit facility rate of 2.50% was cut to 2.00% on 11 June 2025.",
+      "Chinese Brand Sales of 1,000 is significantly below actual 2024 total (~2,600) and 2025 total (~4,300)."
+    ],
+    "recommendations": [
+      "Update Total Sales to 124,954 (2025) or relabel as 2024 data",
+      "Update GDP per capita to ~$107,000-$110,000 range",
+      "Update ECB rate to 2.00%",
+      "Update Chinese Brand Sales to ~2,600 (2024) or ~4,300 (2025)",
+      "Verify BEV sales figure from ACEA or other primary source with fuel type data"
+    ]
+  }
+}

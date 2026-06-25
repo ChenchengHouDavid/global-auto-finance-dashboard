@@ -1,0 +1,217 @@
+{
+  "country": "Hungary",
+  "tab": 4,
+  "round": 1,
+  "verification_date": "2026-05-28",
+  "search_queries_used": [
+    "MGSz gépjármű értékesítés 2024 Magyarország új személyautó regisztráció",
+    "MNB alapkamat 2024 2025 Hungary central bank base rate",
+    "Hungary 2024 BEV electric vehicle sales total percentage penetration"
+  ],
+  "field_verification": {
+    "population": {
+      "dashboard_value": "960万",
+      "verified_value": "~9.5M (between 9.604M 2022 census and 9.489M Jan 2026 est.)",
+      "status": "APPROXIMATE",
+      "note": "960万 = 9.6M is the 2022 census figure. 2024 population is approximately 9.5M. Acceptable approximation.",
+      "source": "Wikipedia Hungary article (census 2022: 9,603,634; Jan 2026 estimate: 9,489,000)"
+    },
+    "gdp_per_capita": {
+      "dashboard_value": "$21,000",
+      "verified_value": "~$21,000 (nominal 2024 est.)",
+      "status": "APPROXIMATE",
+      "note": "Wikipedia shows $28,430 nominal for 2026 est. 2024 nominal likely ~$20,000-21,000. The $21,000 figure is plausible for 2024.",
+      "source": "Wikipedia Hungary (2026 nominal $28,430; 2024 would be lower)"
+    },
+    "eu_status": {
+      "dashboard_value": "EU Member",
+      "verified_value": "EU Member",
+      "status": "VERIFIED",
+      "note": "Hungary has been an EU member state since May 1, 2004.",
+      "source": "General knowledge, confirmed"
+    },
+    "currency": {
+      "dashboard_value": "HUF",
+      "verified_value": "HUF (Hungarian Forint)",
+      "status": "VERIFIED",
+      "note": "Hungary uses the Forint (HUF), not the Euro. Confirmed by MNB sources.",
+      "source": "MNB, Trading Economics"
+    },
+    "total_sales": {
+      "dashboard_value": 140000,
+      "verified_value": 121607,
+      "status": "DISCREPANCY",
+      "confidence": "HIGH",
+      "delta": -18393,
+      "delta_pct": -13.1,
+      "note": "Dashboard shows 140,000 (labeled as 2025 Full Year in subtitle). Verified 2024 figure is 121,607 (+13% YoY). The 140,000 may be a 2025 projection or an overestimate. For 2024 verification, the dashboard overstates by ~18K.",
+      "source": "Hungarian Vehicle Importers Association via hungarytoday.hu, dteurope.com",
+      "source_urls": [
+        "https://hungarytoday.hu/new-vehicles-on-the-upswing-in-the-domestic-car-market/",
+        "https://dteurope.com/automobile/13-more-new-passenger-cars-registered-in-hungary-in-2024"
+      ]
+    },
+    "bev_sales": {
+      "dashboard_value": 10000,
+      "verified_value": 8600,
+      "status": "DISCREPANCY",
+      "confidence": "HIGH",
+      "delta": -1400,
+      "delta_pct": -14.0,
+      "note": "Dashboard shows 10,000 BEV sales. Verified pure BEV sales in 2024 were 8,600 units (+48% YoY from 5,800 in 2023). Another source mentions ~22,000 BEVs including PHEVs. Dashboard figure appears to be a rounded estimate or include PHEVs.",
+      "source": "EV-volumes.com via Bing search, Doing Business in Hungary",
+      "source_urls": [
+        "https://www.ev-volumes.com/country/hungary/"
+      ]
+    },
+    "bev_penetration_pct": {
+      "dashboard_value": 7.1,
+      "verified_value": 7.1,
+      "status": "VERIFIED",
+      "confidence": "HIGH",
+      "note": "8,600 BEVs / 121,607 total = 7.07% ≈ 7.1%. The penetration percentage is mathematically correct even if the absolute numbers differ slightly.",
+      "source": "Calculated from verified BEV and total sales figures"
+    },
+    "chinese_brand_sales": {
+      "dashboard_value": 5500,
+      "verified_value": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "note": "No specific Chinese brand total found in this search round. MG (SAIC) 1800 + BYD 1500 + Chery 500 + GWM 280 + BYD Seal U 200 = 4,280 from dashboard model list. Plausible range: 4,000-6,000.",
+      "source": "Requires dedicated search for Chinese brand rankings in Hungary"
+    },
+    "chinese_bev_sales": {
+      "dashboard_value": 4380,
+      "verified_value": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "note": "Dashboard shows 4,380 Chinese brand BEV sales. If most Chinese brands sold primarily BEVs (MG MG4, BYD models), this is plausible but cannot confirm.",
+      "source": "Requires dedicated search"
+    },
+    "energy_mix": {
+      "dashboard_value": {"petrol": 55, "diesel": 20, "hybrid": 14, "bev": 7.1, "other": 3.9},
+      "verified_value": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "note": "No specific energy mix breakdown found in this search round. Values are plausible for Hungary where petrol dominates, but cannot confirm exact percentages.",
+      "source": "Requires dedicated search for fuel type breakdown"
+    },
+    "channel_mix": {
+      "dashboard_value": {"dealer_network": 40, "direct_sales": 15, "multi_brand_retailer": 25, "online": 10, "other": 10},
+      "verified_value": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "note": "No channel mix data found in this search round. Values are plausible for a Central European market.",
+      "source": "Requires dedicated search"
+    },
+    "brand_top10": {
+      "dashboard_value": "Toyota 22000, Suzuki 17000, Skoda 14000, VW 11000, Hyundai 10000, Kia 9000, BMW 7000, Mercedes 6000, Dacia 5000, Ford 4500",
+      "verified_value": "Suzuki #1 (confirmed by Statista snippet), total consistent with 121,607",
+      "status": "PARTIALLY_VERIFIED",
+      "note": "Statista confirms Suzuki was the leading car maker in Hungary in 2024. The dashboard has Toyota #1 which may be incorrect. Total of top 10 = 105,500 which is 87% of 121,607 - plausible.",
+      "source": "Statista Hungary 2024 new passenger car registrations"
+    },
+    "benchmark_rate": {
+      "dashboard_value": "7%-8% (MNB)",
+      "verified_value": "~6.5% (held throughout most of 2024, cut to 6.25% in Feb 2026)",
+      "status": "DISCREPANCY",
+      "confidence": "HIGH",
+      "delta": "Dashboard overstated by ~0.5-1.5pp",
+      "note": "Trading Economics confirms MNB base rate was held steady for ~18 months before Feb 2026 cut. Rate was likely 6.50% through most of 2024. Dashboard shows 7%-8% which is higher than actual.",
+      "source": "Trading Economics Hungary interest rate",
+      "source_urls": [
+        "https://tradingeconomics.com/hungary/interest-rate"
+      ]
+    },
+    "avg_loan_rate": {
+      "dashboard_value": "8%-15%",
+      "verified_value": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "note": "Wide range (8%-15%) is plausible given Hungary's high interest rate environment. MNB base rate ~6.5% + bank margins would put auto loan rates in this range.",
+      "source": "Plausible given MNB rate, requires specific auto loan rate data"
+    },
+    "npl_rate": {
+      "dashboard_value": "2%-4%",
+      "verified_value": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "note": "Plausible for Hungary. Hungarian banking sector NPL ratios have been declining but remain higher than Western Europe.",
+      "source": "Requires MNB banking statistics"
+    },
+    "finance_penetration": {
+      "dashboard_value": "35%-45%",
+      "verified_value": "~70% new, ~45% used (from tracedataresearch report)",
+      "status": "APPROXIMATE",
+      "note": "TraceDataResearch report states 'nearly 70% of new car sales and 45% of used car sales were backed by some form of financing' in 2023. Dashboard 35%-45% appears low for new cars but may reflect overall average including cash purchases.",
+      "source": "TraceDataResearch Hungary Auto Finance Market report"
+    },
+    "top_banks": {
+      "dashboard_value": "OTP ~25%, Erste ~14%, KH ~12%, MKB ~8%, CIB ~7%, UniCredit ~5%, OTP Leasing ~5%, Raiffeisen ~4%",
+      "verified_value": "OTP Bank confirmed as largest (multiple sources)",
+      "status": "PARTIALLY_VERIFIED",
+      "note": "OTP Bank is confirmed as Hungary's largest bank. Erste, K&H, MKB, CIB are all confirmed Hungarian banks. Market share percentages are plausible but not individually verified.",
+      "source": "TraceDataResearch, thebanks.eu"
+    },
+    "insurance_top_insurers": {
+      "dashboard_value": "Allianz Hungaria, Generali Biztosito, Groupama, UNIQA, K&H",
+      "verified_value": "Plausible (Allianz, Generali, Groupama, UNIQA confirmed Hungarian insurers)",
+      "status": "PLAUSIBLE",
+      "note": "These are all known major insurers in Hungary. Order may vary.",
+      "source": "TraceDataResearch, general insurance industry knowledge"
+    },
+    "insurance_products": {
+      "dashboard_value": {"KGFB": 45, "CASCO": 30, "Combined": 25},
+      "verified_value": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "note": "KGFB (compulsory third-party liability) is mandatory in Hungary. CASCO and combined products exist. Exact market shares not verified.",
+      "source": "Requires MABISZ data"
+    }
+  },
+  "summary": {
+    "total_fields": 17,
+    "verified": 4,
+    "approximate": 2,
+    "plausible": 1,
+    "partially_verified": 2,
+    "discrepancy": 3,
+    "major_discrepancy": 0,
+    "unverified": 5,
+    "critical_issues": [
+      "Total sales 140,000 vs verified 121,607 for 2024 (-13.1%). Dashboard may be using 2025 projection.",
+      "Benchmark rate 7%-8% vs verified ~6.5% for 2024. Overstated by ~0.5-1.5pp.",
+      "Brand ranking may have Toyota #1 but Statista confirms Suzuki was #1 in Hungary in 2024."
+    ],
+    "recommended_corrections": {
+      "total_sales": 121607,
+      "bev_sales": 8600,
+      "benchmark_rate": "6.5% (MNB, 2024)"
+    },
+    "notes": [
+      "Dashboard subtitle says 'Sales: 2025 Full Year' - the 140,000 may be a 2025 projection rather than 2024 actual.",
+      "BEV penetration of 7.1% is mathematically consistent even if absolute numbers slightly differ.",
+      "Hungary auto finance market reached HUF 950 Billion in 2023 per TraceDataResearch."
+    ]
+  },
+  "data_sources": {
+    "car_sales": {
+      "url": "https://hungarytoday.hu/new-vehicles-on-the-upswing-in-the-domestic-car-market/",
+      "accessed": "2026-05-28",
+      "key_finding": "121,607 new passenger cars registered in Hungary in 2024, +13% YoY"
+    },
+    "bev_sales": {
+      "url": "https://www.ev-volumes.com/country/hungary/",
+      "accessed": "2026-05-28",
+      "key_finding": "8,600 BEV sales in 2024, +48% YoY from 5,800 in 2023"
+    },
+    "interest_rate": {
+      "url": "https://tradingeconomics.com/hungary/interest-rate",
+      "accessed": "2026-05-28",
+      "key_finding": "MNB base rate 6.25% (May 2026), held at ~6.5% throughout most of 2024"
+    },
+    "brand_rankings": {
+      "url": "https://www.statista.com/statistics/455558/hungary-number-of-registered-passenger-cars/",
+      "accessed": "2026-05-28",
+      "key_finding": "Suzuki was the leading car maker in Hungary in 2024"
+    },
+    "population": {
+      "url": "https://en.wikipedia.org/wiki/Hungary",
+      "accessed": "2026-05-28",
+      "key_finding": "Population ~9.5M (2024 est.), GDP per capita nominal ~$21,000 (2024)"
+    }
+  }
+}

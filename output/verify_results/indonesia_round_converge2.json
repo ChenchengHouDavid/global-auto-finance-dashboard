@@ -1,0 +1,79 @@
+{
+  "country": "Indonesia",
+  "country_cn": "印度尼西亚",
+  "tab": 1,
+  "round": 2,
+  "timestamp": "2026-05-28T14:35:00Z",
+  "spot_check": {
+    "total_sales": {
+      "target": 866000,
+      "dashboard_value": 865723,
+      "status": "PASS",
+      "delta": -277,
+      "delta_pct": -0.03,
+      "note": "Dashboard 865,723 within 0.1% of 866K target"
+    },
+    "bev_sales": {
+      "target": 43000,
+      "dashboard_value": 43000,
+      "status": "PASS",
+      "delta": 0,
+      "delta_pct": 0.0,
+      "note": "Exact match. Input file had 55,000 but R1 corrected to 43K."
+    },
+    "bench_rate": {
+      "target_pct": 5.25,
+      "dashboard_value": "5.25% (BI 7-Day RR, May 2026)",
+      "status": "PASS",
+      "delta_pct": 0.0,
+      "note": "BI 7-Day Repo Rate confirmed at 5.25%"
+    }
+  },
+  "convergence": {
+    "round_1_corrections": "R1 corrected total_sales to ~866K and bev_sales to 43K (input had 55K)",
+    "round_2_all_spot_checks_pass": true,
+    "converged": true
+  },
+  "page_data_snapshot": {
+    "population": "2.88亿",
+    "gdp_per_capita": "$4,368",
+    "currency": "IDR",
+    "eu_status": "Non-EU",
+    "total_sales": 865723,
+    "bev_sales": 43000,
+    "bev_penetration_pct": 6.1,
+    "chinese_brand_sales": 77000,
+    "chinese_brand_bev_sales": 40000,
+    "benchmark_rate": "5.25% (BI 7-Day RR, May 2026)",
+    "avg_loan_rate": "5.0%-9.5%",
+    "npl_rate": "1.5%-3%",
+    "finance_penetration": "70%-75%"
+  },
+  "competitor_model_sales_top5": [
+    {"model": "Hyundai IONIQ 5", "sales": 7000},
+    {"model": "BYD SEAL", "sales": 1500},
+    {"model": "BYD Seal U", "sales": 500},
+    {"model": "Mercedes CLA", "sales": 400},
+    {"model": "BMW iX1", "sales": 300}
+  ],
+  "bev_top5_from_dashboard": [
+    {"model": "BYD Atto 3", "sales": 10000},
+    {"model": "Wuling Air EV", "sales": 8000},
+    {"model": "Hyundai Ioniq 5", "sales": 7000},
+    {"model": "BYD Dolphin", "sales": 5000},
+    {"model": "MG ZS EV", "sales": 3000}
+  ],
+  "finance_products": [
+    {"product": "Kredit Mobil", "share": "~55%", "note": "Traditional installment, 3-6yr, 15-25% down"},
+    {"product": "Murabaha (Islamic cost-plus)", "share": "~20%", "note": "Largest Islamic auto finance market globally"},
+    {"product": "Leasing", "share": "~10%", "note": "Multi-brand lessors (Adira/BFI)"},
+    {"product": "Ijarah (Islamic lease)", "share": "~5%", "note": "Bank holds asset, lease to customer"},
+    {"product": "Balloon", "share": "~5%", "note": "Low monthly + final balloon"},
+    {"product": "Cicilan 0%", "share": "~5%", "note": "OEM subsidized / credit card promo"}
+  ],
+  "input_vs_dashboard_delta": {
+    "input_bev_sales": 55000,
+    "dashboard_bev_sales": 43000,
+    "note": "Input file (verify_input/indonesia.json) shows total_bev_sales=55000. Dashboard shows BEV Sales=43,000. R1 corrected BEV to 43K. R2 confirms convergence."
+  }
+}

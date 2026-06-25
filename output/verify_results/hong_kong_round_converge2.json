@@ -1,0 +1,110 @@
+{
+  "country": "Hong Kong",
+  "tab": 0,
+  "round": 2,
+  "verification_date": "2026-05-28",
+  "search_queries_used": [
+    "Hong Kong 2024 total new car registrations BEV electric vehicle sales annual",
+    "EVs make up 71pc of HK new car sales BYD leads The Standard",
+    "Hong Kong Electric Vehicle Market Insights 2025 MDRi"
+  ],
+  "field_verification": {
+    "bev_pen": {
+      "dashboard_value": "71.1%",
+      "verified_value": "71.04% (Jan-Sep 2025, all EVs incl. PHEV)",
+      "status": "APPROXIMATE",
+      "confidence": "HIGH",
+      "note": "The Standard (Dec 2025) reports 71.04% EV share of new private car registrations for Jan-Sep 2025. Dashboard shows 71.1% which rounds to the same figure. However, this is 2025 YTD data, not 2024 full year. MDRi reports 64.1% for Nov 2023. Full year 2024 BEV-only penetration likely ~65-68%. The 71.1% figure appears to use 2025 data.",
+      "source": "The Standard Hong Kong",
+      "source_urls": [
+        "https://www.thestandard.com.hk/news/article/319010/EVs-make-up-71pc-of-HK-new-car-sales-BYD-leads"
+      ]
+    },
+    "bev_sales": {
+      "dashboard_value": 33206,
+      "verified_value": "~33000-36000 (estimated 2024 full year)",
+      "status": "APPROXIMATE",
+      "confidence": "MEDIUM",
+      "note": "The Standard reports 24,537 EVs in Jan-Sep 2025 (71.04% of 34,540). Implied Jan-Sep 2024: ~24,707 EVs. Full year 2024 extrapolation (Q4 typically ~28-30% of annual) suggests ~34,000-35,000 total EVs. Dashboard figure of 33,206 is plausible for 2024 full year. No authoritative full-year 2024 source found to confirm exact figure.",
+      "source": "The Standard Hong Kong (implied from 2025 YoY data)",
+      "source_urls": [
+        "https://www.thestandard.com.hk/news/article/319010/EVs-make-up-71pc-of-HK-new-car-sales-BYD-leads"
+      ]
+    },
+    "total_sales": {
+      "dashboard_value": 48000,
+      "verified_value": "~47000-51000 (estimated 2024 full year)",
+      "status": "APPROXIMATE",
+      "confidence": "MEDIUM",
+      "note": "The Standard reports 34,540 new private car registrations for Jan-Sep 2025 (down 3.34% YoY). Implied Jan-Sep 2024: ~35,734. Full year extrapolation suggests ~47,000-51,000. Dashboard figure of 48,000 is within plausible range. Note: this is private cars only; total vehicle registrations including commercial would be higher.",
+      "source": "The Standard Hong Kong (implied from 2025 YoY data)",
+      "source_urls": [
+        "https://www.thestandard.com.hk/news/article/319010/EVs-make-up-71pc-of-HK-new-car-sales-BYD-leads"
+      ]
+    },
+    "brands_top10_tesla_ranking": {
+      "dashboard_value": "#1 (6,000 units)",
+      "verified_value": "#2 in 2025 (6,401 units Jan-Sep); #1 in 2024 (~7,482 units Jan-Sep)",
+      "status": "DISCREPANCY",
+      "confidence": "HIGH",
+      "note": "MAJOR CORRECTION NEEDED. The Standard (Dec 2025) clearly shows BYD leads 2025 with 6,878 units vs Tesla at 6,401 units (Jan-Sep 2025). Tesla was #1 in 2024 with ~7,482 units in Jan-Sep, but BYD has overtaken Tesla in 2025. Dashboard claims Tesla #1 with 6,000 units - the 6,000 figure is lower than either brand's actual sales. The ranking should be BYD #1, Tesla #2 for 2025 data.",
+      "source": "The Standard Hong Kong",
+      "source_urls": [
+        "https://www.thestandard.com.hk/news/article/319010/EVs-make-up-71pc-of-HK-new-car-sales-BYD-leads"
+      ]
+    },
+    "brands_top10_byd_ranking": {
+      "dashboard_value": "#5 (3,000 units)",
+      "verified_value": "#1 in 2025 (6,878 units Jan-Sep); #2 in 2024 (~4,883 units Jan-Sep)",
+      "status": "DISCREPANCY",
+      "confidence": "HIGH",
+      "note": "MAJOR CORRECTION NEEDED. BYD is #1 brand in HK for 2025 with 6,878 units (Jan-Sep), not #5 with 3,000. BYD has surged +40.86% YoY. Dashboard severely undercounts BYD sales and mispositions it at #5.",
+      "source": "The Standard Hong Kong",
+      "source_urls": [
+        "https://www.thestandard.com.hk/news/article/319010/EVs-make-up-71pc-of-HK-new-car-sales-BYD-leads"
+      ]
+    },
+    "bench_rate": {
+      "dashboard_value": "4.00% (HKMA, Dec 2025)",
+      "verified_value": "Unverified - HKMA rate not confirmed via fetched source",
+      "status": "UNVERIFIED",
+      "confidence": "LOW",
+      "note": "Could not access HKMA official website to verify current benchmark rate. Dashboard shows 4.00% as of Dec 2025. HKMA had been raising rates in 2022-2023 to match Fed hikes. The 4.00% figure is plausible given HKMA typically follows Fed rate decisions.",
+      "source": "Unverified",
+      "source_urls": []
+    }
+  },
+  "corrections_needed": [
+    {
+      "field": "brands_top10",
+      "severity": "HIGH",
+      "issue": "Tesla incorrectly ranked #1 with 6,000 units. BYD is actually #1 in 2025 with 6,878 units. Tesla is #2 with 6,401 units.",
+      "action": "Swap Tesla and BYD positions. Update BYD to #1 (~6,878), Tesla to #2 (~6,401). Add Zeekr (#3, 1,548), XPENG (#5, 1,187), GAC AION (#7, 1,003) to top 10."
+    },
+    {
+      "field": "bev_pen",
+      "severity": "LOW",
+      "issue": "71.1% appears to use 2025 data (The Standard reports 71.04% for Jan-Sep 2025). If dashboard intends 2024 full year, penetration was likely ~65-68%.",
+      "action": "Clarify data year. If 2024, adjust to ~67%. If 2025, keep at 71% with note."
+    },
+    {
+      "field": "competitor_model_sales",
+      "severity": "MEDIUM",
+      "issue": "Model sales figures not independently verified. BYD Seal at 1,000 and BYD Atto 3 at 2,000 may be undercounted given BYD's total of 6,878 in 2025.",
+      "action": "Cross-check model-level data against brand totals for consistency."
+    }
+  ],
+  "verified_rankings_2025": [
+    {"rank": 1, "brand": "BYD", "units": 6878, "yoy": "+40.86%"},
+    {"rank": 2, "brand": "Tesla", "units": 6401, "yoy": "-14.45%"},
+    {"rank": 3, "brand": "Zeekr", "units": 1548, "yoy": "new entry top 3"},
+    {"rank": 4, "brand": "BMW", "units": 1429},
+    {"rank": 5, "brand": "XPENG", "units": 1187},
+    {"rank": 6, "brand": "Toyota", "units": 1179},
+    {"rank": 7, "brand": "GAC AION", "units": 1003},
+    {"rank": 8, "brand": "Honda", "units": 954},
+    {"rank": 9, "brand": "MG", "units": 851},
+    {"rank": 10, "brand": "Mercedes-Benz", "units": 790}
+  ],
+  "summary": "Round 2 verification reveals MAJOR brand ranking errors. BYD has overtaken Tesla as #1 brand in Hong Kong for 2025 (6,878 vs 6,401 units, Jan-Sep). Dashboard incorrectly shows Tesla #1 at 6,000 units and BYD #5 at 3,000 units - both the ranking and absolute figures are wrong. BEV penetration of 71.1% is approximately correct but uses 2025 data. Total sales ~48,000 is within plausible range. Next round should focus on updating brand rankings and sales figures to reflect 2025 data accurately."
+}

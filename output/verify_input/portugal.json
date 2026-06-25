@@ -1,0 +1,64 @@
+{
+  "country": "葡萄牙",
+  "country_en": "Portugal",
+  "tab": 6,
+  "source": "countries/portugal.html",
+  "spot_check": {
+    "bev_sales": 41757,
+    "bev_penetration_pct": 23.8,
+    "benchmark_rate": "2.00% (ECB)"
+  },
+  "fields_to_verify": {
+    "population": "1,075万",
+    "gdp_per_capita": "$27,635",
+    "gdp_total": "~$299B",
+    "eu_status": "EU Member",
+    "currency": "EUR",
+    "total_sales": 175000,
+    "bev_sales": 41757,
+    "bev_penetration_pct": 23.8,
+    "chinese_brand_sales": 2000,
+    "chinese_bev_sales": 800,
+    "energy_mix": {
+      "燃油": 24,
+      "混动": 42,
+      "纯电": 31.9,
+      "其他": 2.1
+    },
+    "benchmark_rate": "2.00% (ECB)",
+    "avg_loan_rate": "3.5%-5.5%",
+    "npl_rate": "0.3%-0.5%",
+    "finance_penetration": "55%-60%"
+  },
+  "brand_top10": [
+    {"brand": "Renault", "sales": 16000},
+    {"brand": "Peugeot", "sales": 14000},
+    {"brand": "Volkswagen", "sales": 13000},
+    {"brand": "Toyota", "sales": 12000},
+    {"brand": "Fiat", "sales": 11000},
+    {"brand": "BMW", "sales": 10000},
+    {"brand": "Mercedes-Benz", "sales": 9000},
+    {"brand": "Dacia", "sales": 8000},
+    {"brand": "Hyundai", "sales": 8000},
+    {"brand": "Stellantis(其他)", "sales": 7000}
+  ],
+  "bev_top10": [
+    {"model": "Tesla Model Y", "sales": 1800},
+    {"model": "Tesla Model 3", "sales": 1200},
+    {"model": "Fiat 500e", "sales": 900},
+    {"model": "MG MG4", "sales": 800},
+    {"model": "Dacia Spring", "sales": 700},
+    {"model": "VW ID.3", "sales": 600},
+    {"model": "Peugeot e-208", "sales": 550},
+    {"model": "Hyundai IONIQ 5", "sales": 500},
+    {"model": "BMW iX1", "sales": 450},
+    {"model": "BYD Dolphin", "sales": 400}
+  ],
+  "cn_top5": [
+    {"brand": "MG (SAIC)", "sales": 1200},
+    {"brand": "BYD", "sales": 600},
+    {"brand": "Chery", "sales": 100},
+    {"brand": "GWM", "sales": 50},
+    {"brand": "Geely", "sales": 30}
+  ]
+}

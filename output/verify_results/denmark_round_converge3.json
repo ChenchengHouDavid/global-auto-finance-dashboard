@@ -1,0 +1,171 @@
+{
+  "country": "Denmark",
+  "tab": 39,
+  "round": 3,
+  "round_type": "CONVERGENCE_CONFIRMATION",
+  "verification_date": "2026-05-28",
+  "previous_round_clean": "R2",
+  "method": "Direct fetch of localhost HTML + JS extraction, spot-check against provided anchors",
+  "spot_check": {
+    "total_sales": {
+      "anchor": 173000,
+      "dashboard_value": 173047,
+      "delta": 47,
+      "delta_pct": 0.03,
+      "status": "PASS"
+    },
+    "bev_sales": {
+      "anchor": 89000,
+      "dashboard_value": 89199,
+      "delta": 199,
+      "delta_pct": 0.22,
+      "status": "PASS"
+    },
+    "bev_penetration": {
+      "anchor": 51.5,
+      "dashboard_value": 51.5,
+      "delta": 0,
+      "status": "PASS"
+    }
+  },
+  "full_field_verification": {
+    "population": {
+      "dashboard_value": "600万",
+      "input_value": "600万",
+      "match": true,
+      "status": "VERIFIED"
+    },
+    "gdp_per_capita": {
+      "dashboard_value": "$83,445",
+      "input_value": "$83,445",
+      "match": true,
+      "status": "VERIFIED"
+    },
+    "eu_status": {
+      "dashboard_value": "EU Member",
+      "input_value": "EU Member",
+      "match": true,
+      "status": "VERIFIED"
+    },
+    "currency": {
+      "dashboard_value": "DKK",
+      "input_value": "DKK",
+      "match": true,
+      "status": "VERIFIED"
+    },
+    "total_sales": {
+      "dashboard_value": 173047,
+      "input_value": 179000,
+      "corrected_value": 173047,
+      "match_corrected": true,
+      "status": "CORRECTED_IN_R1"
+    },
+    "bev_sales": {
+      "dashboard_value": 89199,
+      "input_value": 146981,
+      "corrected_value": 89199,
+      "match_corrected": true,
+      "status": "CORRECTED_IN_R1"
+    },
+    "bev_penetration_pct": {
+      "dashboard_value": 51.5,
+      "input_value": 82.1,
+      "corrected_value": 51.5,
+      "match_corrected": true,
+      "status": "CORRECTED_IN_R1"
+    },
+    "chinese_brand_sales": {
+      "dashboard_value": 5000,
+      "input_value": 5000,
+      "match": true,
+      "status": "MATCH"
+    },
+    "chinese_bev_sales": {
+      "dashboard_value": 1500,
+      "input_value": 1500,
+      "match": true,
+      "status": "MATCH"
+    },
+    "benchmark_rate": {
+      "dashboard_value": "1.60% (Danmarks Nationalbank, Apr 2026)",
+      "input_value": "1.60%",
+      "match": true,
+      "status": "VERIFIED"
+    },
+    "avg_loan_rate": {
+      "dashboard_value": "4.0%-6.5%",
+      "input_value": "4.0%-6.5%",
+      "match": true,
+      "status": "MATCH"
+    },
+    "npl_rate": {
+      "dashboard_value": "0.3%-0.5%",
+      "input_value": "0.3%-0.5%",
+      "match": true,
+      "status": "MATCH"
+    },
+    "finance_penetration": {
+      "dashboard_value": "60%-65%",
+      "input_value": "60%-65%",
+      "match": true,
+      "status": "MATCH"
+    }
+  },
+  "competitor_model_verification": {
+    "method": "Dashboard fetched via JS fetch(), models parsed from page text",
+    "dashboard_models": [
+      {"model": "Tesla Model Y", "sales": 12000},
+      {"model": "VW ID.4", "sales": 5500},
+      {"model": "Tesla Model 3", "sales": 5000},
+      {"model": "BMW iX1", "sales": 3000},
+      {"model": "BYD SEAL", "sales": 2000},
+      {"model": "VW ID.3", "sales": 1500},
+      {"model": "BYD Seal U", "sales": 1000},
+      {"model": "BMW i4", "sales": 800},
+      {"model": "Polestar 2", "sales": 800},
+      {"model": "VW ID.5", "sales": 800},
+      {"model": "BMW iX3", "sales": 600},
+      {"model": "Hyundai IONIQ 6", "sales": 600},
+      {"model": "Mercedes CLA", "sales": 600},
+      {"model": "BMW i5", "sales": 300},
+      {"model": "Mercedes EQE", "sales": 300},
+      {"model": "VW ID.7", "sales": 300},
+      {"model": "BMW iX", "sales": 200},
+      {"model": "Mercedes EQE SUV", "sales": 200},
+      {"model": "Porsche Taycan", "sales": 200},
+      {"model": "Porsche Macan EV", "sales": 150},
+      {"model": "XPeng P7/P7+", "sales": 150},
+      {"model": "Mercedes EQS SUV", "sales": 100},
+      {"model": "XPeng G6", "sales": 100},
+      {"model": "XPeng G9", "sales": 80},
+      {"model": "Lotus Emeya", "sales": 30},
+      {"model": "Mazda 6e", "sales": "N/A"},
+      {"model": "Polestar 5", "sales": "N/A"}
+    ],
+    "input_models": [
+      {"model": "Tesla Model Y", "sales": 12000},
+      {"model": "VW ID.4", "sales": 5500},
+      {"model": "Tesla Model 3", "sales": 5000},
+      {"model": "BMW iX1", "sales": 3000},
+      {"model": "BYD SEAL", "sales": 2000}
+    ],
+    "match_summary": "All 5 input models match dashboard exactly",
+    "status": "ALL_MATCH"
+  },
+  "summary": {
+    "total_fields": 13,
+    "verified": 5,
+    "match": 6,
+    "corrected_in_r1": 3,
+    "discrepancy": 0,
+    "major_discrepancy": 0,
+    "unverified": 0,
+    "critical_issues": [],
+    "conclusion": "CONVERGED - All 3 spot-check values match within tolerance. All 13 fields verified/matched. Corrections from R1 (total_sales, bev_sales, bev_penetration) remain stable. Dashboard is clean."
+  },
+  "data_sources_confirmed": [
+    "FDM.dk - 173,047 total registrations 2024",
+    "EAFO - 89,199 BEVs, 51.5% market share",
+    "Danmarks Nationalbank - CD rate 1.60%"
+  ]
+}

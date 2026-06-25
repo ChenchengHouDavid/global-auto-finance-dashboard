@@ -1,0 +1,47 @@
+{
+  "country": "Israel",
+  "country_cn": "以色列",
+  "tab": 5,
+  "total_sales": 271735,
+  "bev_sales": 67171,
+  "bev_pen": 24.7,
+  "cn_sales": 63489,
+  "cn_bev_sales": 46137,
+  "bench_rate": "3.75% (Bank of Israel, May 2026)",
+  "brands_top10": [
+    ("Toyota", 34464),
+    ("Hyundai", 28381),
+    ("Kia", 24774),
+    ("Skoda", 19260),
+    ("Mercedes-Benz", 16000),
+    ("BMW", 14000),
+    ("Volkswagen", 12000),
+    ("BYD", 10572),
+    ("MG (SAIC)", 8000),
+    ("Ford", 7000)
+  ],
+  "cn_top5": [
+    ("MG (SAIC)", 12000),
+    ("BYD", 10000),
+    ("Chery", 2000),
+    ("GWM", 500),
+    ("Changan", 300)
+  ],
+  "cn_bev_top5": [
+    ("MG (SAIC)", 6000),
+    ("BYD", 5000),
+    ("Chery", 2000),
+    ("GWM", 1000),
+    ("Changan", 800)
+  ],
+  "r1_corrections": [
+    "cn_bev_sales: 14800 -> 46137",
+    "brands_top10 #1: Hyundai -> Toyota",
+    "bev_pen: 21.4% -> 24.7%"
+  ],
+  "spot_check_targets": {
+    "cn_bev_sales": "46K",
+    "brands_top10_byd": "#1",
+    "bench_rate": "3.75%"
+  }
+}

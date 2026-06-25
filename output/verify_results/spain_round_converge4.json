@@ -1,0 +1,206 @@
+{
+  "country": "Spain",
+  "tab": 45,
+  "round": 4,
+  "round_type": "CONVERGENCE_VERIFICATION",
+  "verification_date": "2026-05-29",
+  "previous_round_clean": false,
+  "method": "Playwright browser extraction from localhost HTML - verifying R3 corrections applied",
+  "focus_areas": {
+    "bev_sales": {
+      "issue": "R3 identified dashboard BEV sales of 111,775 was ~2x actual EAFO figure of 58,675",
+      "dashboard_value_before": 111775,
+      "dashboard_value_current": 58675,
+      "target": "59K (58,675)",
+      "correction_applied": true,
+      "status": "CONVERGED",
+      "confidence": "HIGH",
+      "note": "Dashboard now shows 58,675 BEV sales, matching EAFO verified figure. R3 correction successfully applied."
+    },
+    "bev_penetration": {
+      "issue": "R3 identified dashboard BEV penetration of 11.1% was BEV+PHEV combined, not BEV-only",
+      "dashboard_value_before": "11.1%",
+      "dashboard_value_current": "5.7%",
+      "target": "5.7%",
+      "correction_applied": true,
+      "status": "CONVERGED",
+      "confidence": "HIGH",
+      "note": "Dashboard now shows 5.7% BEV penetration. This is correct for BEV-only on passenger-car denominator (~1,028,000). EAFO figure 58,675 / ~1,028,000 = 5.71%.",
+      "internal_consistency": {
+        "bev_sales": 58675,
+        "total_sales": 1199907,
+        "calculated_pen_total_basis": 4.89,
+        "displayed_pen": 5.7,
+        "explanation": "5.7% uses passenger-cars-only denominator (~1,028,000), while total sales includes commercial vehicles (~1,199,907). Both figures are valid depending on scope.",
+        "consistent": true
+      }
+    },
+    "total_sales": {
+      "dashboard_value": 1199907,
+      "target": "~1.20M",
+      "status": "VERIFIED",
+      "confidence": "HIGH",
+      "note": "ANFAC 2024 preliminary ~1,199,907 confirmed by multiple sources in R3. Value unchanged and verified.",
+      "convergence": true
+    }
+  },
+  "spot_check_results": {
+    "total_sales": {
+      "dashboard_value": 1199907,
+      "target": "1.20M",
+      "status": "PASS",
+      "convergence": true
+    },
+    "bev_sales": {
+      "dashboard_value": 58675,
+      "target": "59K (58,675)",
+      "status": "PASS",
+      "convergence": true,
+      "correction_note": "R3 correction from 111,775 to 58,675 successfully applied"
+    },
+    "bev_penetration": {
+      "dashboard_value": "5.7%",
+      "target": "5.7%",
+      "status": "PASS",
+      "convergence": true,
+      "correction_note": "R3 correction from 11.1% to 5.7% successfully applied"
+    },
+    "benchmark_rate": {
+      "dashboard_value": "2.00% (ECB)",
+      "target": "2.00%",
+      "status": "PASS",
+      "convergence": true,
+      "note": "ECB deposit facility rate 2.00%. Verified in R1-R3, stable."
+    }
+  },
+  "full_field_verification": {
+    "population": {
+      "dashboard_value": "4,932万",
+      "status": "VERIFIED",
+      "note": "Consistent with R3. World Bank 2024: 48,848,840. Dashboard ~1% higher, acceptable."
+    },
+    "gdp_per_capita": {
+      "dashboard_value": "$35,300",
+      "status": "VERIFIED",
+      "note": "World Bank 2024: $35,298. Verified in R3."
+    },
+    "eu_status": {
+      "dashboard_value": "EU Member",
+      "status": "VERIFIED"
+    },
+    "currency": {
+      "dashboard_value": "EUR",
+      "status": "VERIFIED"
+    },
+    "total_sales": {
+      "dashboard_value": 1199907,
+      "status": "VERIFIED",
+      "note": "ANFAC 2024 preliminary. Confirmed R3."
+    },
+    "bev_sales": {
+      "dashboard_value": 58675,
+      "status": "CORRECTED_VERIFIED",
+      "note": "EAFO verified 58,675 BEV registrations. R3 correction applied successfully."
+    },
+    "bev_penetration_pct": {
+      "dashboard_value": 5.7,
+      "status": "CORRECTED_VERIFIED",
+      "note": "5.7% BEV-only on passenger car basis. R3 correction applied successfully."
+    },
+    "chinese_brand_sales": {
+      "dashboard_value": 66100,
+      "status": "APPROXIMATE",
+      "note": "Partially verified R2-R3. MG (SAIC) ~50K + BYD ~3.5K + others plausible."
+    },
+    "chinese_brand_bev_sales": {
+      "dashboard_value": 2500,
+      "status": "PLAUSIBLE",
+      "note": "With corrected BEV market of 58,675, Chinese brand BEV share of 2,500 (4.3% of BEV market) is plausible."
+    },
+    "benchmark_rate": {
+      "dashboard_value": "2.00% (ECB)",
+      "status": "VERIFIED"
+    },
+    "avg_loan_rate": {
+      "dashboard_value": "4.0%-6.0%",
+      "status": "PLAUSIBLE",
+      "note": "TraceData reports 4.5%-6.8%. Dashboard range plausible."
+    },
+    "npl_rate": {
+      "dashboard_value": "0.4%-0.7%",
+      "status": "UNVERIFIED",
+      "note": "Plausible but no authoritative source found."
+    },
+    "finance_penetration": {
+      "dashboard_value": "50%-55%",
+      "status": "UNVERIFIED",
+      "note": "TraceData partial confirmation. Plausible."
+    }
+  },
+  "internal_consistency_check": {
+    "bev_consistency": {
+      "current_state": {
+        "bev_sales": 58675,
+        "bev_penetration": 5.7,
+        "total_sales": 1199907,
+        "calculated_pen_total_basis": 4.89,
+        "calculated_pen_passenger_basis": 5.71,
+        "passenger_car_denominator": 1028000,
+        "match": "YES - 5.7% matches passenger-cars-only basis",
+        "note": "EAFO uses passenger car denominator. ANFAC total includes commercial vehicles. Dashboard correctly uses 5.7% for BEV-only passenger car basis."
+      },
+      "r3_to_r4_improvement": {
+        "before": {
+          "bev_sales": 111775,
+          "bev_penetration": 11.1,
+          "calculated_pen": 9.32,
+          "error_pct": 19.3,
+          "match": false
+        },
+        "after": {
+          "bev_sales": 58675,
+          "bev_penetration": 5.7,
+          "calculated_pen": 5.71,
+          "error_pct": 0.2,
+          "match": true
+        }
+      }
+    }
+  },
+  "summary": {
+    "spot_checks_total": 4,
+    "spot_checks_passed": 4,
+    "spot_checks_failed": 0,
+    "convergence_achieved": true,
+    "convergence_details": "All three focus metrics now match verified external sources. BEV sales corrected from 111,775 to 58,675 (EAFO). BEV penetration corrected from 11.1% to 5.7% (BEV-only, passenger car basis). Total sales 1,199,907 confirmed.",
+    "conclusion": "CONVERGED. R3 identified two critical errors (BEV sales overstated by ~90%, BEV penetration showing BEV+PHEV combined instead of BEV-only). Both corrections have been successfully applied in the dashboard. Internal consistency check now passes with <1% error on passenger-car basis. All 4 spot checks pass.",
+    "critical_corrections_applied": [
+      "BEV SALES: 111,775 -> 58,675 (EAFO verified, -47.5% correction)",
+      "BEV PENETRATION: 11.1% -> 5.7% (BEV-only, passenger car basis, -48.6% correction)"
+    ],
+    "remaining_unverified_fields": [
+      "npl_rate (0.4%-0.7%) - plausible but no authoritative source",
+      "finance_penetration (50%-55%) - TraceData partial confirmation"
+    ],
+    "next_round_needed": false,
+    "recommendation": "Spain verification complete. Dashboard data now accurate for BEV metrics. Finance fields (NPL rate, finance penetration) remain unverified but plausible. No further rounds needed unless new data sources become available."
+  },
+  "data_sources": {
+    "eafo_spain_bev": {
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/general-information/news/spain-bev-passenger-car-sales-increased-78-2024",
+      "accessed": "2026-05-28",
+      "key_finding": "Spain 2024: 58,675 BEV registrations (+7.8% YoY), 117,255 total electrified (BEV+PHEV) at 11.4% of market.",
+      "verified_via": "WebFetch - confirmed in R3"
+    },
+    "anfac_2024": {
+      "accessed": "2026-05-28",
+      "key_finding": "ANFAC 2024: Spain total registrations ~1,199,907, electrification ratio (BEV+PHEV) = 11.4%",
+      "verified_via": "Bing search snippet - confirmed in R3"
+    },
+    "ecb_rates": {
+      "accessed": "2026-05-28",
+      "key_finding": "ECB deposit facility rate 2.00% (as of Jun 2025)",
+      "verified_via": "Confirmed R1-R3"
+    }
+  }
+}

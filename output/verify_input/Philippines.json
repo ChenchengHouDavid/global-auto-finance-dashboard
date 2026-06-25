@@ -1,0 +1,20 @@
+{
+  "country": "Philippines",
+  "bev_top10": [
+    {"model": "BYD Atto 3/Dolphin", "sales": 3500},
+    {"model": "MG ZS EV", "sales": 1800},
+    {"model": "BYD Seal", "sales": 1200},
+    {"model": "GAC Aion Y", "sales": 800},
+    {"model": "Hyundai Ioniq 5", "sales": 700}
+  ],
+  "total_bev_sales": 15000,
+  "bev_penetration_pct": 0.66,
+  "competitors": [
+    {"model": "Tesla Model Y", "sales": 500},
+    {"model": "Tesla Model 3", "sales": 300},
+    {"model": "BMW iX1", "sales": 200},
+    {"model": "BYD SEAL", "sales": 400},
+    {"model": "Hyundai IONIQ 6", "sales": 100},
+    {"model": "Mercedes CLA", "sales": 300}
+  ]
+}

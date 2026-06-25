@@ -1,0 +1,92 @@
+{
+  "country": "Hungary",
+  "country_cn": "匈牙利",
+  "tab": 44,
+  "round": 3,
+  "verification_date": "2026-05-28",
+  "round_type": "confirmation",
+  "r2_status": "CLEAN",
+  "spot_check": {
+    "total_sales": {
+      "target": "~122K",
+      "dashboard_value": 121607,
+      "r2_value": 121607,
+      "r3_value": 121607,
+      "status": "CONVERGED",
+      "delta_from_target": -393,
+      "delta_pct": -0.3,
+      "stability": "STABLE",
+      "note": "Dashboard shows 121,607, unchanged from R2. Within 0.3% of 122K target."
+    },
+    "bev_sales": {
+      "target": "~8.6K",
+      "dashboard_value": 8600,
+      "r2_value": 8600,
+      "r3_value": 8600,
+      "status": "CONVERGED",
+      "delta_from_target": 0,
+      "delta_pct": 0,
+      "stability": "STABLE",
+      "note": "Dashboard shows 8,600, unchanged from R2. Exact match to target."
+    },
+    "bench_rate": {
+      "target": "~6.5%",
+      "dashboard_value": "6.5% (MNB)",
+      "r2_value": "6.5%",
+      "r3_value": "6.5%",
+      "status": "CONVERGED",
+      "delta_from_target": 0,
+      "stability": "STABLE",
+      "note": "Dashboard shows 6.5% (MNB), unchanged from R2. Exact match to target."
+    }
+  },
+  "full_field_snapshot": {
+    "total_sales": 121607,
+    "bev_sales": 8600,
+    "bev_penetration_pct": 7.1,
+    "benchmark_rate": "6.5% (MNB)",
+    "avg_loan_rate": "8%-15%",
+    "npl_rate": "2%-4%",
+    "finance_penetration": "35%-45%",
+    "population": "960万",
+    "gdp_per_capita": "$21,000",
+    "eu_status": "EU Member",
+    "currency": "HUF",
+    "chinese_brand_sales": 5500,
+    "chinese_bev_sales": 4380
+  },
+  "convergence_summary": {
+    "total_fields_checked": 3,
+    "converged": 3,
+    "not_converged": 0,
+    "convergence_rate": "100%",
+    "r2_corrections_stable": true,
+    "all_spot_checks_pass": true,
+    "consecutive_clean_rounds": 2,
+    "pipeline_status": "CONVERGED_FINAL",
+    "notes": [
+      "R3 confirms R2: all three spot-check fields (total_sales, bev_sales, bench_rate) are stable and unchanged.",
+      "R1 corrections fully reflected: total_sales 140K -> 121,607, bev_sales 10K -> 8,600, benchmark_rate 7%-8% -> 6.5%.",
+      "BEV penetration 7.1% is mathematically consistent (8,600 / 121,607 = 7.07%).",
+      "Hungary has achieved consecutive clean convergence (R2 + R3). No further rounds needed.",
+      "Tab used: 44 (Hungary - Auto Finance Global)."
+    ]
+  },
+  "data_sources": {
+    "car_sales": {
+      "url": "https://hungarytoday.hu/new-vehicles-on-the-upswing-in-the-domestic-car-market/",
+      "accessed": "2026-05-28",
+      "key_finding": "121,607 new passenger cars registered in Hungary in 2024, +13% YoY"
+    },
+    "bev_sales": {
+      "url": "https://www.ev-volumes.com/country/hungary/",
+      "accessed": "2026-05-28",
+      "key_finding": "8,600 BEV sales in 2024, +48% YoY from 5,800 in 2023"
+    },
+    "interest_rate": {
+      "url": "https://tradingeconomics.com/hungary/interest-rate",
+      "accessed": "2026-05-28",
+      "key_finding": "MNB base rate 6.25% (May 2026), held at ~6.5% throughout most of 2024"
+    }
+  }
+}

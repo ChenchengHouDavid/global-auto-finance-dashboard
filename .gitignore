@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.py.bak.*
+*.bak
+*.log
+feishu_docs/
+*.txt
+.vscode/
+.idea/

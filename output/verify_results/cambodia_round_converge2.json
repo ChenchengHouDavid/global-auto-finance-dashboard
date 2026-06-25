@@ -1,0 +1,139 @@
+{
+  "country": "Cambodia",
+  "tab": 42,
+  "round": 2,
+  "verification_date": "2026-05-28",
+  "input_source": "verify_input/cambodia.json",
+  "r1_corrections_applied": {
+    "total_bev_sales": {
+      "old_value": 700,
+      "new_value": 2253,
+      "status": "APPLIED_ON_DASHBOARD",
+      "note": "BEV Sales field now shows 2,253 on dashboard page (MPWT official 2024 EV registrations)"
+    }
+  },
+  "spot_checks": {
+    "bev_sales": {
+      "dashboard_value": 2253,
+      "expected_from_r1": "~2,300",
+      "target_spec": "2.3K",
+      "status": "PASS",
+      "confidence": "HIGH",
+      "delta": -47,
+      "delta_pct": -2.0,
+      "note": "BEV sales correctly updated to 2,253 (MPWT official data). Exact match to R1 recommended correction. Within rounding of 2.3K target."
+    },
+    "total_sales": {
+      "dashboard_value": 62000,
+      "expected_range": "33,700-55,000",
+      "status": "REVIEW",
+      "confidence": "MEDIUM",
+      "note": "Dashboard shows 62,000 which exceeds both R1 measurement scopes. Focus2move (new passenger cars OEM channel): ~34K (2023=33,683, Q1 2024=8,120 extrapolated). MPWT broader national registrations: ~51K (Q1 2025=19,000 implying full-year ~51-55K). Statista forecast: ~18K (narrowest scope). The 62K figure may include commercial vehicles, used imports, or be from a more recent MPWT revision. Acceptable as broadest-scope estimate but source is unverified.",
+      "source_comparison": {
+        "statista_narrow": "~18,000 (new passenger cars forecast 2024)",
+        "focus2move_oem": "~34,000 (new passenger cars from OEM channel, extrapolated from Q1 2024)",
+        "mpwt_broad": "~51,000-55,000 (national new car registrations, extrapolated from Q1 2025)",
+        "dashboard": "62,000"
+      }
+    },
+    "bench_rate": {
+      "dashboard_value": "无标准化政策利率",
+      "expected_from_r1": "N/A - NBC does not set an official policy rate; savings deposit rate 0.46%",
+      "status": "PASS",
+      "confidence": "HIGH",
+      "note": "Dashboard correctly shows '无标准化政策利率' (No standardized policy rate). Verified via Trading Economics: NBC does not set an official interest rate. The benchmark is the average savings deposit rate at 0.46% (April 2026). Deposit interest rate: 1.20% (March 2026). Previous R2 draft incorrectly flagged this as '5.25% Indonesia BI rate' - that issue has been resolved."
+    }
+  },
+  "additional_findings": {
+    "bev_penetration": {
+      "dashboard_value": "1.1%",
+      "expected_value": "~3.6% (2,253 / 62,000)",
+      "status": "INCONSISTENT",
+      "confidence": "HIGH",
+      "note": "BEV penetration was NOT updated when BEV sales was corrected to 2,253. With Total Sales of 62,000, penetration should be 3.6% (2,253/62,000). The 1.1% appears to be a stale value from when BEV sales was 700 (700/62,000 = 1.1%). This is a rounding artifact that confirms the BEV number was updated but penetration was not recalculated.",
+      "recommended_correction": 3.6
+    },
+    "chinese_brand_bev_sales": {
+      "dashboard_value": 400,
+      "status": "UNVERIFIED",
+      "note": "No independent source available to verify Chinese brand BEV sales of 400 for Cambodia. Known Chinese EV brands in Cambodia include BYD (2,500 cumulative by Aug 2025), GAC Aion, MG (SAIC), Neta. The 400 figure is plausible but unverifiable."
+    },
+    "chinese_brand_total_sales": {
+      "dashboard_value": 8000,
+      "status": "UNVERIFIED",
+      "note": "Chinese brand total sales of 8,000 is plausible given BYD's rapid growth in Cambodia but no independent source confirms this figure."
+    }
+  },
+  "convergence_assessment": {
+    "overall_status": "PARTIALLY_CONVERGED",
+    "fields_passing": 2,
+    "fields_failing": 1,
+    "fields_review": 1,
+    "fields_unverified": 2,
+    "critical_issues": [
+      "BEV Penetration: Not updated after BEV sales correction (shows 1.1% but should be ~3.6%)",
+      "Total Sales: 62,000 exceeds all known measurement scopes (34K-55K range) - source unverified"
+    ],
+    "resolved_since_r1": [
+      "BEV Sales: Corrected from 700 to 2,253 (PASS)",
+      "Benchmark Rate: Now correctly shows N/A for Cambodia (was flagged as Indonesia rate in previous R2 draft)"
+    ],
+    "actions_required": [
+      "Update bev_penetration to 3.6% (2,253 / 62,000)",
+      "Verify or annotate total_sales=62,000 source"
+    ]
+  },
+  "r1_to_r2_delta": {
+    "bev_sales": {
+      "r1_dashboard": 700,
+      "r2_dashboard": 2253,
+      "change": "+1,553",
+      "status": "CORRECTED"
+    },
+    "bev_penetration": {
+      "r1_dashboard": "1.1%",
+      "r2_dashboard": "1.1%",
+      "change": "none",
+      "status": "NOT_CORRECTED"
+    },
+    "bench_rate": {
+      "r1_dashboard": "null",
+      "r2_dashboard": "无标准化政策利率",
+      "change": "correctly set to N/A",
+      "status": "CORRECTED"
+    },
+    "total_sales": {
+      "r1_dashboard": null,
+      "r2_dashboard": 62000,
+      "change": "new value added",
+      "status": "ADDED_BUT_UNVERIFIED"
+    }
+  },
+  "recommended_round3_actions": [
+    "Update bev_penetration to 3.6% (2,253 / 62,000)",
+    "Verify total_sales=62,000 against latest MPWT data or annotate as broadest-scope estimate"
+  ],
+  "data_sources": {
+    "mpwt_ev_registrations": {
+      "url": "https://cambojaatribune.com/mpwt-registers-2253-evs-in-2024-marking-a-620-percent-increase/",
+      "key_finding": "MPWT recorded 2,253 EV registrations in 2024",
+      "verified_in_session": true
+    },
+    "nbc_interest_rate": {
+      "url": "https://tradingeconomics.com/cambodia/interest-rate",
+      "key_finding": "No official NBC policy rate. Savings deposit rate 0.46% (Apr 2026). Deposit rate 1.20% (Mar 2026).",
+      "verified_in_session": true
+    },
+    "focus2move_cambodia": {
+      "url": "https://www.focus2move.com/cambodian-auto-market/",
+      "key_finding": "2023 full-year: 33,683 units. Q1 2024: 8,120 units. Toyota 33.2%, Mitsubishi 18.9%, Ford 18.9%.",
+      "verified_in_session": true
+    },
+    "statista_cambodia": {
+      "url": "https://www.statista.com/statistics/1351431/cambodia-vehicle-sales/",
+      "key_finding": "New car sales forecast ~18,000 units in 2024 (narrowest scope).",
+      "verified_in_session": false,
+      "note": "Statista page returned 403; figure cited from search snippet"
+    }
+  }
+}

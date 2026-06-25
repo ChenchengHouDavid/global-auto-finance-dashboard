@@ -1,0 +1,26 @@
+{
+  "country": "Singapore",
+  "tab": 5,
+  "fields_to_verify": {
+    "population": "600万",
+    "gdp_per_capita": "$84,734",
+    "eu_status": "Non-EU",
+    "currency": "SGD",
+    "total_sales": 45000,
+    "bev_sales": 14500,
+    "bev_penetration_pct": 32.2,
+    "chinese_brand_sales": 7484,
+    "chinese_bev_sales": 1750,
+    "benchmark_rate": "0.91% (SORA)",
+    "avg_loan_rate": "3.5%-5.5%",
+    "npl_rate": "0.2%-0.3%",
+    "finance_penetration": "60%-65%"
+  },
+  "competitor_models": [
+    {"model": "Tesla Model Y", "sales": 2000},
+    {"model": "Tesla Model 3", "sales": 1500},
+    {"model": "BMW iX1", "sales": 600},
+    {"model": "BYD SEAL", "sales": 400},
+    {"model": "Mercedes CLA", "sales": 400}
+  ]
+}

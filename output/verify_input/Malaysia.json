@@ -1,0 +1,19 @@
+{
+  "country": "Malaysia",
+  "bev_top10": [
+    {"model": "BYD Atto 3", "sales": 2969},
+    {"model": "BYD Seal", "sales": 2958},
+    {"model": "Tesla Model 3", "sales": 2824},
+    {"model": "MG ZS EV", "sales": 2000},
+    {"model": "BYD Dolphin", "sales": 1800}
+  ],
+  "total_bev_sales": 21789,
+  "bev_penetration_pct": 2.67,
+  "competitors": [
+    {"model": "Tesla Model Y", "sales": 2000},
+    {"model": "Tesla Model 3", "sales": 6000},
+    {"model": "BMW iX1", "sales": 500},
+    {"model": "BYD SEAL", "sales": 4000},
+    {"model": "Hyundai IONIQ 5", "sales": 800}
+  ]
+}

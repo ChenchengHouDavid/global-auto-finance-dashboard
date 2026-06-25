@@ -1,0 +1,121 @@
+{
+  "country": "New Zealand",
+  "country_cn": "新西兰",
+  "tab": 3,
+  "round": 2,
+  "verification_date": "2026-05-28",
+  "r1_corrections_applied": {
+    "bev_sales": {
+      "r1_dashboard_value": 8500,
+      "r1_verified_value": 6748,
+      "r2_dashboard_value": 6748,
+      "status": "CORRECTION_APPLIED",
+      "note": "R1 recommended updating BEV sales from 8,500 to ~6,748. Dashboard now shows 6,748. Correction confirmed applied."
+    }
+  },
+  "spot_check": {
+    "bev_sales": {
+      "dashboard_value": 6748,
+      "target_approx": "6.7K",
+      "r1_verified_value": 6748,
+      "external_verification": {
+        "status": "VERIFIED",
+        "confidence": "HIGH",
+        "note": "Dashboard 6,748 matches R1 verified figure from eninrac.com (IEA data) and statbase.org. 2024 BEV-only sales ~6,748 units, down 74% from 21,611 in 2023 after Clean Car Discount (feebate) scheme ended Dec 2023.",
+        "source": "eninrac.com (IEA data), statbase.org, GoAuto (74% drop headline confirmed)",
+        "source_urls": [
+          "https://statbase.org/data/nzl-ev-sales-share",
+          "https://www.goauto.com.au/news/nz-sales/nz-ev-sales-drop-74-in-2024/2025-01-15/95500.html"
+        ]
+      },
+      "convergence": "CONVERGED",
+      "delta_from_r1": 0
+    },
+    "bench_rate": {
+      "dashboard_value": "2.25%",
+      "target_approx": "2.25%",
+      "external_verification": {
+        "status": "VERIFIED",
+        "confidence": "HIGH",
+        "note": "Trading Economics confirms RBNZ Official Cash Rate at 2.25% as of May 27, 2026 meeting. Third consecutive hold. Rate was cut from higher levels through 2024-2025.",
+        "source": "Trading Economics (tradingeconomics.com/new-zealand/interest-rate)",
+        "source_urls": [
+          "https://tradingeconomics.com/new-zealand/interest-rate"
+        ]
+      },
+      "convergence": "CONVERGED",
+      "delta_from_r1": 0
+    },
+    "total_sales": {
+      "dashboard_value": 110000,
+      "target_approx": "~110K",
+      "r1_verified_value": "87,571 (passenger cars) / 128,828 (total vehicles incl. commercial)",
+      "external_verification": {
+        "status": "DISCREPANCY_REMAINS",
+        "confidence": "HIGH",
+        "note": "GoAuto confirms NZ 2024 total new vehicle registrations at 128,828 units (down 13.5% from 2023). Dashboard 110,000 is 14.6% below this figure. Interest.co.nz reports 87,571 passenger cars only. The 110,000 figure may represent a mid-point estimate or a different segmentation. R1 flagged this discrepancy; it persists in R2.",
+        "source": "GoAuto (goauto.com.au), interest.co.nz",
+        "source_urls": [
+          "https://www.goauto.com.au/news/nz-sales/nz-sales-2024-registrations-down-13-5pc/2025-01-08/95411.html",
+          "https://www.interest.co.nz/economy/131389/without-taxpayer-subsidies-new-car-market-twisted-while-it-shrank-buyers-gratuitated"
+        ]
+      },
+      "convergence": "NOT_CONVERGED",
+      "recommendation": "Update to 128828 if targeting total vehicle registrations 2024, or keep 110000 if using a narrower passenger-only definition with some rounding"
+    },
+    "bev_penetration": {
+      "dashboard_value": "7.7%",
+      "external_verification": {
+        "status": "VERIFIED",
+        "confidence": "HIGH",
+        "note": "Math checks out: 6,748 BEV / 87,571 passenger cars = 7.7%. If using total vehicles (128,828), BEV share would be 5.2%. Dashboard uses passenger-car denominator, which is internally consistent.",
+        "source": "Calculated from verified BEV and sales figures"
+      },
+      "convergence": "CONVERGED"
+    }
+  },
+  "additional_fields-checked": {
+    "benchmark_rate_source": {
+      "dashboard_value": "2.25% (RBNZ OCR, Nov 2025)",
+      "note": "Dashboard correctly attributes to RBNZ OCR. Trading Economics confirms rate unchanged since Nov 2025, with third consecutive hold at May 2026 meeting."
+    },
+    "population": {
+      "dashboard_value": "520万",
+      "r1_status": "APPROXIMATE",
+      "note": "R1 noted 5.35M (May 2026 est). Dashboard 520万 (5.2M) is slightly low but within acceptable range for 2025 reference year."
+    },
+    "gdp_per_capita": {
+      "dashboard_value": "$48,781",
+      "r1_status": "APPROXIMATE",
+      "note": "R1 noted $52,023 (2026 nominal). Dashboard $48,781 is plausible for 2024-2025 timeframe."
+    }
+  },
+  "summary": {
+    "total_spot_check_fields": 3,
+    "converged": 2,
+    "not_converged": 1,
+    "convergence_rate": "66.7%",
+    "r1_correction_applied": 1,
+    "remaining_issues": [
+      "Total sales: Dashboard 110,000 vs GoAuto confirmed 128,828 total vehicle registrations for 2024. 14.6% gap persists from R1."
+    ],
+    "recommendation": "BEV sales and benchmark rate are fully converged. Total sales discrepancy should be resolved by updating to 128,828 (total vehicles) or documenting the 110,000 as a partial/passenger-only figure."
+  },
+  "data_sources": {
+    "rbnz_ocr": {
+      "url": "https://tradingeconomics.com/new-zealand/interest-rate",
+      "accessed": "2026-05-28",
+      "key_finding": "RBNZ OCR at 2.25%, confirmed at May 27 2026 meeting, third consecutive hold"
+    },
+    "nz_registrations_2024": {
+      "url": "https://www.goauto.com.au/news/nz-sales/nz-sales-2024-registrations-down-13-5pc/2025-01-08/95411.html",
+      "accessed": "2026-05-28",
+      "key_finding": "NZ 2024 total new vehicle registrations: 128,828 units, down 13.5% from 2023"
+    },
+    "nz_bev_sales_2024": {
+      "url": "https://statbase.org/data/nzl-ev-sales-share",
+      "accessed": "2026-05-28",
+      "key_finding": "BEV-only sales ~6,748 units in 2024, down 74% from 21,611 in 2023"
+    }
+  }
+}

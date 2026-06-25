@@ -1,0 +1,47 @@
+{
+  "country": "Philippines",
+  "round": 3,
+  "previous_round_status": "R2_clean",
+  "round_type": "confirmation_spot_check",
+  "spot_checks": [
+    {
+      "metric": "bev_sales",
+      "expected": "~3K",
+      "dashboard_value": "3,083",
+      "status": "PASS",
+      "tolerance": "within_K_range"
+    },
+    {
+      "metric": "bev_penetration",
+      "expected": "0.66%",
+      "dashboard_value": "0.66%",
+      "status": "PASS",
+      "tolerance": "exact"
+    },
+    {
+      "metric": "benchmark_rate",
+      "expected": "4.25%",
+      "dashboard_value": "4.25% (BSP, Feb 2026)",
+      "status": "PASS",
+      "tolerance": "exact"
+    }
+  ],
+  "additional_verification": {
+    "total_sales": {
+      "dashboard_value": "475,000",
+      "status": "confirmed"
+    },
+    "competitor_table": {
+      "Tesla Model Y": {"input": 500, "dashboard": 500, "match": true},
+      "BYD SEAL": {"input": 400, "dashboard": 400, "match": true},
+      "Tesla Model 3": {"input": 300, "dashboard": 300, "match": true},
+      "Mercedes CLA": {"input": 300, "dashboard": 300, "match": true},
+      "BMW iX1": {"input": 200, "dashboard": 200, "match": true},
+      "Hyundai IONIQ 6": {"input": 100, "dashboard": 100, "match": true}
+    }
+  },
+  "verdict": "CONVERGED",
+  "total_rounds": 3,
+  "action": "No further rounds needed. Philippines data confirmed stable since R2.",
+  "timestamp": "2026-05-28"
+}

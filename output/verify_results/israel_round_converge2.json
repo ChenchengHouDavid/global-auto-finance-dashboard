@@ -1,0 +1,139 @@
+{
+  "country": "Israel",
+  "tab": 5,
+  "round": 2,
+  "verification_date": "2026-05-28",
+  "search_queries_used": [
+    "Xinhua Israel BYD 2024 car sales IAVI 16690",
+    "Bank of Israel interest rate May 2026",
+    "Israel 2024 new car registrations total IAVI"
+  ],
+  "field_verification": {
+    "cn_bev_sales": {
+      "dashboard_value": 46137,
+      "verified_value": 46137,
+      "status": "VERIFIED",
+      "confidence": "HIGH",
+      "note": "Confirmed via Xinhua article citing IAVI data: Chinese automakers collectively sold 46,137 EV units, capturing 68.69% of Israel's EV market in 2024.",
+      "source": "Xinhua News Agency (citing IAVI data)",
+      "source_urls": [
+        "https://english.news.cn/20250103/5d7870fe25ab4e5cb3bc965d652c1432/c.html"
+      ]
+    },
+    "cn_sales": {
+      "dashboard_value": 63489,
+      "verified_value": 63489,
+      "status": "VERIFIED",
+      "confidence": "HIGH",
+      "note": "Confirmed via Xinhua article: China #1 country of origin with 63,489 units in Israel 2024.",
+      "source": "Xinhua News Agency (citing IAVI data)",
+      "source_urls": [
+        "https://english.news.cn/20250103/5d7870fe25ab4e5cb3bc965d652c1432/c.html"
+      ]
+    },
+    "bench_rate": {
+      "dashboard_value": "3.75% (Bank of Israel, May 2026)",
+      "verified_value": "3.75% (Bank of Israel, May 2026)",
+      "status": "VERIFIED",
+      "confidence": "HIGH",
+      "note": "Bank of Israel Monetary Committee lowered interest rate to 3.75% on May 25, 2026. Confirmed via official Bank of Israel website.",
+      "source": "Bank of Israel official website",
+      "source_urls": [
+        "https://www.boi.org.il/en/economic-roles/monetary-policy/interest-rate/"
+      ]
+    },
+    "brands_top10_byd_ranking": {
+      "dashboard_value": "#8 (10,572 units)",
+      "verified_value": "#1 in EV segment (16,690 units total); Atto 3 model #1 overall with 10,607 units",
+      "status": "DISCREPANCY",
+      "confidence": "HIGH",
+      "note": "BYD was #1 in EV segment (16,690 units across 6 models) and BYD Atto 3 was the #1 best-selling car model overall (10,607 units). However, BYD as a brand likely ranks lower in overall market due to Toyota/Hyundai/Kia having multiple ICE models. Dashboard shows BYD at #8 with 10,572 units - the unit count is close to Atto 3 alone (10,607) but BYD total should be 16,690.",
+      "source": "Xinhua News Agency (citing IAVI data)",
+      "source_urls": [
+        "https://english.news.cn/20250103/5d7870fe25ab4e5cb3bc965d652c1432/c.html"
+      ]
+    },
+    "brands_top10_byd_units": {
+      "dashboard_value": 10572,
+      "verified_value": 16690,
+      "status": "MAJOR_DISCREPANCY",
+      "confidence": "HIGH",
+      "delta": 6118,
+      "delta_pct": 57.9,
+      "note": "Dashboard shows BYD at 10,572 units but Xinhua confirms BYD total was 16,690 units across six models in 2024. The dashboard figure appears to be close to just the Atto 3 model (10,607 units) rather than BYD brand total.",
+      "source": "Xinhua News Agency (citing IAVI data)",
+      "source_urls": [
+        "https://english.news.cn/20250103/5d7870fe25ab4e5cb3bc965d652c1432/c.html"
+      ]
+    },
+    "brands_top10_toyota": {
+      "dashboard_value": "#1 (34,464 units)",
+      "verified_value": "Likely #1 overall (exact figure unconfirmed from this source)",
+      "status": "PLAUSIBLE",
+      "confidence": "MEDIUM",
+      "note": "Xinhua article focuses on BYD/EV segment. BYD Atto 3 was #1 model, but brand-level #1 likely Toyota based on multiple ICE models. Toyota brand total not confirmed from this source.",
+      "source": "Xinhua News Agency (indirect)",
+      "source_urls": [
+        "https://english.news.cn/20250103/5d7870fe25ab4e5cb3bc965d652c1432/c.html"
+      ]
+    },
+    "total_sales": {
+      "dashboard_value": 271735,
+      "verified_value": "UNVERIFIED (Xinhua article does not provide total market figure)",
+      "status": "UNVERIFIED",
+      "confidence": "LOW",
+      "note": "Xinhua article does not provide total market size. The 271,735 figure requires separate verification from IAVI or other source.",
+      "source": "Requires dedicated search"
+    },
+    "bev_sales": {
+      "dashboard_value": 67171,
+      "verified_value": "UNVERIFIED (Xinhua states Chinese brands = 46,137 EVs at 68.69% share, implying ~67,170 total EV market)",
+      "status": "APPROXIMATE",
+      "confidence": "MEDIUM",
+      "note": "If Chinese brands = 46,137 at 68.69% share, total EV market = 46,137/0.6869 = 67,170, which matches dashboard 67,171.间接验证通过.",
+      "source": "Calculated from Xinhua/IAVI data"
+    },
+    "bev_penetration_pct": {
+      "dashboard_value": 24.7,
+      "verified_value": "APPROXIMATE (67,170/271,735 = 24.7%)",
+      "status": "APPROXIMATE",
+      "confidence": "MEDIUM",
+      "note": "If total market = 271,735 and BEV = 67,170, then penetration = 24.7%. Consistent with dashboard but relies on unverified total_sales.",
+      "source": "Calculated from IAVI data"
+    }
+  },
+  "summary": {
+    "total_fields": 10,
+    "verified": 3,
+    "approximate": 2,
+    "plausible": 1,
+    "discrepancy": 1,
+    "major_discrepancy": 1,
+    "unverified": 2,
+    "critical_issues": [
+      "BYD brand total sales understated: dashboard 10,572 vs verified 16,690 (57.9% gap). Dashboard appears to show only Atto 3 model rather than BYD brand total.",
+      "brands_top10 BYD ranking: spot-check target was BYD #1, but BYD is #8 overall in dashboard. BYD was #1 in EV segment and Atto 3 was #1 model, but brand-level ranking unclear."
+    ],
+    "recommended_corrections": {
+      "brands_top10_byd_units": 16690,
+      "brands_top10_byd_note": "Update BYD units from 10,572 to 16,690. Consider re-ranking brands_top10 if BYD should be higher than #8."
+    },
+    "spot_check_results": {
+      "cn_bev_sales_46K": "PASS - 46,137 confirmed via Xinhua/IAVI",
+      "brands_top10_byd_rank": "CONFLICT - BYD #1 in EV segment and Atto 3 #1 model, but brand-level overall ranking unclear. Dashboard shows #8.",
+      "bench_rate_3.75pct": "PASS - 3.75% confirmed via Bank of Israel"
+    }
+  },
+  "data_sources": {
+    "xinhua_byd_sales": {
+      "url": "https://english.news.cn/20250103/5d7870fe25ab4e5cb3bc965d652c1432/c.html",
+      "accessed": "2026-05-28",
+      "key_finding": "BYD Auto sold 16,690 units in Israel in 2024 (top EV brand). BYD Atto 3 was #1 model with 10,607 units. Chinese brands total 63,489 units. Chinese EV brands 46,137 units at 68.69% EV market share."
+    },
+    "bank_of_israel": {
+      "url": "https://www.boi.org.il/en/economic-roles/monetary-policy/interest-rate/",
+      "accessed": "2026-05-28",
+      "key_finding": "Bank of Israel interest rate at 3.75% as of May 25, 2026"
+    }
+  }
+}

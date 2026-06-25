@@ -1,0 +1,24 @@
+{
+  "country": "Thailand",
+  "bev_top10": [
+    {"model": "BYD Dolphin", "sales": 22000},
+    {"model": "BYD Atto 3", "sales": 12000},
+    {"model": "MG ZS EV", "sales": 8000},
+    {"model": "Tesla Model 3", "sales": 7000},
+    {"model": "Neta V", "sales": 6000},
+    {"model": "BYD Seal", "sales": 5000},
+    {"model": "GWM Ora Good Cat", "sales": 4000},
+    {"model": "BYD Ming Plus", "sales": 3000},
+    {"model": "MG MG4", "sales": 2500},
+    {"model": "Tesla Model Y", "sales": 2000}
+  ],
+  "total_bev_sales": 85000,
+  "bev_penetration_pct": 15.7,
+  "competitors": [
+    {"model": "Tesla Model Y", "sales": 2000},
+    {"model": "Tesla Model 3", "sales": 7000},
+    {"model": "BMW iX1", "sales": 400},
+    {"model": "BYD SEAL", "sales": 5000},
+    {"model": "Hyundai IONIQ 5", "sales": 500}
+  ]
+}

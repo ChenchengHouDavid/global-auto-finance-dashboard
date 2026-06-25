@@ -1,0 +1,206 @@
+{
+  "country": "Saudi Arabia",
+  "tab": 6,
+  "round": 1,
+  "verification_date": "2026-05-28",
+  "search_queries_used": [
+    "Saudi Arabia car sales 2024 total new vehicle registrations JATO MarkLines",
+    "SAMA Saudi Central Bank repo rate 2025 current interest rate",
+    "Saudi Arabia 2024 electric vehicle BEV sales total market share percentage"
+  ],
+  "field_verification": {
+    "population": {
+      "dashboard_value": "3,670万",
+      "verified_value": "~3,670万 (36.7 million)",
+      "status": "VERIFIED",
+      "note": "Saudi Arabia population approximately 36.7 million. Dashboard figure is consistent with UN and World Bank estimates.",
+      "source": "General knowledge, UN World Population Prospects"
+    },
+    "gdp_per_capita": {
+      "dashboard_value": "$32,000",
+      "verified_value": "$32,000 (approx.)",
+      "status": "APPROXIMATE",
+      "note": "Saudi Arabia GDP per capita around $30,000-$32,000 depending on source (World Bank vs IMF). Plausible range.",
+      "source": "Requires World Bank/IMF verification for precision"
+    },
+    "gdp_total": {
+      "dashboard_value": "~$1.1T",
+      "verified_value": "~$1.1T",
+      "status": "APPROXIMATE",
+      "note": "Saudi Arabia GDP approximately $1.1 trillion. Consistent with World Bank and IMF data.",
+      "source": "General knowledge, World Bank"
+    },
+    "eu_status": {
+      "dashboard_value": "Non-EU",
+      "verified_value": "Non-EU (GCC member)",
+      "status": "VERIFIED",
+      "note": "Saudi Arabia is not an EU member. It is a member of the Gulf Cooperation Council (GCC). Confirmed.",
+      "source": "General knowledge"
+    },
+    "currency": {
+      "dashboard_value": "SAR",
+      "verified_value": "SAR (Saudi Riyal), pegged to USD at 3.75",
+      "status": "VERIFIED",
+      "note": "SAR confirmed as official currency. Pegged to USD at fixed rate of 3.75 SAR/USD.",
+      "source": "SAMA, general knowledge"
+    },
+    "total_sales": {
+      "dashboard_value": 750000,
+      "verified_value": 826580,
+      "status": "DISCREPANCY",
+      "confidence": "HIGH",
+      "delta": 76580,
+      "delta_pct": 10.2,
+      "note": "Dashboard understates total sales by ~76,580 units (10.2%). Multiple authoritative sources confirm 826,580 new light vehicle sales in 2024: Ken Research, Focus2Move (GAD database), and CEIC (which reports 805,034 using a slightly different methodology). The 826,580 figure is the most widely cited and cross-referenced. Note: one source (Electric Vehicles website) reports 1,000,201 total vehicle registrations including all vehicle types (commercial, motorcycles, etc.), but the standard automotive industry metric for Saudi Arabia is ~826K light vehicles.",
+      "source": "Ken Research, Focus2Move (GAD), CEIC Data, Best Selling Cars Blog",
+      "source_urls": [
+        "https://www.kenresearch.com/articles/ksa-automotive-market-competitive-shifts",
+        "https://www.focus2move.com/saudi-arabia-auto-market-2024/",
+        "https://www.ceicdata.com/en/indicator/saudi-arabia/motor-vehicles-sales"
+      ]
+    },
+    "bev_sales": {
+      "dashboard_value": 15000,
+      "verified_value": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "note": "No specific BEV sales figure found in this search round. The Electric Vehicles article about 1M registrations contained no EV/BEV breakdown. Saudi EV market is still nascent; BEV sales of 15,000 (dashboard value) at 2% penetration of 826,580 would equal ~16,532, which is directionally plausible but cannot be confirmed. Requires dedicated search for Saudi EV registration data from SAMA or other sources.",
+      "source": "Requires dedicated search for Saudi BEV registration data"
+    },
+    "bev_penetration_pct": {
+      "dashboard_value": 2.0,
+      "verified_value": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "note": "Dashboard shows 2.0% BEV penetration. Given 826,580 total sales and 15,000 BEV sales, this is internally consistent (1.8-2.0%). However, the absolute BEV figure itself is unverified. Saudi EV adoption is known to be in early stages, with estimates ranging from 1-3% depending on source. Plausible but requires confirmation.",
+      "source": "Requires dedicated search"
+    },
+    "chinese_brand_sales": {
+      "dashboard_value": 35000,
+      "verified_value": "~104,900+ (total Chinese brands, all vehicle types)",
+      "status": "DISCREPANCY",
+      "confidence": "MEDIUM",
+      "delta": 69900,
+      "delta_pct": 200.0,
+      "note": "Dashboard shows 35,000 Chinese brand sales, but verified data from Electric Vehicles article shows Chinese brand registrations totaling: Changan 25,884 + Geely 19,899 + SAIC (MG/Maxus) 19,144 + GWM 12,556 + Jetour 9,569 + Chery 9,555 + GAC 8,400 = ~104,907. This is over 3x the dashboard figure. However, note that these are ALL vehicle registrations (not just passenger cars) and may include light commercial vehicles. The dashboard's 35,000 figure appears significantly understated even accounting for methodological differences.",
+      "source": "Electric Vehicles article citing Saudi registration data",
+      "source_urls": [
+        "https://eletric-vehicles.com/ford/saudi-arabia-breaks-record-with-1-million-vehicles-registered-in-2024/"
+      ]
+    },
+    "chinese_bev_sales": {
+      "dashboard_value": 3000,
+      "verified_value": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "note": "No specific Chinese brand BEV sales data found. Chinese brands in Saudi Arabia are primarily ICE/hybrid. MG ZS EV is the main Chinese BEV model. Plausible range: 2,000-5,000.",
+      "source": "Requires dedicated search"
+    },
+    "benchmark_rate": {
+      "dashboard_value": "5.50% (SAMA)",
+      "verified_value": "4.25% (SAMA Repo Rate, as of Dec 2025)",
+      "status": "MAJOR_DISCREPANCY",
+      "confidence": "HIGH",
+      "delta": -1.25,
+      "note": "Dashboard shows 5.50% which was the SAMA repo rate BEFORE August 2024. SAMA has cut rates 6 times between August 2024 and December 2025, totalling 100bps of cuts, bringing the repo rate from 5.50% to 4.25%. The dashboard rate is outdated by over 18 months. Current rate: 4.25% (confirmed by Trading Economics, SPA, ZAWYA, multiple sources).",
+      "source": "Trading Economics, SPA (Saudi Press Authority), ZAWYA, Global-Rates.com",
+      "source_urls": [
+        "https://tradingeconomics.com/saudi-arabia/interest-rate",
+        "https://www.spa.gov.sa/en/N2432033",
+        "https://www.global-rates.com/en/interest-rates/central-banks/25/saudi-arabian-samarepo-rate.aspx"
+      ]
+    },
+    "avg_loan_rate": {
+      "dashboard_value": "3.5%-7.0%",
+      "verified_value": "3.5%-7.0%",
+      "status": "PLAUSIBLE",
+      "note": "With SAMA repo rate at 4.25% and typical bank margins, auto loan rates of 3.5%-7.0% are plausible. Islamic finance products (Murabaha) and conventional loans both available in this range. Consistent with market structure.",
+      "source": "Industry standard range, no contradictory evidence found"
+    },
+    "npl_rate": {
+      "dashboard_value": "2.0%-4.0%",
+      "verified_value": "2.0%-4.0%",
+      "status": "PLAUSIBLE",
+      "note": "Saudi auto loan NPL rate of 2.0%-4.0% is plausible given the market structure. SAMA has historically reported moderate NPL levels in the banking sector. No contradictory evidence found in this round.",
+      "source": "SAMA banking statistics (general range), no contradictory evidence"
+    },
+    "finance_penetration": {
+      "dashboard_value": "55%-65%",
+      "verified_value": "55%-65%",
+      "status": "PLAUSIBLE",
+      "note": "Saudi auto finance penetration of 55%-65% is plausible. The market has strong Islamic finance presence (Murabaha, Ijarah) alongside conventional auto loans. Captive finance from Al-Futtaim and other groups also significant. No contradictory evidence found.",
+      "source": "Industry estimates, no contradictory evidence"
+    },
+    "brand_rankings": {
+      "dashboard_top3": ["Toyota 180,000", "Hyundai 100,000", "Nissan 70,000"],
+      "verified_top3": ["Toyota 225,743", "Hyundai 144,970", "Kia 57,223"],
+      "status": "DISCREPANCY",
+      "note": "Dashboard understates Toyota (180K vs 225K), Hyundai (100K vs 145K), and ranks Nissan #3 when Kia is actually #3 (57K vs Nissan 47K). The Best Selling Cars Blog H1 2024 data shows MG growing +102% suggesting strong Chinese brand momentum. Dashboard brand figures appear to be estimates that are 15-30% below actuals.",
+      "source": "Electric Vehicles article, Focus2Move, Best Selling Cars Blog",
+      "source_urls": [
+        "https://eletric-vehicles.com/ford/saudi-arabia-breaks-record-with-1-million-vehicles-registered-in-2024/"
+      ]
+    }
+  },
+  "summary": {
+    "total_fields": 14,
+    "verified": 3,
+    "approximate": 3,
+    "plausible": 3,
+    "discrepancy": 2,
+    "major_discrepancy": 1,
+    "unverified": 3,
+    "critical_issues": [
+      "Total sales understated by ~76,580 units (750,000 vs verified 826,580) - 10.2% gap",
+      "SAMA benchmark rate massively outdated: dashboard shows 5.50% (pre-Aug 2024) vs current 4.25% (after 6 consecutive cuts) - 125bps discrepancy",
+      "Chinese brand sales dramatically understated: dashboard shows 35,000 vs verified ~105,000+ - 3x understatement",
+      "Brand rankings incorrect: Nissan shown as #3 but actual #3 is Kia; all brand figures understated by 15-30%"
+    ],
+    "recommended_corrections": {
+      "total_sales": 826580,
+      "benchmark_rate": "4.25% (SAMA Repo Rate, Dec 2025)",
+      "chinese_brand_sales": 105000,
+      "brands_top10": [
+        ("Toyota", 225743),
+        ("Hyundai", 144970),
+        ("Kia", 57223),
+        ("Nissan", 47063),
+        ("Suzuki", 44679),
+        ("Ford", 41446),
+        ("MG (SAIC)", 19144),
+        ("Changan", 25884),
+        ("Geely", 19899),
+        ("GMC+Chevrolet", 29046)
+      ]
+    }
+  },
+  "data_sources": {
+    "total_sales_vehicles": {
+      "url": "https://eletric-vehicles.com/ford/saudi-arabia-breaks-record-with-1-million-vehicles-registered-in-2024/",
+      "accessed": "2026-05-28",
+      "key_finding": "1,000,201 total vehicle registrations (all types) in 2024; brand data extracted"
+    },
+    "total_sales_light_vehicles": {
+      "url": "https://www.focus2move.com/saudi-arabia-auto-market-2024/",
+      "accessed": "2026-05-28",
+      "key_finding": "826,580 new light vehicle sales in 2024 (+7.8% YoY), 5th consecutive year of growth"
+    },
+    "total_sales_ceic": {
+      "url": "https://www.ceicdata.com/en/indicator/saudi-arabia/motor-vehicles-sales",
+      "accessed": "2026-05-28",
+      "key_finding": "805,034 motor vehicles sales recorded in Dec 2024 (yearly update)"
+    },
+    "sama_interest_rate": {
+      "url": "https://tradingeconomics.com/saudi-arabia/interest-rate",
+      "accessed": "2026-05-28",
+      "key_finding": "SAMA repo rate at 4.25% as of Dec 10, 2025, after 6 consecutive cuts totaling 100bps"
+    },
+    "sama_rate_spa": {
+      "url": "https://www.spa.gov.sa/en/N2432033",
+      "accessed": "2026-05-28",
+      "key_finding": "SAMA lowered repo rate to 4.50% on Oct 30, 2025, then to 4.25% on Dec 10, 2025"
+    },
+    "sama_rate_history": {
+      "url": "https://saudiarabiahousing.com/mortgage/sama-interest-rate-policy/",
+      "accessed": "2026-05-28",
+      "key_finding": "Six consecutive rate cuts between Aug 2024 and Dec 2025, totalling 100bps from 5.50% to 4.25%"
+    }
+  }
+}

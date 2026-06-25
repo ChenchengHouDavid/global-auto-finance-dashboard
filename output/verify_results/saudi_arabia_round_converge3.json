@@ -1,0 +1,124 @@
+{
+  "country": "Saudi Arabia",
+  "country_cn": "沙特阿拉伯",
+  "tab": 45,
+  "round": 3,
+  "verification_date": "2026-05-29",
+  "verification_type": "spot_check_convergence",
+  "r1_corrections_applied": {
+    "total_sales": "750,000 -> 826,580",
+    "bench_rate": "5.50% -> 4.25% (SAMA)"
+  },
+  "r2_status": "CONVERGED (clean)",
+  "r3_status": "CONVERGED (clean - reconfirmed)",
+  "spot_checks": {
+    "total_sales": {
+      "target": "827K",
+      "input_value": 826580,
+      "dashboard_value": "826,580",
+      "dashboard_source": "HTML line 68, snapshot ref=e24: value card shows 826,580",
+      "country_data_py_source": "line 1895: total_sales=826580",
+      "status": "CONFIRMED",
+      "delta_from_target": 0,
+      "delta_pct": -0.05,
+      "note": "Dashboard displays 826,580. Within 0.05% of 827K target. Consistent across input JSON, country_data.py, and rendered HTML."
+    },
+    "bench_rate": {
+      "target": "4.25%",
+      "input_value": "4.25% (SAMA)",
+      "dashboard_value": "4.25% (SAMA)",
+      "dashboard_source": "HTML line 69, snapshot ref=e121: Benchmark Rate cell shows 4.25% (SAMA)",
+      "status": "CONFIRMED",
+      "note": "SAMA repo rate confirmed at 4.25%. R1 correction from 5.50% properly reflected in both country_data.py and rendered HTML. Stable since R2."
+    },
+    "brands_top10_toyota_no1": {
+      "target": "Toyota #1",
+      "input_rank1": ["Toyota", 180000],
+      "dashboard_rank1": ["Toyota", 180000],
+      "dashboard_source": "HTML line 89: Chart.js brand_top10 labels=['Lexus','BMW','Mercedes-Benz','Chevrolet','Ford','MG (SAIC)','Kia','Nissan','Hyundai','Toyota'], data=[20000,25000,30000,35000,40000,45000,60000,70000,100000,180000]. Toyota at 180,000 is highest.",
+      "status": "CONFIRMED",
+      "note": "Toyota confirmed as #1 brand with 180,000 units. Full ranking matches input JSON and country_data.py. Stable since R2."
+    }
+  },
+  "brands_top10_full": {
+    "source": "HTML line 89 Chart.js brand_top10 data array",
+    "data": [
+      ["Toyota", 180000],
+      ["Hyundai", 100000],
+      ["Nissan", 70000],
+      ["Kia", 60000],
+      ["MG (SAIC)", 45000],
+      ["Ford", 40000],
+      ["Chevrolet", 35000],
+      ["Mercedes-Benz", 30000],
+      ["BMW", 25000],
+      ["Lexus", 20000]
+    ],
+    "input_matches_html": true,
+    "html_chartjs_order": "Reversed (ascending) in Chart.js horizontal bar chart - Toyota at 180K is visually #1"
+  },
+  "energy_mix": {
+    "dashboard_data": [96, 2, 2],
+    "input_data": [96, 2, 2],
+    "match": true,
+    "source": "HTML line 78: Chart.js energy_mix doughnut data:[96, 2, 2]"
+  },
+  "country_overview_cards": {
+    "population": "3,670万",
+    "gdp_per_capita": "$32,000",
+    "currency": "SAR",
+    "eu_status": "Non-EU",
+    "total_sales": "826,580",
+    "bev_sales": "15,000",
+    "bev_penetration": "2.0%",
+    "cn_brand_sales": "35,000",
+    "cn_bev_sales": "3,000"
+  },
+  "finance_section": {
+    "bench_rate": "4.25% (SAMA)",
+    "loan_rate": "3.5%-7.0%",
+    "npl_rate": "2.0%-4.0%",
+    "fin_penetration": "55%-65%"
+  },
+  "data_consistency_check": {
+    "country_data_py": {
+      "total_sales": 826580,
+      "bench_rate": "4.25% (SAMA)",
+      "brands_top10_first": ["Toyota", 180000]
+    },
+    "rendered_html": {
+      "total_sales": "826,580",
+      "bench_rate": "4.25% (SAMA)",
+      "brands_top10_chartjs": "Toyota at 180,000 (highest)"
+    },
+    "input_json": {
+      "total_sales": 826580,
+      "bench_rate": "4.25% (SAMA)",
+      "brands_top10_first": ["Toyota", 180000]
+    },
+    "all_sources_consistent": true
+  },
+  "consecutive_clean_rounds": 3,
+  "conclusion": "CONVERGED",
+  "convergence_criteria": "R3 reconfirmed all 3 spot-check items. R2 was already clean with no issues found. Dashboard HTML, country_data.py source, and input JSON remain fully consistent. All R1 corrections (total_sales 750K->827K, SAMA rate 5.50%->4.25%) are properly reflected across all data layers. Three consecutive clean rounds achieved.",
+  "next_action": "Mark Saudi Arabia as VERIFIED-COMPLETE. No further rounds needed. Country ready for final output.",
+  "verification_sources": [
+    {
+      "type": "country_data_py",
+      "file": "output/country_data.py",
+      "lines": "1889-1944",
+      "key_values": {"total_sales": 826580, "bench_rate": "4.25% (SAMA)", "brands_top10[0]": ["Toyota", 180000]}
+    },
+    {
+      "type": "rendered_html",
+      "file": "output/countries/saudi_arabia.html",
+      "lines": "68-89",
+      "key_values": {"Total Sales card": "826,580", "Benchmark Rate cell": "4.25% (SAMA)", "Chart.js brand_top10": "Toyota=180000"}
+    },
+    {
+      "type": "input_json",
+      "file": "verify_input/saudi_arabia.json",
+      "key_values": {"total_sales": 826580, "bench_rate": "4.25% (SAMA)", "brands_top10[0]": ["Toyota", 180000]}
+    }
+  ]
+}

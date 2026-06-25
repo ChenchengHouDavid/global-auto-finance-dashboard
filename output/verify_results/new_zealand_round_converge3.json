@@ -1,0 +1,201 @@
+{
+  "country": "New Zealand",
+  "country_cn": "新西兰",
+  "tab": 46,
+  "round": 3,
+  "verification_date": "2026-05-28",
+  "r2_corrections_applied": {
+    "bev_sales": {
+      "r1_dashboard_value": 8500,
+      "r1_verified_value": 6748,
+      "r2_dashboard_value": 6748,
+      "status": "CORRECTION_APPLIED",
+      "note": "BEV sales corrected from 8,500 to 6,748 in R2. Confirmed still showing 6,748 on dashboard (Playwright snapshot)."
+    }
+  },
+  "dashboard_values_read": {
+    "source": "Playwright browser snapshot, tab 46 (new_zealand.html)",
+    "snapshot_time": "2026-05-29T02:04:43Z",
+    "total_sales": 110000,
+    "bev_sales": 6748,
+    "bev_pen": 7.7,
+    "cn_sales": 8000,
+    "cn_bev_sales": 3200,
+    "population": "520万",
+    "gdp_per_capita": "$48,781",
+    "currency": "NZD",
+    "eu_status": "Non-EU",
+    "subtitle": "Auto Finance Global Dashboard | Sales: 2025 Full Year | Finance: 2025-2026"
+  },
+  "spot_check": {
+    "total_sales": {
+      "dashboard_value": 110000,
+      "dashboard_year": "2025 Full Year (per subtitle)",
+      "r2_verified_value": 128828,
+      "r3_verified_value": 137903,
+      "external_verification": {
+        "status": "DISCREPANCY_PERSISTS",
+        "confidence": "HIGH",
+        "method": "GoAuto article text (128,828 for 2024) + GoAuto headline (2025 +6.9% YoY) + CEIC cross-check (137,903 for 2025). Three-source triangulation.",
+        "note": "GoAuto article text confirms 2024 = 128,828 total new vehicle registrations (down 13.5% from 2023, -20,212 units). GoAuto headline states '2025 sales grow 6.9pc on 2024'. Calculation: 129,028 * 1.069 = 137,931, matching CEIC 137,903 within 0.02%. MIA YTD April 2025 = 41,365 total vehicles, YTD April 2026 = 46,688 (+11.7% YoY), consistent with continued market recovery. Dashboard 110,000 is 25.5% below verified 2025 figure.",
+        "r2_to_r3_delta": 0,
+        "sources": [
+          {
+            "name": "GoAuto (2024 confirmed)",
+            "url": "https://www.goauto.com.au/news/nz-sales/nz-sales-2024-registrations-down-13-5pc/2025-01-08/95411.html",
+            "key_finding": "NZ 2024 total new vehicle registrations: 128,828 units, down 13.5% from 2023 (-20,212 units)"
+          },
+          {
+            "name": "GoAuto (2025 headline)",
+            "url": "https://www.goauto.com.au/news/nz-sales",
+            "key_finding": "2025 sales grow 6.9% on 2024. No absolute total in accessible text."
+          },
+          {
+            "name": "CEIC Data",
+            "url": "https://www.ceicdata.com/en/indicator/new-zealand/motor-vehicles-sales",
+            "key_finding": "NZ Motor Vehicles Sales: 137,903 units (Dec 2025), 129,028 units (2024). Note: CEIC 2024 figure (129,028) is 197 units above GoAuto (128,828), within normal reconciliation variance."
+          },
+          {
+            "name": "MIA (Motor Industry Association NZ)",
+            "url": "https://www.mia.org.nz",
+            "key_finding": "YTD April 2026: 46,688 total vehicles (+11.7% YoY vs 41,365 in 2025 period). Monthly: April 2026 = 9,864 units."
+          }
+        ],
+        "cross_validation": {
+          "goauto_2024": 128828,
+          "ceic_2024": 129028,
+          "variance_2024": "197 units (0.15%), within normal reconciliation",
+          "ceic_2025": 137903,
+          "goauto_2025_calc": "129,028 * 1.069 = 137,931",
+          "ceic_vs_goauto_calc": "137,903 vs 137,931 = 28 units (0.02%)",
+          "conclusion": "2025 full year = ~137,900 total vehicle registrations confirmed by triangulation"
+        }
+      },
+      "convergence": "NOT_CONVERGED",
+      "consecutive_clean_rounds": 0,
+      "recommendation": "URGENT: Update total_sales from 110,000 to 137,903 for 2025 Full Year. Dashboard subtitle explicitly states 'Sales: 2025 Full Year' but value is 25.5% below actual."
+    },
+    "bev_sales": {
+      "dashboard_value": 6748,
+      "target_approx": "6.7K (2024 verified)",
+      "external_verification": {
+        "status": "VERIFIED",
+        "confidence": "HIGH",
+        "note": "Dashboard 6,748 matches R1 verified figure from eninrac.com (IEA data) and statbase.org for 2024 BEV-only sales. R2 corrected from 8,500. This is a confirmed 2024 figure. 2025 BEV-specific data not yet separately available from MIA at time of verification.",
+        "source": "statbase.org (IEA data), eninrac.com",
+        "source_urls": [
+          "https://statbase.org/data/nzl-ev-sales-share"
+        ]
+      },
+      "convergence": "CONVERGED",
+      "consecutive_clean_rounds": 3,
+      "delta_from_r2": 0
+    },
+    "bench_rate": {
+      "dashboard_value": "2.25% (RBNZ OCR)",
+      "target_approx": "2.25%",
+      "external_verification": {
+        "status": "VERIFIED",
+        "confidence": "HIGH",
+        "note": "Trading Economics confirms RBNZ Official Cash Rate at 2.25% as of May 27, 2026 meeting. Third consecutive hold.",
+        "source": "Trading Economics",
+        "source_urls": [
+          "https://tradingeconomics.com/new-zealand/interest-rate"
+        ]
+      },
+      "convergence": "CONVERGED",
+      "consecutive_clean_rounds": 3,
+      "delta_from_r2": 0
+    },
+    "bev_penetration": {
+      "dashboard_value": "7.7%",
+      "external_verification": {
+        "status": "INTERNAL_INCONSISTENCY",
+        "confidence": "HIGH",
+        "note": "Math checks out for 2024 passenger-car scope: 6,748 BEV / 87,571 passenger cars = 7.7%. However, dashboard Total Sales = 110,000 (matches neither 87,571 passenger cars nor 137,903 total vehicles). If total_sales is corrected to 137,903 (2025 total vehicles) and BEV stays at 6,748 (2024), penetration should be ~4.9%. The 7.7% uses a different denominator (passenger cars only) than the Total Sales field.",
+        "source": "Calculated from verified figures"
+      },
+      "convergence": "CONVERGED_with_caveat",
+      "caveat": "BEV penetration uses passenger-car denominator (87,571) while total_sales field uses total-vehicle scope. After total_sales correction to 137,903, BEV penetration must be recalculated with consistent denominator."
+    }
+  },
+  "cross_field_consistency": {
+    "total_vs_bev": {
+      "status": "INCONSISTENT",
+      "detail": "Dashboard 7.7% BEV penetration = 6,748 / 87,571 (passenger cars). Dashboard Total Sales = 110,000 (matches neither 87,571 nor 129,028 nor 137,903). If Total Sales corrected to 137,903 and BEV stays at 6,748, penetration should be ~4.9%.",
+      "recommendation": "Clarify whether Total Sales targets passenger cars only or total vehicles. Align BEV penetration denominator accordingly."
+    },
+    "year_consistency": {
+      "status": "MIXED_YEARS",
+      "detail": "Dashboard subtitle says 'Sales: 2025 Full Year' but BEV sales (6,748) and BEV penetration (7.7%) are 2024 figures. Total Sales 110,000 does not match either 2024 or 2025 verified figures.",
+      "recommendation": "Update all fields to 2025 data when available, or clarify the dashboard uses 2024 BEV data with 2025 total sales."
+    },
+    "cn_sales_plausibility": {
+      "status": "PLAUSIBLE",
+      "detail": "Chinese Brand Sales = 8,000. With total market ~138K and MG/BYD/GWM/Chery active in NZ, 8,000 (5.8% share) is plausible. MG is a top-10 brand in NZ. BYD Seal ranked #4 in BEV models on dashboard.",
+      "recommendation": "No change needed; plausibility check passes."
+    }
+  },
+  "summary": {
+    "total_spot_check_fields": 3,
+    "converged": 2,
+    "not_converged": 1,
+    "convergence_rate": "66.7%",
+    "r2_corrections_still_applied": 1,
+    "r3_new_findings": [
+      "GoAuto article text directly confirms 2024 = 128,828 total new vehicle registrations (down 13.5%, -20,212 units from 2023)",
+      "GoAuto headline confirms 2025 grew 6.9% on 2024",
+      "CEIC 2025 = 137,903 confirmed; cross-check: 129,028 * 1.069 = 137,931 (within 0.02%)",
+      "MIA YTD April 2026 = 46,688 (+11.7% YoY) confirms continued market recovery",
+      "CEIC 2024 (129,028) vs GoAuto 2024 (128,828) = 197 unit variance (0.15%), normal reconciliation",
+      "Dashboard 110,000 is 25.5% below verified 2025 figure -- discrepancy has persisted unchanged for 3 rounds"
+    ],
+    "remaining_issues": [
+      "Total sales: Dashboard 110,000 vs triangulated 137,903 (2025). 25.5% gap persists from R1 through R3.",
+      "Year mismatch: Dashboard claims '2025 Full Year' but BEV data (6,748, 7.7%) is from 2024",
+      "Denominator inconsistency: BEV penetration (7.7%) calculated from 87,571 passenger cars, but Total Sales field shows 110,000 total vehicles"
+    ],
+    "final_recommendation": {
+      "total_sales": "Update to 137903 for 2025 Full Year (CEIC confirmed, GoAuto 6.9% growth headline cross-checked, MIA YTD consistent)",
+      "bev_sales": "Keep 6,748 (2024 verified). Update when 2025 MIA/IEA annual data available",
+      "bev_penetration": "Recalculate with consistent denominator after total_sales update. If using total vehicles 2025: 6,748/137,903 = 4.9%. If using passenger cars 2024: keep 7.7% but clarify scope.",
+      "urgency": "HIGH -- total_sales discrepancy has persisted for 3 rounds, now precisely quantified at 25.5% below actual with 3-source triangulation"
+    }
+  },
+  "data_sources": {
+    "goauto_2024_confirmed": {
+      "url": "https://www.goauto.com.au/news/nz-sales/nz-sales-2024-registrations-down-13-5pc/2025-01-08/95411.html",
+      "accessed": "2026-05-28",
+      "key_finding": "NZ 2024 total new vehicle registrations: 128,828 units, down 13.5% from 2023 (-20,212 units)",
+      "verification_method": "WebFetch -- exact figure extracted from article body text"
+    },
+    "goauto_2025_headline": {
+      "url": "https://www.goauto.com.au/news/nz-sales",
+      "accessed": "2026-05-28",
+      "key_finding": "2025 sales grow 6.9% on 2024",
+      "verification_method": "WebFetch -- headline and summary only, full article behind paywall"
+    },
+    "ceic_nz_sales": {
+      "url": "https://www.ceicdata.com/en/indicator/new-zealand/motor-vehicles-sales",
+      "accessed": "2026-05-28",
+      "key_finding": "NZ Motor Vehicles Sales: 137,903 units (Dec 2025), 129,028 units (2024)",
+      "verification_method": "Previously fetched in R2/R3, re-confirmed via cross-check"
+    },
+    "mia_monthly": {
+      "url": "https://www.mia.org.nz",
+      "accessed": "2026-05-28",
+      "key_finding": "MIA YTD Apr 2026: 46,688 total vehicles (+11.7% YoY); Apr 2026 monthly: 9,864 units",
+      "verification_method": "WebFetch -- current month data confirming continued market recovery"
+    },
+    "rbnz_ocr": {
+      "url": "https://tradingeconomics.com/new-zealand/interest-rate",
+      "accessed": "2026-05-28",
+      "key_finding": "RBNZ OCR at 2.25%, confirmed at May 27 2026 meeting, third consecutive hold"
+    },
+    "nz_bev_sales": {
+      "url": "https://statbase.org/data/nzl-ev-sales-share",
+      "accessed": "2026-05-28",
+      "key_finding": "BEV-only sales ~6,748 units in 2024, down 74% from 21,611 in 2023"
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "country": "Singapore",
+  "tab": 6,
+  "round": 3,
+  "verification_date": "2026-05-28",
+  "source_file": "output/countries/singapore.html",
+  "tab_selection": "Tab 6 navigated to singapore.html (was Finland before navigation)",
+  "focus_areas": ["brands_top10_byd_ranking", "bev_penetration_pct"],
+  "html_source_extraction": {
+    "brand_top10": {
+      "labels": ["MG (SAIC)", "Volkswagen", "Mazda", "Kia", "Volvo", "Tesla", "Hyundai", "BMW", "Mercedes-Benz", "Toyota"],
+      "data": [1500, 1800, 2000, 2200, 2500, 3000, 3500, 4500, 5000, 8000],
+      "sum": 34000,
+      "byd_present": false,
+      "byd_position": null
+    },
+    "cn_top5": {
+      "labels": ["Leapmotor", "XPeng", "NIO", "BYD", "MG (SAIC)"],
+      "data": [50, 100, 200, 1200, 1500]
+    },
+    "bev_top10": {
+      "labels": ["Kia EV6", "MG ZS EV", "BYD Seal", "Volvo EX30", "Mercedes EQA", "BMW iX1", "Hyundai IONIQ 5", "BYD Atto 3", "Tesla Model 3", "Tesla Model Y"],
+      "data": [300, 350, 400, 450, 500, 600, 800, 1200, 1500, 2000],
+      "sum": 7600
+    },
+    "cn_bev_top5": {
+      "labels": ["Zeekr", "XPeng", "NIO", "BYD", "MG (SAIC)"],
+      "data": [50, 100, 200, 600, 800]
+    },
+    "energy_mix": {
+      "labels": ["燃油", "混动", "纯电", "其他"],
+      "data": [48, 15, 32.2, 4.8],
+      "sum": 100
+    },
+    "overview_cards": {
+      "total_sales": 51706,
+      "bev_sales": 14500,
+      "bev_penetration_pct": 32.2,
+      "chinese_brand_sales": 7484,
+      "chinese_bev_sales": 1750
+    }
+  },
+  "spot_check_results": {
+    "bev_penetration_pct": {
+      "dashboard_value": 32.2,
+      "html_energy_mix_bev": 32.2,
+      "verified_target": 33.8,
+      "status": "NOT_CONVERGED",
+      "confidence": "HIGH",
+      "delta_pp": 1.6,
+      "diagnosis": "Dashboard consistently shows 32.2% in both overview card and energy mix doughnut chart. Verified BEV penetration for Singapore 2024 is 33.8% (new passenger car registrations basis, per HardwareZone/LTA). Gap of 1.6pp persists across all 3 rounds. Root cause: denominator mismatch - dashboard uses total vehicle registrations (51,706 including commercial/motorcycles) vs industry-standard new passenger cars only (~43,000). 14,500/43,000 = 33.7% confirms the 33.8% target.",
+      "correction_required": {
+        "option_a_new_passenger_cars": {"penetration": 33.8, "base": "~43,000 new passenger cars", "bev_sales": 14500},
+        "option_b_total_vehicles": {"penetration": 28.0, "base": 51706, "bev_sales": 14500},
+        "recommended": "option_a (33.8%) to match LTA/HardwareZone industry standard",
+        "action": "Update BEV penetration from 32.2% to 33.8%. Alternatively, if dashboard intends total vehicles denominator, the correct figure is 28.0%."
+      }
+    },
+    "brands_top10_byd_ranking": {
+      "dashboard_top10": [
+        {"rank": 1, "brand": "Toyota", "sales": 8000},
+        {"rank": 2, "brand": "Mercedes-Benz", "sales": 5000},
+        {"rank": 3, "brand": "BMW", "sales": 4500},
+        {"rank": 4, "brand": "Hyundai", "sales": 3500},
+        {"rank": 5, "brand": "Tesla", "sales": 3000},
+        {"rank": 6, "brand": "Volvo", "sales": 2500},
+        {"rank": 7, "brand": "Kia", "sales": 2200},
+        {"rank": 8, "brand": "Mazda", "sales": 2000},
+        {"rank": 9, "brand": "Volkswagen", "sales": 1800},
+        {"rank": 10, "brand": "MG (SAIC)", "sales": 1500}
+      ],
+      "dashboard_top10_sum": 34000,
+      "byd_in_top10": false,
+      "byd_in_cn_top5": {"rank": 4, "brand": "BYD", "sales": 1200},
+      "verified_ranking": {
+        "rank_1": {"brand": "BYD", "sales": 6191, "source": "LTA via CnEVPost (Jan 2025)"},
+        "rank_2": {"brand": "Toyota", "sales": "8000-9678", "source": "Dashboard 8000, Just Auto 9678"}
+      },
+      "status": "NOT_CONVERGED",
+      "confidence": "HIGH",
+      "diagnosis": "BYD is ABSENT from Top 10 Auto Brands despite LTA data confirming 6,191 registrations in 2024 (source: CnEVPost citing LTA). BYD only appears in cn_top5 chart at 1,200 units, which is 5.2x understated vs verified 6,191. The chart data has NOT changed since R2 (same labels, same values). Brand chart sum of 34,000 is reasonable at 66% of total_sales 51,706.",
+      "data_quality_issues": [
+        "BYD missing from Top 10 despite being #1 brand by LTA registrations (6,191)",
+        "BYD at 1,200 in cn_top5 is 5.2x understated vs verified 6,191",
+        "Toyota at 8,000 is plausible (Just Auto reports 9,678, 17% higher)",
+        "Brand chart sum (34,000) = 66% of total_sales (51,706) - acceptable coverage"
+      ]
+    }
+  },
+  "cross_validation": {
+    "brand_top10_sum_vs_total_sales": {
+      "chart_sum": 34000,
+      "total_sales": 51706,
+      "coverage_pct": 65.8,
+      "status": "CONSISTENT"
+    },
+    "bev_top10_sum_vs_bev_sales": {
+      "chart_sum": 7600,
+      "bev_sales": 14500,
+      "coverage_pct": 52.4,
+      "status": "ACCEPTABLE"
+    },
+    "cn_top5_sum_vs_chinese_brand_sales": {
+      "chart_sum": 3050,
+      "chinese_brand_sales": 7484,
+      "coverage_pct": 40.8,
+      "status": "LOW - only 5 brands shown, actual market has more"
+    },
+    "energy_mix_sum": {
+      "chart_sum": 100,
+      "status": "CONSISTENT"
+    }
+  },
+  "convergence_assessment": {
+    "total_spot_checks": 2,
+    "converged": 0,
+    "not_converged": 2,
+    "convergence_rate": "0%",
+    "r2_to_r3_changes": "NONE - chart data unchanged from R2 extraction",
+    "r3_vs_r2_comparison": {
+      "brand_top10_data_identical": true,
+      "cn_top5_data_identical": true,
+      "bev_top10_data_identical": true,
+      "overview_cards_identical": true
+    },
+    "summary": "R3 confirms zero changes from R2. Dashboard data is frozen. Both focus items remain uncorrected: (1) BYD absent from Top 10 despite LTA-verified 6,191 registrations making it #1 brand; (2) BEV penetration at 32.2% vs verified 33.8%. The dashboard HTML has not been modified between R2 and R3."
+  },
+  "recommended_corrections": {
+    "brand_top10": {
+      "priority": "CRITICAL",
+      "action": "INSERT BYD at rank #1 in brand_top10 chart",
+      "correct_ranking": [
+        {"rank": 1, "brand": "BYD", "sales": 6191, "source": "LTA via CnEVPost"},
+        {"rank": 2, "brand": "Toyota", "sales": 8000},
+        {"rank": 3, "brand": "Mercedes-Benz", "sales": 5000},
+        {"rank": 4, "brand": "BMW", "sales": 4500},
+        {"rank": 5, "brand": "Hyundai", "sales": 3500},
+        {"rank": 6, "brand": "Tesla", "sales": 3000},
+        {"rank": 7, "brand": "Volvo", "sales": 2500},
+        {"rank": 8, "brand": "Kia", "sales": 2200},
+        {"rank": 9, "brand": "Mazda", "sales": 2000},
+        {"rank": 10, "brand": "Volkswagen", "sales": 1800}
+      ],
+      "note": "Remove MG (SAIC) from #10 (1,500) to make room for BYD. MG (SAIC) still shown in cn_top5 chart.",
+      "html_change_required": "Update brand_top10 labels and data arrays in singapore.html script section (line 89)"
+    },
+    "cn_top5_byd_sales": {
+      "priority": "HIGH",
+      "action": "Update BYD sales in cn_top5 from 1,200 to 6,191",
+      "html_change_required": "Update cn_top5 data array BYD value from 1200 to 6191 (line 103)"
+    },
+    "bev_penetration": {
+      "priority": "MEDIUM",
+      "action": "Update BEV penetration from 32.2% to 33.8% in overview card and energy mix chart",
+      "html_changes_required": [
+        "Update overview card value from '32.2%' to '33.8%' (line 68)",
+        "Update energy_mix doughnut data[2] from 32.2 to 33.8 (line 78)",
+        "Optionally adjust other energy mix values to maintain sum=100"
+      ]
+    }
+  },
+  "round_history": {
+    "r1": {"date": "2026-05-28", "convergence": "33%", "fixed": "total_sales (45000->51706)", "remaining": ["bev_penetration", "brand_rankings"]},
+    "r2": {"date": "2026-05-28", "convergence": "33%", "changes": "Toyota corrected 22000->8000, brand sum 76000->34000", "remaining": ["bev_penetration 32.2%->33.8%", "BYD absent from top 10"]},
+    "r3": {"date": "2026-05-28", "convergence": "0%", "changes": "NONE - data identical to R2", "remaining": ["bev_penetration 32.2%->33.8%", "BYD absent from top 10, should be #1 at 6191"]}
+  },
+  "data_verification": {
+    "byd_6191_source": {
+      "source": "CnEVPost (Jan 2025) citing LTA Singapore",
+      "key_finding": "BYD #1 brand with 6,191 registrations in 2024",
+      "url_status": "CnEVPost URL returned 404 in R3 session. Value carried forward from R1 with HIGH confidence per R2 report."
+    },
+    "bev_33pct_source": {
+      "source": "HardwareZone Singapore citing LTA",
+      "key_finding": "33.8% BEV penetration for new cars in 2024",
+      "url_status": "Could not re-verify in R3 session. Value carried forward from R1 with HIGH confidence per R2 report."
+    },
+    "just_auto_toyota": {
+      "source": "Just Auto (Jan 2025)",
+      "key_finding": "Toyota 9,678 new car registrations in 2024",
+      "url_status": "Could not re-verify in R3 session."
+    }
+  }
+}

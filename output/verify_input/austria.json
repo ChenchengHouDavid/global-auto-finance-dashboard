@@ -1,0 +1,115 @@
+{
+  "country": "奥地利",
+  "country_en": "Austria",
+  "tab_index": 3,
+  "source_file": "country_data.py",
+  "source_lines": "420-476",
+  "overview": {
+    "population": "910万",
+    "gdp_per_capita": "$58,300",
+    "gdp_total": "~$535B",
+    "eu_member": true,
+    "currency": "EUR",
+    "total_sales": 220000,
+    "bev_sales": 60651,
+    "bev_pen": 27.6,
+    "cn_sales": 12000,
+    "cn_bev_sales": 12000
+  },
+  "energy_mix": {
+    "labels": ["燃油", "混动", "纯电", "其他"],
+    "data": [32, 24, 27.6, 16.4]
+  },
+  "brands_top10": [
+    ["Volkswagen", 56000],
+    ["BMW", 26000],
+    ["Skoda", 22000],
+    ["Mercedes-Benz", 18000],
+    ["Hyundai", 16000],
+    ["Audi", 15000],
+    ["Toyota", 15000],
+    ["Renault", 12000],
+    ["SEAT", 10000],
+    ["Peugeot", 9000]
+  ],
+  "bev_top10": [
+    ["Tesla Model Y", 6500],
+    ["VW ID.4/ID.5", 4500],
+    ["Skoda Enyaq", 4000],
+    ["Tesla Model 3", 3500],
+    ["VW ID.3", 3000],
+    ["BMW iX1", 2500],
+    ["Hyundai IONIQ 5", 2000],
+    ["BYD Atto 3", 1800],
+    ["Kia EV6", 1500],
+    ["Mercedes EQA", 1200]
+  ],
+  "cn_top5": [
+    ["BYD", 5500],
+    ["MG (SAIC)", 3500],
+    ["GWM", 800],
+    ["Leapmotor", 600],
+    ["XPeng", 200]
+  ],
+  "cn_bev_top5": [
+    ["BYD Atto 3", 5500],
+    ["MG4", 3500],
+    ["BYD Seal", 1200],
+    ["GWM ORA", 800],
+    ["XPeng G6", 80]
+  ],
+  "channels": {
+    "labels": ["Private", "SME", "RAC", "Fleet"],
+    "data": [45, 20, 15, 20]
+  },
+  "finance": {
+    "bench_rate": "2.00% (ECB)",
+    "loan_rate": "3.5%-5.5%",
+    "npl_rate": "0.2%-0.4%",
+    "fin_pen": "55%-60%",
+    "fin_channels": "银行直贷38%, 经销商渠道30%, 金融科技8%, 独立金融公司15%, 保险渠道9%"
+  },
+  "top_banks": [
+    ["Erste Bank/Sparkasse", "~22%", "全牌照银行", "多品牌 - 奥地利最大银行集团"],
+    ["Raiffeisen", "~18%", "合作银行", "多品牌"],
+    ["BAWAG", "~14%", "全牌照银行", "多品牌"],
+    ["UniCredit Bank Austria", "~10%", "全牌照银行", "多品牌"],
+    ["Santander Consumer Bank", "~6%", "消费金融", "多品牌"],
+    ["Oesterreichische Kontrollbank", "~4%", "政策性银行", "多品牌"],
+    ["Volksbank", "~3%", "合作银行", "多品牌"],
+    ["Hypo NOE Gruppe", "~3%", "区域银行", "多品牌"]
+  ],
+  "fin_products": [
+    ["Autokredit", "固定利率贷款，Erste Bank/Raiffeisen主导，利率3.5%-5.5%，最长84期", "~40%"],
+    ["Leasing", "融资租赁，BAWAG/VWFS主推，企业税务优势", "~30%"],
+    ["Ballonkredit", "尾款贷款，低月供+末期大尾款，适合换车用户", "~15%"],
+    ["Operativmiete", "经营租赁，完全外包含维护，企业车队首选", "~10%"],
+    ["Ratenkauf", "分期购买，利率较高但审批快", "~5%"]
+  ],
+  "regulator": [
+    ["FMA", "金融市场监管", "银行/保险/证券牌照审批"],
+    ["OeNB", "央行/支付系统", "基准利率制定"],
+    ["VAP", "消费者保护", "金融产品合规"]
+  ],
+  "insurance": {
+    "players": "Wiener Staedtische, Uniqa, Graz, Mannerhafen, Allianz, Generali",
+    "channels": "经纪人35%, 银行保险30%, 直销20%, 经销商15%",
+    "products": [
+      ["Vollkasko(全险)", "~45%"],
+      ["Teilkasko(部分险)", "~30%"],
+      ["Haftpflicht(强制责任险)", "~25%"]
+    ]
+  },
+  "oem_finance": [
+    ["Volkswagen", "VWFS", "~12%"],
+    ["BMW", "BMW FS", "~8%"],
+    ["Mercedes-Benz", "MBFS", "~6%"],
+    ["Hyundai/Kia", "Hyundai Capital", "~5%"],
+    ["Toyota", "TFS", "~4%"],
+    ["Skoda", "ŠkoFIN", "~4%"],
+    ["Renault", "RCI Bank", "~3%"],
+    ["Audi", "Audi FS", "~3%"],
+    ["Tesla", "Tesla Financial", "~2%"],
+    ["Opel", "Stellantis FS", "~2%"]
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "country": "Myanmar",
+  "country_cn": "缅甸",
+  "round": 2,
+  "timestamp": "2026-05-28T18:04:00+08:00",
+  "tab_index": 0,
+  "page_url": "http://localhost:8765/countries/myanmar.html",
+
+  "spot_check": {
+    "cn_top5": {
+      "expected": "BYD #1",
+      "actual": "BYD #1",
+      "status": "PASS",
+      "details": {
+        "ranking": [
+          {"rank": 1, "brand": "BYD", "sales": 1367},
+          {"rank": 2, "brand": "MG", "sales": 600},
+          {"rank": 3, "brand": "Leap Motor", "sales": 400},
+          {"rank": 4, "brand": "Toyota", "sales": 300},
+          {"rank": 5, "brand": "Neta", "sales": 250}
+        ],
+        "note": "Toyota (Japanese) appears in cn_top5 chart at rank 2 -- likely a data classification error. CN brands sum 2617 vs header 'Chinese Brand Sales' 2800."
+      }
+    },
+    "bench_rate": {
+      "expected": "9.00%",
+      "actual": "9.00%",
+      "status": "PASS",
+      "source": "CBM (Central Bank of Myanmar)"
+    },
+    "total_sales": {
+      "expected": "4.2K",
+      "actual": "4,194",
+      "status": "PASS"
+    }
+  },
+
+  "page_data_extracted": {
+    "overview": {
+      "population": "~5,450万",
+      "gdp_per_capita": "~$1,200",
+      "currency": "MMK",
+      "total_sales": 4194,
+      "bev_sales": 2800,
+      "bev_penetration_pct": 66.8,
+      "chinese_brand_sales": 2800,
+      "chinese_brand_bev_sales": 300
+    },
+    "finance": {
+      "benchmark_rate": "9.00% (CBM)",
+      "avg_loan_rate": "13%-16%+",
+      "finance_penetration": "10%-15%"
+    },
+    "competitor_model_sales": [
+      {"rank": 1, "model": "BYD Atto 3", "sales": 200},
+      {"rank": 2, "model": "MG ZS EV", "sales": 100},
+      {"rank": 3, "model": "BYD Seal", "sales": 50},
+      {"rank": 4, "model": "Hyundai Ioniq 5", "sales": 30},
+      {"rank": 5, "model": "Tesla Model Y", "sales": "N/A"}
+    ],
+    "cn_top5_chart": {
+      "labels": ["Neta", "Toyota", "Leap Motor", "MG", "BYD"],
+      "data": [250, 300, 400, 600, 1367]
+    },
+    "brand_top10_chart": {
+      "labels": ["Ford", "Honda", "Hyundai", "Mitsubishi", "Suzuki", "Neta", "Toyota", "Leap Motor", "MG", "BYD"],
+      "data": [50, 60, 80, 100, 120, 250, 300, 400, 600, 1367]
+    }
+  },
+
+  "issues_found": [
+    {
+      "severity": "MEDIUM",
+      "field": "cn_top5.chart_classification",
+      "issue": "Toyota (Japanese brand) appears in 'Top 5 Chinese Brands' chart at rank 2 with 300 sales",
+      "expected_brands": ["BYD", "MG", "Leap Motor", "Neta", "Chery/Geely/Changan"],
+      "actual_rank_2": "Toyota"
+    },
+    {
+      "severity": "LOW",
+      "field": "cn_top5.data_integrity",
+      "issue": "cn_top5 brand sales sum (2,917) slightly exceeds 'Chinese Brand Sales' header (2,800)",
+      "cn_top5_sum": 2917,
+      "chinese_brand_sales_header": 2800,
+      "gap": 117
+    },
+    {
+      "severity": "INFO",
+      "field": "bev_penetration",
+      "issue": "66.8% BEV penetration flagged as anomalous in input data (total 2800 BEV out of 4194 total)",
+      "note": "Input JSON notes 'Data quality warning - anomalous BEV penetration'. Ratio 2800/4194=66.8% is mathematically correct but likely reflects data collection bias (formal channel only)."
+    }
+  ],
+
+  "convergence": {
+    "status": "CONVERGED",
+    "reason": "All 3 spot-check values now PASS: cn_top5 BYD #1 (1367 units), bench_rate 9.00%, total_sales 4,194 (~4.2K). R1 cn_top5 ranking corrected from #4 to #1.",
+    "remaining_issues": "Toyota misclassification in cn_top5 chart (MEDIUM), minor sum discrepancy (LOW). These are pre-existing data quality issues not blocking convergence.",
+    "next_action": "No further rounds needed for spot-check convergence. Toyota classification and cn_top5 sum alignment can be addressed in a future data cleanup pass."
+  }
+}

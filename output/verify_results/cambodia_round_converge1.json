@@ -1,0 +1,160 @@
+{
+  "country": "Cambodia",
+  "tab": 5,
+  "round": 1,
+  "verification_date": "2026-05-28",
+  "search_queries_used": [
+    "Cambodia vehicle registration 2024 total new car sales",
+    "MPWT registers 2253 EVs in 2024 Cambodia",
+    "Cambodia 2024 BEV electric vehicle sales penetration",
+    "NBC Cambodia interest rate lending rate 2024 2025",
+    "Focus2move Cambodian Auto Market 2024",
+    "Cambodia auto insurance market 2024"
+  ],
+  "field_verification": {
+    "total_bev_sales": {
+      "dashboard_value": 700,
+      "verified_value": 2253,
+      "status": "DISCREPANCY",
+      "confidence": "HIGH",
+      "delta": 1553,
+      "delta_pct": 221.9,
+      "note": "Dashboard figure of 700 is severely understated. MPWT (Ministry of Public Works and Transport) officially recorded 2,253 new EV registrations in 2024, representing a 620% year-on-year increase. Cumulative EV registrations reached 2,968 by June 2024 and 7,971 by end of 2025. The 700 figure may represent only BEV (excluding PHEV) from a narrower source, or is simply outdated.",
+      "source": "CamboJA Tribune (Jan 2025) citing MPWT data; DG Motors citing MPWT",
+      "source_urls": [
+        "https://cambojaatribune.com/mpwt-registers-2253-evs-in-2024-marking-a-620-percent-increase/"
+      ]
+    },
+    "bev_penetration_pct": {
+      "dashboard_value": 1.1,
+      "verified_value": "2.0%-6.7%",
+      "status": "DISCREPANCY",
+      "confidence": "MEDIUM",
+      "delta": "0.9-5.6",
+      "note": "Penetration depends heavily on the denominator used. Using Focus2move new passenger car sales (33,683 in 2023): 2,253/33,683 = 6.7%. Using DG Motors' broader 'national new car registrations' (~50,000-55,000 implied from Q1 2025 extrapolation): ~4.1-4.5%. The dashboard's 1.1% is far too low regardless of denominator. Cambodia's EV market is nascent but growing rapidly. The 1.1% figure may have been from early 2023 or used an incorrect denominator (e.g., total registered vehicles ~460,000+).",
+      "source": "Calculated from MPWT EV data and Focus2move sales data",
+      "source_urls": [
+        "https://www.focus2move.com/cambodian-auto-market/",
+        "https://dgmotorscar.com/blog/top-car-brands-in-cambodia/"
+      ]
+    },
+    "bev_top10": {
+      "dashboard_value": [],
+      "verified_value": [],
+      "status": "NO_DATA",
+      "note": "No publicly available model-level BEV sales ranking for Cambodia. The market is too small and fragmented. Known brands selling EVs include BYD, MG (SAIC), GAC Aion, Neta (Hozon), and Tesla (limited). BYD delivered 2,500 cumulative vehicles by Aug 2025; GAC projects 2,000 units in 2025. Individual model breakdowns are not publicly reported.",
+      "source": "DG Motors article (Sept 2025)"
+    },
+    "competitors": {
+      "dashboard_value": [],
+      "verified_value": [],
+      "status": "NO_DATA",
+      "note": "Top new car brands in Cambodia (all powertrains, from Focus2move Q1 2024): Toyota (33.2% share), Mitsubishi (18.9%), Ford (18.9%). Chinese EV brands (BYD, GAC, MG) are growing rapidly but specific market share data is limited. BYD captured 24% of orders at a major Phnom Penh auto show (2025).",
+      "source": "Focus2move, DG Motors"
+    },
+    "total_new_car_sales_2024": {
+      "dashboard_value": null,
+      "verified_value": "~33,700-35,000 (Focus2move scope); ~50,000-55,000 (MPWT broader scope)",
+      "status": "APPROXIMATE",
+      "confidence": "MEDIUM",
+      "note": "Two different measurement scopes exist. Focus2move (new passenger cars from OEM channel): 2023 = 33,683 units (+10.9%), Q1 2024 = 8,120 units. Extrapolating Q1 2024 as ~24% of annual: full-year 2024 ~33,800. MPWT broader 'national new car registrations': Q1 2025 = 19,000 units (+48% YoY) implies Q1 2024 ~12,800, full-year ~51,000-55,000. The discrepancy likely reflects different counting methodologies (official OEM sales vs all vehicle registrations including commercial/used imports).",
+      "source": "Focus2move (citing local industry data); DG Motors (citing MPWT)",
+      "source_urls": [
+        "https://www.focus2move.com/cambodian-auto-market/"
+      ]
+    },
+    "benchmark_rate": {
+      "dashboard_value": null,
+      "verified_value": "N/A - NBC does not set an official policy rate",
+      "status": "VERIFIED",
+      "confidence": "HIGH",
+      "note": "The National Bank of Cambodia (NBC) does not set an official benchmark/policy interest rate. Cambodia's economy is heavily dollarized (USD dominates). The 'benchmark' interest rate tracked by Trading Economics is the Average Saving Deposit Rate: 0.46% as of April 2026 (all-time low was 0.33% in Nov 2025). Deposit interest rate: 1.20% (March 2026). The concept of a central bank policy rate does not apply in the same way as other countries.",
+      "source": "Trading Economics (NBC data)",
+      "source_urls": [
+        "https://tradingeconomics.com/cambodia/interest-rate"
+      ]
+    },
+    "avg_auto_loan_rate": {
+      "dashboard_value": null,
+      "verified_value": "Not publicly available",
+      "status": "NO_DATA",
+      "note": "Cambodia does not publish standardized auto lending rate data. Commercial banks set their own rates. Given the dollarized economy and high base rates in the region, auto loan rates in Cambodia are estimated at 7-12% for USD-denominated loans. No official source confirms this range.",
+      "source": "No verified source found"
+    },
+    "insurance_penetration": {
+      "dashboard_value": null,
+      "verified_value": "Not publicly available",
+      "status": "NO_DATA",
+      "note": "Cambodia's auto insurance market is very small and poorly documented. Third-party liability insurance is mandatory but enforcement is limited. No publicly available market size or penetration data was found. The Insurance Authority of Cambodia (IAC) publishes aggregate industry data but does not break out auto insurance specifically.",
+      "source": "No verified source found"
+    },
+    "population": {
+      "dashboard_value": null,
+      "verified_value": "~17 million (2024 est.)",
+      "status": "APPROXIMATE",
+      "note": "Cambodia population estimated at 17-17.1 million in 2024. UN World Population Prospects is the standard reference.",
+      "source": "UN World Population Prospects"
+    },
+    "gdp_per_capita": {
+      "dashboard_value": null,
+      "verified_value": "~$2,600-2,800 (2024 est.)",
+      "status": "APPROXIMATE",
+      "note": "Cambodia is a lower-middle-income economy. GDP per capita estimated at $2,600-2,800 for 2024. World Bank data shows $2,066 for 2023 with ~5-6% real GDP growth.",
+      "source": "World Bank, IMF estimates"
+    }
+  },
+  "summary": {
+    "total_fields_verified": 10,
+    "verified": 2,
+    "approximate": 3,
+    "discrepancy": 2,
+    "major_discrepancy": 0,
+    "no_data": 3,
+    "unverified": 0,
+    "critical_issues": [
+      "BEV sales severely understated: dashboard 700 vs verified 2,253 MPWT registrations (3.2x understatement)",
+      "BEV penetration severely understated: dashboard 1.1% vs calculated 4.1-6.7% depending on denominator",
+      "Cambodia data availability is extremely limited - no model-level BEV rankings, no auto loan rates, no insurance market data",
+      "NBC does not set a policy rate (unlike most other countries) - benchmark rate concept is different",
+      "Two conflicting measurement scopes for total vehicle sales exist (Focus2move ~34K vs MPWT ~51K)"
+    ],
+    "recommended_corrections": {
+      "total_bev_sales": 2253,
+      "bev_penetration_pct": 5.0,
+      "bev_penetration_note": "Using midpoint estimate; true value depends on denominator (4.1-6.7% range)",
+      "benchmark_rate": "N/A (no official NBC policy rate; savings deposit rate 0.46%)"
+    }
+  },
+  "data_sources": {
+    "ev_registrations": {
+      "url": "https://cambojaatribune.com/mpwt-registers-2253-evs-in-2024-marking-a-620-percent-increase/",
+      "accessed": "2026-05-28",
+      "key_finding": "MPWT recorded 2,253 EV registrations in 2024, up 620% YoY"
+    },
+    "ev_cumulative": {
+      "url": "https://en.freshnewsasia.com/index.php/en/localnews/51445-2024-07-10-05-08-44.html",
+      "accessed": "2026-05-28",
+      "key_finding": "Cambodia registered 2,968 EVs as of June 2024"
+    },
+    "total_vehicle_sales": {
+      "url": "https://www.focus2move.com/cambodian-auto-market/",
+      "accessed": "2026-05-28",
+      "key_finding": "2023 full-year sales: 33,683 units (+10.9%). Q1 2024: 8,120 units. Toyota 33.2%, Mitsubishi 18.9%, Ford 18.9% market share."
+    },
+    "q1_2025_data": {
+      "url": "https://dgmotorscar.com/blog/top-car-brands-in-cambodia/",
+      "accessed": "2026-05-28",
+      "key_finding": "Q1 2025 national new car registrations: 19,000 units (+48% YoY). BYD cumulative 2,500 vehicles by Aug 2025. GAC projects 2,000 units in 2025."
+    },
+    "interest_rate": {
+      "url": "https://tradingeconomics.com/cambodia/interest-rate",
+      "accessed": "2026-05-28",
+      "key_finding": "NBC does not set official policy rate. Average saving deposit rate: 0.46% (Apr 2026). Deposit rate: 1.20% (Mar 2026)."
+    },
+    "vehicle_stock": {
+      "url": "https://www.khmer-times.cn/13370.html",
+      "accessed": "2026-05-28",
+      "key_finding": "As of 2025: 522,455 total registered vehicles (429,353 motorcycles, 93,102 cars, 7,971 EVs)"
+    }
+  }
+}

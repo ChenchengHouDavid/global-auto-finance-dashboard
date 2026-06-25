@@ -1,0 +1,201 @@
+{
+  "country": "Ireland",
+  "country_cn": "爱尔兰",
+  "round": 2,
+  "verification_date": "2026-05-28",
+  "data_vintage": "Sales: 2024 (labeled as 2025 Full Year on dashboard) | Finance: 2025-2026",
+  "r1_corrections_applied": {
+    "benchmark_rate": {
+      "r1_value": "2.50% (ECB deposit facility rate)",
+      "r2_value": "2.00% (ECB deposit facility rate)",
+      "status": "CORRECTED",
+      "verification": "CONFIRMED - Dashboard now shows 2.00% (ECB deposit facility rate)"
+    },
+    "gdp_per_capita": {
+      "r1_value": "$103,500",
+      "r2_value": "$107,000",
+      "status": "CORRECTED",
+      "verification": "CONFIRMED - Dashboard now shows $107,000"
+    }
+  },
+  "spot_check": {
+    "bench_rate": {
+      "target": "2.00%",
+      "dashboard_value": "2.00% (ECB deposit facility rate)",
+      "status": "CONVERGED",
+      "match": true
+    },
+    "gdp_per_capita": {
+      "target": "$107K",
+      "dashboard_value": "$107,000",
+      "status": "CONVERGED",
+      "match": true
+    },
+    "total_sales": {
+      "target": 121195,
+      "dashboard_value": 121195,
+      "status": "CONVERGED",
+      "match": true,
+      "note": "Data is 2024 figure (SIMI verified). Dashboard label says '2025 Full Year' but value is 2024 actual."
+    }
+  },
+  "fields": {
+    "population": {
+      "dashboard_value": "538万",
+      "status": "UNCHANGED",
+      "notes": "Verified in R1 - 5,380,300 (CSO Ireland 2024 estimate)"
+    },
+    "gdp_per_capita": {
+      "dashboard_value": "$107,000",
+      "status": "CORRECTED_FROM_R1",
+      "previous_value": "$103,500",
+      "notes": "Updated from $103,500 to $107,000 per R1 recommendation. Aligns with World Bank 2022-24 figure of $107,316."
+    },
+    "eu_status": {
+      "dashboard_value": "EU Member",
+      "status": "UNCHANGED",
+      "notes": "Verified in R1"
+    },
+    "currency": {
+      "dashboard_value": "EUR",
+      "status": "UNCHANGED",
+      "notes": "Verified in R1"
+    },
+    "total_sales": {
+      "dashboard_value": 121195,
+      "status": "UNCHANGED",
+      "notes": "2024 figure from SIMI verified. Dashboard label '2025 Full Year' is misleading but value is correct for 2024."
+    },
+    "bev_sales": {
+      "dashboard_value": 17459,
+      "status": "UNCHANGED",
+      "notes": "Unverified in R1 - calculated as 14.41% of 121,195"
+    },
+    "bev_penetration": {
+      "dashboard_value": "14.41%",
+      "status": "UNCHANGED",
+      "notes": "Math verified: 17,459 / 121,195 = 14.41%"
+    },
+    "chinese_brand_sales": {
+      "dashboard_value": 1000,
+      "status": "UNCHANGED",
+      "notes": "R1 found this is LOW - actual 2024 was ~2,600, 2025 was ~4,300"
+    },
+    "chinese_brand_bev_sales": {
+      "dashboard_value": 500,
+      "status": "UNCHANGED",
+      "notes": "Unverified"
+    },
+    "energy_mix": {
+      "dashboard_value": {
+        "petrol": 52.2,
+        "diesel": 6.3,
+        "hev": 13.4,
+        "phev": 8.6,
+        "bev": 19.6
+      },
+      "status": "UNCHANGED",
+      "notes": "Unverified in R1"
+    },
+    "channel_mix": {
+      "dashboard_value": {
+        "private": 50,
+        "sme": 18,
+        "rac": 12,
+        "fleet": 20
+      },
+      "status": "UNCHANGED",
+      "notes": "Unverified in R1"
+    },
+    "benchmark_rate": {
+      "dashboard_value": "2.00% (ECB deposit facility rate)",
+      "status": "CORRECTED_FROM_R1",
+      "previous_value": "2.50% (ECB deposit facility rate)",
+      "notes": "Updated from 2.50% to 2.00% per R1 recommendation. ECB cut rate to 2.00% on 11 June 2025."
+    },
+    "avg_loan_rate": {
+      "dashboard_value": "4.0%-6.5%",
+      "status": "UNCHANGED",
+      "notes": "Plausible per R1 - slightly low but acceptable range"
+    },
+    "npl_rate": {
+      "dashboard_value": "0.3%-0.5%",
+      "status": "UNCHANGED",
+      "notes": "Plausible per R1"
+    },
+    "finance_penetration": {
+      "dashboard_value": "60%-65%",
+      "status": "UNCHANGED",
+      "notes": "Plausible per R1"
+    },
+    "top_banks": {
+      "dashboard_value": {
+        "AIB": "~28%",
+        "Bank of Ireland": "~22%",
+        "PTSB": "~10%",
+        "Ulster Bank": "~8%",
+        "Finance Ireland": "~5%"
+      },
+      "status": "UNCHANGED",
+      "notes": "Partially verified in R1. Note: Ulster Bank exiting Irish market."
+    },
+    "finance_channels": {
+      "dashboard_value": "银行直销50%, 经销商渠道25%, 金融科技8%, 独立金融公司12%",
+      "status": "UNCHANGED",
+      "notes": "Plausible"
+    },
+    "products": {
+      "dashboard_value": {
+        "hire_purchase": "45%",
+        "pcp": "25%",
+        "leasing": "15%",
+        "personal_loan": "10%",
+        "business_lease": "5%"
+      },
+      "status": "UNCHANGED",
+      "notes": "Plausible - HP and PCP are dominant in Ireland"
+    },
+    "insurance_top": {
+      "dashboard_value": "Allianz, AXA, FBD, Zurich, AIG, Liberty",
+      "status": "UNCHANGED",
+      "notes": "Partially verified in R1"
+    },
+    "insurance_products": {
+      "dashboard_value": {
+        "comprehensive": "60%",
+        "tpft": "25%",
+        "tpo": "15%"
+      },
+      "status": "UNCHANGED",
+      "notes": "Plausible"
+    },
+    "regulator": {
+      "dashboard_value": "Central Bank of Ireland",
+      "status": "UNCHANGED",
+      "notes": "Verified in R1"
+    }
+  },
+  "summary": {
+    "r1_corrections_status": {
+      "benchmark_rate": "APPLIED - 2.50% -> 2.00%",
+      "gdp_per_capita": "APPLIED - $103,500 -> $107,000",
+      "total_sales": "UNCHANGED - 121,195 (2024 data, label issue persists)"
+    },
+    "spot_check_results": {
+      "bench_rate": "CONVERGED at 2.00%",
+      "gdp_per_capita": "CONVERGED at $107,000",
+      "total_sales": "CONVERGED at 121,195"
+    },
+    "convergence_status": "CONVERGED",
+    "remaining_issues": [
+      "Dashboard label 'Sales: 2025 Full Year' should be 'Sales: 2024 Full Year' or data updated to 2025 actual (124,954)",
+      "Chinese Brand Sales (1,000) is significantly below actual - recommend updating to ~2,600 (2024) or ~4,300 (2025)"
+    ],
+    "fields_needing_future_attention": [
+      "total_sales - year label mismatch",
+      "chinese_brand_sales - value significantly understated",
+      "energy_mix - diesel at 6.3% seems very low",
+      "bev_sales - unverified from primary source"
+    ]
+  }
+}

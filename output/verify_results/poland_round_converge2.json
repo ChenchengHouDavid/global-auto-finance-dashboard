@@ -1,0 +1,74 @@
+{
+  "country": "Poland",
+  "country_cn": "波兰",
+  "tab": 1,
+  "round": 2,
+  "timestamp": "2026-05-28T13:00:00Z",
+  "spot_check": {
+    "gdp_per_capita": {
+      "target": 25100,
+      "dashboard_value": 25100,
+      "verified_value": 25103.6,
+      "source": "World Bank (data.worldbank.org/country/poland) 2024",
+      "source_url": "https://data.worldbank.org/country/poland",
+      "excerpt": "GDP per capita (current US$) in 2024: $25,103.6",
+      "status": "PASS",
+      "delta_pct": 0.01
+    },
+    "gdp_total": {
+      "target_billion": 918,
+      "dashboard_derived_billion": 941,
+      "verified_value_billion": 917.77,
+      "source": "World Bank (data.worldbank.org/country/poland) 2024",
+      "source_url": "https://data.worldbank.org/country/poland",
+      "excerpt": "GDP (current US$) in 2024: $917.77 billion",
+      "status": "PASS",
+      "note": "Dashboard derives GDP = population * GDP/capita = 37.5M * 25100 = 941B. World Bank confirms 917.77B. Target 918B matches WB."
+    },
+    "bench_rate": {
+      "target_pct": 3.75,
+      "dashboard_value": "3.75% (NBP)",
+      "verified_value_pct": 3.75,
+      "source": "Trading Economics / NBP",
+      "source_url": "https://tradingeconomics.com/poland/interest-rate",
+      "excerpt": "Poland's current central bank benchmark interest rate (NBP reference rate) is 3.75 percent, as of the May 6, 2026 decision",
+      "status": "PASS",
+      "delta_pct": 0.0
+    }
+  },
+  "convergence": {
+    "round_1_gdp_per_capita_corrected": true,
+    "round_1_notes": "R1 corrected GDP per capita from previous estimate to $25,100",
+    "round_2_all_spot_checks_pass": true,
+    "converged": true
+  },
+  "page_data_snapshot": {
+    "population": "3,750万",
+    "gdp_per_capita_displayed": "$25,100",
+    "currency": "PLN",
+    "eu_status": "EU Member",
+    "total_sales": 318981,
+    "bev_sales": 25000,
+    "bev_penetration_pct": 7.6,
+    "chinese_brand_sales": 10000,
+    "chinese_brand_bev_sales": 7300,
+    "benchmark_rate": "3.75% (NBP)",
+    "avg_loan_rate": "7%-12%",
+    "npl_rate": "3%-5%",
+    "finance_penetration": "50%-60%"
+  },
+  "sources": [
+    {
+      "name": "World Bank Open Data",
+      "url": "https://data.worldbank.org/country/poland",
+      "fields_verified": ["gdp_per_capita", "gdp_total"],
+      "fetched_in_session": true
+    },
+    {
+      "name": "Trading Economics - Poland Interest Rate",
+      "url": "https://tradingeconomics.com/poland/interest-rate",
+      "fields_verified": ["bench_rate"],
+      "fetched_in_session": true
+    }
+  ]
+}

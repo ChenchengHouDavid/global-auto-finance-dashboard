@@ -1,0 +1,34 @@
+{
+  "country": "Saudi Arabia",
+  "country_cn": "沙特阿拉伯",
+  "total_sales": 826580,
+  "total_sales_rounded": "827K",
+  "bev_sales": 15000,
+  "bev_pen": 2.0,
+  "cn_sales": 35000,
+  "cn_bev_sales": 3000,
+  "bench_rate": "4.25% (SAMA)",
+  "loan_rate": "3.5%-7.0%",
+  "npl_rate": "2.0%-4.0%",
+  "fin_pen": "55%-65%",
+  "brands_top10": [
+    ["Toyota", 180000],
+    ["Hyundai", 100000],
+    ["Nissan", 70000],
+    ["Kia", 60000],
+    ["MG (SAIC)", 45000],
+    ["Ford", 40000],
+    ["Chevrolet", 35000],
+    ["Mercedes-Benz", 30000],
+    ["BMW", 25000],
+    ["Lexus", 20000]
+  ],
+  "energy_mix": [96, 2, 2],
+  "currency": "SAR",
+  "population": "3,670万",
+  "gdp_per_capita": "$32,000",
+  "r1_corrections": {
+    "total_sales": "750000 -> 826580 (corrected in R1)",
+    "bench_rate": "5.50% -> 4.25% (corrected in R1, SAMA cut 100bps Aug 2024-Dec 2025)"
+  }
+}

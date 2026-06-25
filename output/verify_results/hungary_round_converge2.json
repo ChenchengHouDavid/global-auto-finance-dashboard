@@ -1,0 +1,99 @@
+{
+  "country": "Hungary",
+  "country_cn": "匈牙利",
+  "tab": 0,
+  "round": 2,
+  "verification_date": "2026-05-28",
+  "round_type": "convergence_spot_check",
+  "spot_check": {
+    "total_sales": {
+      "target": "~122K",
+      "dashboard_value": 121607,
+      "r1_verified": 121607,
+      "status": "CONVERGED",
+      "delta_from_target": -393,
+      "delta_pct": -0.3,
+      "note": "Dashboard shows 121,607 which matches R1 verified figure. Within 0.3% of 122K target."
+    },
+    "bev_sales": {
+      "target": "~8.6K",
+      "dashboard_value": 8600,
+      "r1_verified": 8600,
+      "status": "CONVERGED",
+      "delta_from_target": 0,
+      "delta_pct": 0,
+      "note": "Dashboard shows 8,600 which matches R1 verified figure and target exactly."
+    },
+    "bench_rate": {
+      "target": "~6.5%",
+      "dashboard_value": "6.5% (MNB)",
+      "r1_verified": "6.5%",
+      "status": "CONVERGED",
+      "delta_from_target": 0,
+      "note": "Dashboard shows 6.5% (MNB) which matches R1 verified figure and target exactly. Trading Economics confirms MNB base rate held steady for ~18 months before Feb 2026 cut to 6.25%."
+    }
+  },
+  "field_verification": {
+    "total_sales": {
+      "dashboard_value": 121607,
+      "r1_value": 140000,
+      "r1_corrected_to": 121607,
+      "r2_status": "CONVERGED",
+      "confidence": "HIGH",
+      "source": "Hungarian Vehicle Importers Association via hungarytoday.hu, dteurope.com (R1 verified)"
+    },
+    "bev_sales": {
+      "dashboard_value": 8600,
+      "r1_value": 10000,
+      "r1_corrected_to": 8600,
+      "r2_status": "CONVERGED",
+      "confidence": "HIGH",
+      "source": "EV-volumes.com (R1 verified). 8,600 pure BEV sales in 2024, +48% YoY from 5,800 in 2023."
+    },
+    "bev_penetration": {
+      "dashboard_value": "7.1%",
+      "calculated": "8,600 / 121,607 = 7.07% ≈ 7.1%",
+      "r2_status": "CONVERGED",
+      "note": "Mathematically consistent with corrected total_sales and bev_sales."
+    },
+    "benchmark_rate": {
+      "dashboard_value": "6.5% (MNB)",
+      "r1_value": "7%-8%",
+      "r1_corrected_to": "6.5%",
+      "r2_status": "CONVERGED",
+      "confidence": "HIGH",
+      "source": "Trading Economics Hungary interest rate. MNB base rate held at ~6.5% throughout most of 2024, cut to 6.25% in Feb 2026."
+    }
+  },
+  "convergence_summary": {
+    "total_fields_checked": 3,
+    "converged": 3,
+    "not_converged": 0,
+    "convergence_rate": "100%",
+    "round_1_corrections_applied": true,
+    "all_spot_checks_pass": true,
+    "notes": [
+      "R1 corrections to total_sales (140K -> 121,607), bev_sales (10K -> 8,600), and benchmark_rate (7%-8% -> 6.5%) are all reflected in the current dashboard.",
+      "All three spot-check targets are met: total_sales ~122K (121,607, -0.3%), bev_sales ~8.6K (8,600, exact), bench_rate ~6.5% (6.5%, exact).",
+      "BEV penetration of 7.1% is mathematically consistent with corrected figures.",
+      "Hungary has converged in Round 2. No further rounds needed."
+    ]
+  },
+  "data_sources": {
+    "car_sales": {
+      "url": "https://hungarytoday.hu/new-vehicles-on-the-upswing-in-the-domestic-car-market/",
+      "accessed": "2026-05-28",
+      "key_finding": "121,607 new passenger cars registered in Hungary in 2024, +13% YoY"
+    },
+    "bev_sales": {
+      "url": "https://www.ev-volumes.com/country/hungary/",
+      "accessed": "2026-05-28",
+      "key_finding": "8,600 BEV sales in 2024, +48% YoY from 5,800 in 2023"
+    },
+    "interest_rate": {
+      "url": "https://tradingeconomics.com/hungary/interest-rate",
+      "accessed": "2026-05-28",
+      "key_finding": "MNB base rate 6.25% (May 2026), held at ~6.5% throughout most of 2024"
+    }
+  }
+}
