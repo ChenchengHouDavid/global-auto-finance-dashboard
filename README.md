@@ -1,106 +1,57 @@
-# 🌍 Global Auto Finance Dashboard
+# Global Auto Finance Dashboard
 
-> 全球汽车金融市场调研看板 — 覆盖 35 个国家/地区、7 个区域集群
+[Open the dashboard](https://chenchenghoudavid.github.io/global-auto-finance-dashboard/) · [UK market study](https://chenchenghoudavid.github.io/global-auto-finance-dashboard/output/countries-en/united_kingdom.html)
 
-**数据口径：** 销量 2025 全年 · 金融 & 保险 2025–2026
+**Xiaomi Technology internship project · Comparative market research and data engineering**
 
----
+How do borrowing costs, vehicle financing and insurance differ across markets? I built a dashboard covering **35 markets** to compare full-year 2025 vehicle sales with 2025–26 finance and insurance research. The [UK study](https://chenchenghoudavid.github.io/global-auto-finance-dashboard/output/countries-en/united_kingdom.html) follows one market from vehicle registrations through lender concentration, insurance pricing and regulation.
 
-## 🔗 在线访问
+## Methods and technical skills
 
-**GitHub Pages → [点击打开看板](https://chenchenghouDavid.github.io/global-auto-finance-dashboard/)**
+| Skill | How I applied it |
+| --- | --- |
+| Research automation · Python and Playwright | I used [browser automation](output/playwright_research.py) to collect web evidence and structured the results as JSON for review. |
+| Data quality · Python and JSON | I mapped local product names to comparable categories. The [source tracking module](output/datapoint_sources.py) associates individual figures with their verification status and available source evidence. |
+| Reporting · Python and openpyxl | I used [Python templates](output/generate_dashboards.py) to generate market pages and [openpyxl](output/generate_excel.py) to export an [Excel workbook](output/auto_finance_global.xlsx) for further analysis. |
+| Visualization · HTML, CSS, JavaScript and Chart.js | I combined cross-market charts with individual market pages. The English edition uses responsive cards, wrapping labels and independently scrollable tables. |
 
-## 📊 看板概览
+**Example finding.** UK battery electric vehicles rose from 11.6% of new registrations in 2021 to 23.4% in 2025. That is an increase of 11.8 percentage points. The UK dashboard pairs the share with registration volumes so readers can distinguish changes in adoption from changes in the overall market.
 
-基于 Chart.js 构建的深色主题交互式看板，提供：
+## Explore the research
 
-### 全局总览 (index.html) — 11 个板块
-| # | 板块 | 内容 |
-|---|------|------|
-| 1 | Country Overview | 35 国卡片网格（含国旗 emoji） |
-| 2 | Auto Finance Cross-Country | 基准利率 / 渗透率 / NPL / 贷款利率四图对比 |
-| 3 | Finance & Insurance Comparison | 完整跨国金融保险对比表 |
-| 4 | Insurance Cross-Country | 保险费率 & 玩家对比 |
-| 5 | Tesla Model 3 vs VW ID.7 | 月供对比图 (Leasing / PCP / Loan) |
-| 6 | Sales Overview | 总销量 / BEV / 渗透率组合图 |
-| 7 | CN Brand BEV Sales | 中资品牌 BEV 销量 |
-| 8 | Top Financial Institutions | 金融机构份额 + CR3 集中度 |
-| 9 | Financial Product Mix | 产品分类饼图 + 标准化详情 |
-| 10 | Insurance Market | 保险产品明细表 |
-| 11 | Competitor Model Matrix | 27+ 车型跨国销量矩阵 |
+- Select a market to review sales, battery electric vehicle (BEV) adoption, leading brands, lenders and insurance products.
+- Scroll below the market cards to compare policy rates, borrowing costs, delinquency indicators and financing uptake. The payment comparison pairs the Tesla Model 3 and Volkswagen ID.7 where quotes are available.
+- Open the UK study for a closer look at registrations, lender concentration, insurance premiums, product offers and regulatory requirements.
 
-### 国家详情页 (output/countries/*.html)
-每国独立页面，包含 6 大板块：基础指标 · 能源 & 渠道结构 · 品牌 TOP10 · 竞品车型销量 · 金融 & 保险 · Tesla vs VW 基准对比
+## Reading the figures
 
-## 🌐 覆盖国家 (35 国)
+Population is shown in millions. BEV share is the proportion of vehicle sales accounted for by battery electric vehicles. A captive lender is a finance company owned by a manufacturer. Local product names are retained alongside English descriptions.
 
-| 集群 | 国家 |
-|------|------|
-| 🇪🇺 西欧 | 🇩🇪 Germany · 🇫🇷 France · 🇬🇧 UK · 🇮🇹 Italy · 🇪🇸 Spain · 🇳🇱 Netherlands · 🇧🇪 Belgium · 🇱🇺 Luxembourg |
-| 🏛️ 南欧 | 🇵🇹 Portugal · 🇬🇷 Greece (pending) |
-| ❄️ 北欧 | 🇸🇪 Sweden · 🇩🇰 Denmark · 🇫🇮 Finland · 🇳🇴 Norway |
-| 🏗️ 东欧 | 🇵🇱 Poland · 🇨🇿 Czechia · 🇭🇺 Hungary · 🇷🇴 Romania |
-| 🌏 亚太 | 🇦🇺 Australia · 🇳🇿 New Zealand · 🇰🇷 South Korea · 🇭🇰 Hong Kong · 🇮🇱 Israel · 🇮🇪 Ireland |
-| 🌴 东南亚 | 🇹🇭 Thailand · 🇲🇾 Malaysia · 🇸🇬 Singapore · 🇮🇩 Indonesia · 🇵🇭 Philippines · 🇰🇭 Cambodia · 🇱🇦 Laos · 🇲🇲 Myanmar |
-| 🕌 中东 | 🇦🇪 UAE · 🇸🇦 Saudi Arabia |
+| Product | What to compare |
+| --- | --- |
+| Standard loan | Interest rate, deposit and repayment term |
+| Balloon loan | Monthly payments and the larger final payment |
+| Personal contract purchase (PCP) | Optional final payment, mileage limit and return terms |
+| Operating lease | Rental period, mileage allowance and included services |
+| Finance lease | Payment obligations, residual risk and end-of-term options |
+| Islamic finance | Agreed markup in a sale or rent under a lease |
 
-## 🏗️ 项目结构
+Product groupings are analytical comparisons. Rights and obligations vary by contract and jurisdiction. Compare deposits, duration, mileage and final payments before interpreting a monthly price. Estimates and unverified figures are marked where the research identifies them. Where a source note is unavailable publicly, the English study labels it as a research note and omits the internal link.
 
-```
-├── index.html                     # 🏠 全局总览看板 (GitHub Pages 入口)
-├── output/
-│   ├── countries/                 # 35 个独立国家页面
-│   │   ├── germany.html
-│   │   ├── united_kingdom.html
-│   │   └── ...
-│   ├── auto_finance_global.xlsx   # Excel 报告
-│   ├── country_data.py           # Python 数据源 (35 国结构化数据)
-│   ├── generate_dashboards.py    # HTML 生成脚本
-│   ├── generate_excel.py         # Excel 生成脚本
-│   ├── html_template.py          # CSS + HTML 模板函数
-│   ├── datapoint_sources.py      # 数据点来源验证渲染
-│   ├── uk_data.py               # 英国市场专有数据 (带来源)
-│   └── uk_showcase.py           # 英国定制看板页面
-├── research/                     # 调研文档 (35 篇)
-│   ├── cluster_1_western_europe.md ~ cluster_7_middle_east.md
-│   ├── deep_finance_*.md         # 各国深度金融调研
-│   ├── oem_finance_*.md          # OEM 官网金融产品
-│   └── cross_regional_analysis.md
-├── docs/                         # 项目设计文档
-├── adac_id7.json                 # ADAC VW ID.7 数据
-└── allianz_auto.json             # Allianz 汽车保险数据
-```
+## Project files
 
-## 🔧 重新生成看板
+The site uses static HTML and Chart.js. Serve the repository root with `python3 -m http.server 8000` and open [the local dashboard](http://localhost:8000/). Charts load from a CDN.
 
-```bash
-cd output
-python3 generate_dashboards.py     # 生成全部 HTML
-python3 generate_excel.py          # 生成 Excel 报告
-```
+- [English overview](index.html) and [English market pages](output/countries-en/)
+- [Research](research/) and [Excel workbook](output/auto_finance_global.xlsx)
+- [Original generation scripts](output/) for the underlying research. Run them in a separate working copy because the legacy HTML generator writes to the dashboard paths. The English pages are maintained separately.
 
-依赖：`openpyxl`（仅 Excel 生成需要）
+GitHub Pages publishes the root of the `gh-pages` branch. Keep that branch in sync with reviewed changes on `main`.
 
-## 📐 产品分类标准化
+## Portfolio disclosure
 
-看板将 35 国的本地金融产品名称统一映射为 5 大标准类别：
+I developed this project during my internship at **Xiaomi Technology**. I removed sensitive company information from this portfolio edition. It is shared solely to demonstrate my research process, technical skills and development as an analyst. The analysis is my own and does not represent an official Xiaomi publication or company position.
 
-| 标准分类 | 说明 | 对应本地产品示例 |
-|---------|------|---------------|
-| Financial Leasing (PCP) | 融资租赁（期末可退还/购买/续租） | PCP, 3-Wege, LOA, HP, Agility |
-| Balloon Loan | 气球贷（低月供 + 大额尾款） | Balloon, Ballonfinanzierung |
-| Operational Leasing | 经营租赁（到期归还） | PCH, LLD, NLT, Renting, Private Lease |
-| Standard Loan | 标准分期贷款 | Ratenkredit, Crédit Auto, Billån |
-| Islamic Finance | 伊斯兰金融 | Murabaha, Ijarah, AITAB |
+## Original Chinese edition
 
-## 📖 数据来源
-
-1. **飞书研报** — 英国、中东、欧洲市场扫描
-2. **tracedataresearch.com** — Playwright 自动化爬取
-3. **Bing 搜索** — 交叉验证
-4. **深度调研文件** — WebSearch + WebFetch
-5. **官方机构** — SMMT, Bank of England, ACEA, KBA, eu-evs.com, FCAI, RBA 等
-
----
-
-*Built with Chart.js · 2026*
+[中文看板](https://chenchenghoudavid.github.io/global-auto-finance-dashboard/index.zh.html) · [中文说明](README.zh.md) · [原始国家及地区页面](output/countries/)
