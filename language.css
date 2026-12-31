@@ -1,0 +1,24 @@
+.language-switch {
+  display:inline-flex;
+  flex:none;
+  padding:3px;
+  gap:2px;
+  background:#0b172a;
+  border:1px solid #435a77;
+  border-radius:12px;
+  font:600 13px/1.2 system-ui,sans-serif;
+}
+.language-switch > * {
+  display:grid;
+  place-items:center;
+  padding:0 11px;
+  min-height:32px;
+  border-radius:8px;
+  color:#bcd4f1;
+  white-space:nowrap;
+  text-decoration:none;
+}
+.language-switch [aria-current] {background:#284767;color:white;box-shadow:inset 0 0 0 1px #49698c}
+.language-switch a:hover {color:white;background:#192f49;text-decoration:none}
+.language-switch a:focus-visible {outline:2px solid #79c7ff;outline-offset:1px}
+.lang-nav{text-align:right;margin:12px auto 0;max-width:1360px;padding:0 16px}
